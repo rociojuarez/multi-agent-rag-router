@@ -1,0 +1,126 @@
+# Soluciones Juárez S.A. — Procedimiento de Recepción y Procesamiento de Facturas de Proveedores
+
+**Código de Política:** FIN-POL-012
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 20 de febrero de 2024
+**Responsable:** Dirección de Finanzas — Sector Cuentas a Pagar
+**Alcance:** Todo el personal que reciba, gestione o apruebe facturas de proveedores
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece el procedimiento para la recepción, validación, aprobación y pago de facturas emitidas por proveedores de Soluciones Juárez S.A. El cumplimiento de este procedimiento es esencial para mantener la integridad de los registros contables, el cumplimiento fiscal ante la AFIP, y las relaciones comerciales con los proveedores.
+
+Ninguna factura será procesada para pago si no cumple con la totalidad de los requisitos aquí establecidos. Las demoras en el procesamiento de facturas causadas por el incumplimiento de este procedimiento por parte de las áreas solicitantes serán responsabilidad del área correspondiente.
+
+## 2. Recepción de Facturas
+
+### 2.1 Canal Único de Recepción
+Todas las facturas de proveedores deben ser enviadas exclusivamente a la casilla de correo electrónico: facturas@solucionesjuarez.com.ar. Este es el único canal autorizado para la recepción de facturas.
+
+Queda prohibido que los empleados reciban facturas de proveedores en sus correos electrónicos personales corporativos, en mano, por WhatsApp o por cualquier otro medio. Si un empleado recibe una factura por un canal no autorizado, debe reenviarla inmediatamente a facturas@solucionesjuarez.com.ar e instruir al proveedor para que utilice el canal correcto en adelante.
+
+### 2.2 Requisitos de la Factura
+Para ser aceptada, la factura debe cumplir con los siguientes requisitos:
+
+**Requisitos fiscales (AFIP):**
+- Emitida a nombre de: Soluciones Juárez S.A., CUIT 30-71659832-4
+- Domicilio fiscal: Av. Córdoba 1250, Piso 8, C1055AAR, CABA
+- Tipo de comprobante: Factura A (para proveedores Responsables Inscriptos) o Factura C (para monotributistas)
+- CAE (Código de Autorización Electrónico) válido y vigente
+- Condición de IVA correcta según el tipo de proveedor
+- Detalle de los bienes o servicios prestados (no se aceptan facturas con descripción genérica tipo "servicios varios")
+
+**Requisitos internos (Soluciones Juárez):**
+- Número de Orden de Compra (OC) de referencia emitida en FinanzasHub
+- Período de prestación del servicio o fecha de entrega del bien
+- Condición de pago pactada (debe coincidir con la OC)
+
+Las facturas que no cumplan con estos requisitos serán devueltas al proveedor con la indicación del motivo del rechazo. El Sector Cuentas a Pagar notificará al área solicitante para que coordine la corrección con el proveedor.
+
+## 3. Validación y Circuito de Aprobación
+
+### 3.1 Validación por Cuentas a Pagar
+Dentro de los 3 días hábiles de recibida, el Sector Cuentas a Pagar verifica:
+1. Cumplimiento de requisitos fiscales
+2. Existencia de OC asociada en FinanzasHub
+3. Coincidencia entre el monto facturado y el monto de la OC (se admite una tolerancia del 3% por variaciones de tipo de cambio o ajustes de precios contractuales)
+4. Que el proveedor esté dado de alta en FinanzasHub con situación fiscal regular
+5. Que no existan facturas duplicadas del mismo proveedor con igual monto y fecha
+
+### 3.2 Conformidad del Área Solicitante
+Una vez validada por Cuentas a Pagar, la factura se asigna en FinanzasHub al responsable del área que generó la OC. Este debe confirmar:
+- Que el bien fue recibido o el servicio fue prestado conforme a lo acordado
+- Que la cantidad y calidad son las esperadas
+- Que el monto es correcto
+
+El área solicitante tiene un plazo de 5 días hábiles para dar conformidad o registrar observaciones. Si no se pronuncia dentro de ese plazo, Cuentas a Pagar enviará un recordatorio. Si pasados 10 días hábiles no hay respuesta, se escalará al Director del área.
+
+La demora del área solicitante en dar conformidad es la principal causa de atraso en los pagos a proveedores. Las áreas que acumulen 5 o más facturas pendientes de conformidad por más de 10 días hábiles serán reportadas en el tablero de gestión mensual ante la Dirección General.
+
+### 3.3 Aprobación de Pago
+Con la conformidad del área solicitante, Cuentas a Pagar incluye la factura en el próximo ciclo de pago.
+
+## 4. Ciclos de Pago
+
+Los pagos a proveedores se procesan en dos ciclos mensuales fijos:
+
+| Ciclo | Facturas incluidas | Fecha de pago |
+|-------|-------------------|---------------|
+| Ciclo 1 | Facturas con conformidad completa entre el 1 y el 15 del mes | Día 25 del mismo mes |
+| Ciclo 2 | Facturas con conformidad completa entre el 16 y el último día del mes | Día 10 del mes siguiente |
+
+Los pagos se realizan exclusivamente mediante transferencia bancaria a la cuenta declarada por el proveedor en su ficha de alta en FinanzasHub. No se realizan pagos mediante cheque, efectivo, ni a cuentas de terceros.
+
+### 4.1 Pagos Urgentes
+Los pagos fuera de ciclo solo se autorizan en casos excepcionales (riesgo de interrupción de un servicio crítico, penalidades contractuales por demora, requerimiento judicial) y requieren aprobación del Director de Finanzas. La solicitud de pago urgente debe realizarse por correo electrónico a finanzas@solucionesjuarez.com.ar con copia al Director del área solicitante, explicando la urgencia y adjuntando la factura y OC correspondientes.
+
+## 5. Retenciones Impositivas
+
+Soluciones Juárez S.A. actúa como agente de retención de los siguientes impuestos, conforme a la normativa vigente:
+
+- **Impuesto a las Ganancias:** Según escala de la RG 830 (AFIP) y sus modificatorias. Se aplica sobre el monto neto de IVA. El porcentaje varía según la actividad del proveedor y la presentación del certificado de exclusión o no retención.
+- **IVA:** Retención del 50% o 100% del IVA según régimen aplicable (RG 2854 AFIP).
+- **Ingresos Brutos (IIBB):** Según las alícuotas del padrón de agentes de retención del régimen SIRCREB o del régimen local de cada jurisdicción.
+- **SUSS (Sistema Único de Seguridad Social):** Aplicable a proveedores que presten servicios de locación de obra o servicios, conforme a la RG 1769.
+
+Las retenciones se calculan automáticamente en FinanzasHub al momento de la generación de la orden de pago. Los certificados de retención se emiten electrónicamente y se envían al proveedor por correo electrónico desde facturas@solucionesjuarez.com.ar dentro de los 5 días hábiles posteriores al pago.
+
+Los proveedores que presenten certificados de exclusión de retención emitidos por la AFIP deben enviarlos a facturas@solucionesjuarez.com.ar antes de la fecha de pago. Los certificados vencidos no serán considerados.
+
+## 6. Notas de Crédito y Débito
+
+### 6.1 Notas de Crédito
+Cuando un proveedor emita una nota de crédito (por devolución, bonificación, error de facturación), el área solicitante debe verificar la procedencia y dar conformidad en FinanzasHub. El monto de la nota de crédito se descuenta del próximo pago al proveedor.
+
+### 6.2 Notas de Débito
+Las notas de débito recibidas de proveedores (ajustes de precio, intereses por demora) requieren la conformidad del área solicitante y la aprobación del Director de Finanzas antes de ser procesadas. Las notas de débito por intereses generados por demora imputable al área solicitante (por no dar conformidad a tiempo) serán informadas a la Dirección General como costo de ineficiencia operativa.
+
+## 7. Archivo y Conservación
+
+Todas las facturas, notas de crédito, notas de débito, órdenes de compra y certificados de retención se archivan digitalmente en FinanzasHub por un período mínimo de 10 años, conforme a las obligaciones fiscales y legales vigentes. Los documentos originales en papel (cuando los hubiere) se archivan en el depósito de Administración, organizados por proveedor y período fiscal.
+
+La destrucción de documentación fiscal sin autorización expresa del Director de Finanzas y del Director Legal está terminantemente prohibida y constituye falta gravísima.
+
+## 8. Prohibiciones
+
+- Ningún empleado está autorizado a comprometer pagos a proveedores sin OC emitida en FinanzasHub.
+- Ningún empleado está autorizado a acordar condiciones de pago diferentes a las estipuladas en la OC sin aprobación del Director de Finanzas.
+- Ningún empleado debe aceptar facturas en mano de proveedores ni facilitar el contacto directo entre proveedores y el Sector Cuentas a Pagar para gestionar priorización de pagos.
+- La gestión de "apurar" un pago mediante presión del proveedor al área solicitante no constituye motivo de pago urgente.
+
+---
+
+**Contacto — Sector Cuentas a Pagar:**
+- Correo facturas: facturas@solucionesjuarez.com.ar
+- Correo consultas: cuentasapagar@solucionesjuarez.com.ar
+- Sistema: https://finanzashub.solucionesjuarez.internal > "Facturas"
+- Teléfono interno: 4320
+
+**Contacto — Dirección de Finanzas:**
+- Correo: finanzas@solucionesjuarez.com.ar
+- Teléfono interno: 4300
+
+*El procesamiento de facturas es un proceso controlado. Toda factura sigue el circuito aquí establecido, sin excepciones.*

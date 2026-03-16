@@ -1,0 +1,138 @@
+# Soluciones Juárez S.A. — Política de Propiedad Intelectual
+
+**Código de Política:** LEG-POL-005
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 20 de febrero de 2024
+**Responsable:** Dirección Legal
+**Alcance:** Todo el personal en relación de dependencia, contratistas y pasantes que desarrollen obras, software, contenido o invenciones en el ámbito de la relación laboral o contractual
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece las normas y procedimientos relativos a la titularidad, protección y gestión de la propiedad intelectual generada en el ámbito de Soluciones Juárez S.A., incluyendo software, código fuente, documentación técnica, diseños, marcas, invenciones, contenido comercial y cualquier otra obra protegida por el régimen de propiedad intelectual e industrial de la República Argentina y los tratados internacionales aplicables.
+
+Todo empleado y contratista debe comprender que los desarrollos e invenciones realizados en el marco de su relación con Soluciones Juárez S.A. son, en principio, propiedad de la empresa. Esta política busca establecer claridad sobre los límites de esa titularidad y los derechos de los creadores.
+
+## 2. Marco Legal Aplicable
+
+- Ley N° 11.723 de Propiedad Intelectual (Derecho de Autor)
+- Ley N° 24.481 de Patentes de Invención y Modelos de Utilidad
+- Ley N° 22.362 de Marcas y Designaciones
+- Ley N° 24.766 de Confidencialidad sobre Información y Productos (Secretos Comerciales)
+- Ley de Contrato de Trabajo N° 20.744 (artículos sobre invenciones del trabajador)
+- Tratados internacionales: Convenio de París, Convenio de Berna, Acuerdo ADPIC/TRIPS
+
+## 3. Titularidad de Desarrollos Laborales
+
+### 3.1 Software y Código Fuente
+Todo software, código fuente, script, algoritmo, base de datos, API, interfaz de usuario, configuración de infraestructura, pipeline de datos, modelo de machine learning, y cualquier otro desarrollo tecnológico creado por un empleado o contratista:
+
+- Durante la jornada laboral, o
+- Utilizando recursos de la empresa (equipos, servidores, licencias, datos, conocimientos adquiridos en la empresa), o
+- En cumplimiento de las funciones asignadas o de instrucciones recibidas, o
+- En relación directa con la actividad o los proyectos de Soluciones Juárez S.A.
+
+es propiedad exclusiva e irrevocable de Soluciones Juárez S.A. conforme al artículo 4 de la Ley 11.723 (obra creada durante la relación de empleo) y al acuerdo de cesión de derechos de propiedad intelectual firmado al ingreso.
+
+El empleado cede a Soluciones Juárez S.A. todos los derechos patrimoniales sobre dichas obras, incluyendo los derechos de reproducción, modificación, distribución, comunicación pública y cualquier forma de explotación, por toda la extensión temporal que las leyes vigentes reconocen, para todo el mundo y por cualquier medio.
+
+### 3.2 Documentación, Diseño y Contenido
+Toda documentación técnica, manuales de usuario, presentaciones, informes, análisis, diseños gráficos, wireframes, mockups, textos comerciales, contenido de marketing, material de capacitación y cualquier otra obra creada en las condiciones descritas en la Sección 3.1 es propiedad de Soluciones Juárez S.A. bajo los mismos términos.
+
+### 3.3 Invenciones y Patentes
+Conforme a la Ley N° 24.481, las invenciones realizadas por el empleado durante la relación laboral se clasifican en:
+
+- **Invenciones de servicio:** Desarrolladas en cumplimiento de las funciones asignadas o de instrucciones específicas del empleador. Son propiedad exclusiva de Soluciones Juárez S.A. El empleado no tiene derecho a compensación adicional más allá de su remuneración habitual.
+- **Invenciones de explotación:** Desarrolladas por el empleado utilizando conocimientos adquiridos en la empresa o medios proporcionados por esta, pero que no forman parte de las funciones asignadas. Soluciones Juárez S.A. tiene derecho preferente a la titularidad, previa compensación equitativa al inventor determinada por la Dirección General con asesoramiento del Director Legal.
+- **Invenciones libres:** Desarrolladas por el empleado sin relación con su actividad laboral ni con los medios o conocimientos de la empresa. Son propiedad del empleado. Ver Sección 4 (Proyectos Personales).
+
+Todo empleado que realice una invención potencialmente patentable debe notificarlo a la Dirección Legal dentro de los 30 días corridos de la invención, independientemente de su clasificación. La omisión de esta notificación será considerada falta grave.
+
+## 4. Proyectos Personales (Side Projects)
+
+Soluciones Juárez S.A. reconoce que sus empleados pueden tener iniciativas personales de desarrollo fuera del horario laboral. Para evitar conflictos de titularidad, se establece el siguiente procedimiento:
+
+### 4.1 Declaración Previa Obligatoria
+Todo empleado que desee desarrollar un proyecto personal (aplicación, software, blog técnico, curso, libro, herramienta open source, emprendimiento, consultoría) debe presentar una Declaración de Proyecto Personal mediante el formulario PP-001 en LegalDoc antes de iniciar el desarrollo. La declaración debe incluir:
+
+- Descripción general del proyecto (sin revelar detalles confidenciales de terceros)
+- Tecnologías a utilizar
+- Declaración de que el proyecto no utiliza información confidencial, código, datos ni propiedad intelectual de Soluciones Juárez S.A.
+- Declaración de que el proyecto no compite directa ni indirectamente con los productos o servicios de la empresa
+- Horario estimado de dedicación (debe ser fuera de la jornada laboral)
+
+### 4.2 Revisión y Aprobación
+La Dirección Legal, en consulta con el jefe directo del empleado, evaluará la declaración y podrá:
+- **Aprobar:** El proyecto no genera conflicto. El empleado puede proceder con la certeza de que la empresa no reclamará titularidad.
+- **Aprobar con condiciones:** El proyecto se aprueba con restricciones específicas (por ejemplo, no usar determinada tecnología que sea core de la plataforma de la empresa, no contactar clientes de la empresa).
+- **Rechazar:** El proyecto genera un conflicto de intereses o un riesgo de confusión con los productos de la empresa. El empleado no debe proceder. El rechazo se fundamentará por escrito.
+
+El plazo de evaluación es de 15 días hábiles. La falta de respuesta dentro del plazo se considerará aprobación tácita, pero el empleado debe conservar evidencia de la presentación.
+
+### 4.3 Proyectos No Declarados
+Si un empleado desarrolla un proyecto personal sin presentar la Declaración de Proyecto Personal, y dicho proyecto tiene relación con la actividad de Soluciones Juárez S.A. o fue desarrollado con recursos de la empresa, se presumirá que la obra es propiedad de la empresa, trasladando al empleado la carga de probar lo contrario.
+
+## 5. Contribuciones a Software Open Source
+
+### 5.1 Contribuciones en Nombre de la Empresa
+Las contribuciones a proyectos open source realizadas como parte de las funciones laborales (por ejemplo, contribuir a una librería que la plataforma utiliza) requieren aprobación previa del jefe directo y de la Dirección Legal. La contribución debe ser compatible con las licencias de los proyectos involucrados y no debe exponer código propietario ni información confidencial.
+
+### 5.2 Contribuciones Personales
+Las contribuciones personales a proyectos open source fuera del horario laboral no requieren aprobación, siempre que:
+- No se utilice código, algoritmos ni conocimiento propietario de Soluciones Juárez S.A.
+- No se identifique al contribuyente como representante de la empresa sin autorización
+- La contribución no genere conflicto de intereses
+
+En caso de duda, el empleado debe consultar a la Dirección Legal antes de contribuir.
+
+## 6. Marcas y Nombre Comercial
+
+### 6.1 Uso de Marcas de la Empresa
+Las marcas, logotipos, isotipos y cualquier signo distintivo de Soluciones Juárez S.A. son propiedad exclusiva de la empresa y están registrados ante el INPI (Instituto Nacional de la Propiedad Industrial). Su uso está regulado por el Manual de Marca disponible en LegalDoc.
+
+Queda prohibido:
+- Utilizar las marcas de la empresa en proyectos personales, publicaciones o redes sociales sin autorización del área de Marketing y de la Dirección Legal.
+- Modificar, distorsionar o alterar los elementos gráficos de las marcas.
+- Registrar marcas, dominios de internet o perfiles en redes sociales que contengan el nombre "Soluciones Juárez" o variantes confundibles.
+
+### 6.2 Uso de Marcas de Terceros
+El uso de marcas de clientes, proveedores o socios (por ejemplo, en presentaciones, materiales de marketing, caso de estudio) requiere la autorización escrita del titular de la marca o la verificación de que existe un acuerdo contractual que lo permita. La Dirección Legal debe validar el uso antes de la publicación.
+
+## 7. Protección Activa de la Propiedad Intelectual
+
+La Dirección Legal es responsable de:
+- Mantener actualizado el registro de marcas ante el INPI y en jurisdicciones internacionales relevantes.
+- Evaluar la patentabilidad de invenciones y, cuando corresponda, gestionar las solicitudes de patente.
+- Monitorear el uso no autorizado de las marcas y la propiedad intelectual de la empresa por parte de terceros.
+- Gestionar avisos de infracción (cease and desist letters) y, de ser necesario, iniciar acciones legales.
+- Mantener un inventario de activos de propiedad intelectual en LegalDoc.
+
+## 8. Obligaciones Post-Egreso
+
+Al finalizar la relación laboral, el empleado:
+- Debe devolver todo material (físico y digital) que contenga propiedad intelectual de la empresa.
+- Debe eliminar toda copia de código, documentación o contenido propietario de sus dispositivos personales, incluyendo repositorios personales en GitHub, GitLab u otros servicios.
+- Mantiene la obligación de no utilizar, reproducir, modificar ni distribuir la propiedad intelectual de Soluciones Juárez S.A. de manera indefinida (los derechos patrimoniales cedidos no se revierten con el egreso).
+- No puede atribuirse como propia ni exhibir en portfolios personales obra desarrollada para Soluciones Juárez S.A. sin autorización escrita de la Dirección Legal. Se permite mencionar la experiencia laboral de manera general, sin revelar detalles de implementación, código o información confidencial.
+
+## 9. Incumplimientos
+
+La violación de esta política puede configurar:
+- Falta laboral grave o gravísima (despido con justa causa)
+- Infracción a la Ley 11.723 de Propiedad Intelectual (sanciones penales: prisión de 1 mes a 6 años, artículo 71)
+- Responsabilidad civil por daños y perjuicios
+- Violación de la Ley 24.766 de Confidencialidad (competencia desleal)
+
+Soluciones Juárez S.A. ejercerá todas las acciones legales disponibles para la defensa de su propiedad intelectual.
+
+---
+
+**Contacto — Dirección Legal:**
+- Correo: legal@solucionesjuarez.com.ar
+- Sistema: https://legaldoc.solucionesjuarez.internal
+- Slack: #consultas-legales
+- Teléfono interno: 4600
+
+*La propiedad intelectual creada en el marco laboral pertenece a la empresa. Ante cualquier duda, consulte antes de actuar.*

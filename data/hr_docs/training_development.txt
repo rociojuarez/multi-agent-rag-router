@@ -1,0 +1,110 @@
+# Soluciones Juárez S.A. — Política de Capacitación y Desarrollo Profesional
+
+**Código de Política:** RRHH-POL-016
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 10 de marzo de 2024
+**Responsable:** Dirección de Recursos Humanos
+**Alcance:** Todo el personal en relación de dependencia que haya superado el período de prueba
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política regula las condiciones, procedimientos y obligaciones vinculadas a la capacitación y el desarrollo profesional del personal de Soluciones Juárez S.A. La empresa invierte en la formación de sus empleados con el objetivo de mantener la competitividad técnica y la calidad del servicio. En contrapartida, exige compromiso, aprovechamiento demostrable y cumplimiento de las condiciones de permanencia asociadas.
+
+## 2. Tipos de Capacitación
+
+### 2.1 Capacitaciones Obligatorias
+Son aquellas definidas por la empresa como requisito del puesto o por exigencia regulatoria. Su costo es asumido íntegramente por la empresa y no se descuenta del presupuesto individual. El empleado está obligado a completarlas dentro de los plazos establecidos.
+
+Capacitaciones obligatorias vigentes para todo el personal:
+- Seguridad de la Información y Protección de Datos (anual, módulo en RRHHConnect, duración: 60 min)
+- Prevención de Acoso Laboral (anual, módulo en RRHHConnect, duración: 30 min)
+- Compliance y Ética Empresarial (anual, módulo en RRHHConnect, duración: 45 min)
+- Prevención de Lavado de Activos y Financiamiento del Terrorismo (anual, módulo en RRHHConnect, duración: 90 min)
+
+La no completitud de las capacitaciones obligatorias dentro del plazo establecido (comunicado vía correo corporativo y publicado en RRHHConnect) será registrada como incumplimiento en el legajo del empleado y afectará la evaluación de desempeño del período.
+
+Adicionalmente, cada Dirección de área podrá definir capacitaciones técnicas obligatorias específicas para los puestos bajo su responsabilidad. Estas serán comunicadas al inicio de cada semestre y registradas en RRHHConnect.
+
+### 2.2 Capacitaciones Electivas
+Son aquellas que el empleado solicita voluntariamente para su desarrollo profesional, utilizando el presupuesto anual de capacitación asignado según su nivel (ver política RRHH-POL-010 — Beneficios Corporativos):
+
+- Niveles Junior y Semi-Senior: $150.000 ARS anuales
+- Niveles Senior y Lead: $250.000 ARS anuales
+- Niveles Gerente y Director: $400.000 ARS anuales
+
+El presupuesto no utilizado al 31 de diciembre de cada año no se acumula ni se transfiere al período siguiente. No tiene valor compensable en dinero.
+
+### 2.3 Certificaciones Profesionales
+Para certificaciones reconocidas por la industria (AWS, Google Cloud, PMP, Scrum Master, CISSP, entre otras), la empresa podrá cubrir hasta el 100% del costo del examen, por fuera del presupuesto individual, sujeto a las siguientes condiciones:
+
+1. La certificación debe estar incluida en el catálogo de certificaciones aprobadas, publicado en RRHHConnect.
+2. Requiere aprobación previa del jefe directo y de la Dirección de Recursos Humanos.
+3. El empleado firma un compromiso de permanencia de 18 meses desde la fecha de obtención de la certificación.
+4. En caso de no aprobar el examen en el primer intento, el costo del segundo intento será a cargo del empleado.
+5. En caso de renuncia voluntaria antes de cumplir el compromiso de permanencia, el empleado deberá reintegrar el 100% del costo del examen.
+
+## 3. Procedimiento de Solicitud
+
+Toda solicitud de capacitación electiva o certificación debe seguir el siguiente proceso:
+
+1. **Solicitud:** El empleado completa el formulario CAP-001 en RRHHConnect, indicando: nombre del curso/certificación, institución, costo total, duración, modalidad (presencial/virtual), horarios, y justificación de relevancia para su puesto.
+2. **Aprobación del jefe directo:** Dentro de los 5 días hábiles. El jefe evalúa la relevancia y el impacto en la operación del equipo.
+3. **Aprobación de RRHH:** Dentro de los 5 días hábiles posteriores a la aprobación del jefe. RRHH valida disponibilidad presupuestaria y cumplimiento de las condiciones de esta política.
+4. **Inscripción y pago:** RRHH gestiona el pago directo al proveedor. No se reembolsan pagos realizados por el empleado sin aprobación previa del formulario CAP-001.
+5. **Comprobación:** Al finalizar el curso, el empleado debe cargar en RRHHConnect el certificado de aprobación dentro de los 15 días hábiles. La no presentación del certificado podrá implicar el reintegro del monto abonado por la empresa.
+
+**Queda terminantemente prohibido** inscribirse a cursos, certificaciones o eventos con cargo a la empresa sin haber completado previamente el proceso de aprobación. Los gastos no autorizados no serán reembolsados bajo ninguna circunstancia.
+
+## 4. Capacitación en Horario Laboral
+
+Las capacitaciones presenciales o sincrónicas que se desarrollen durante el horario laboral están sujetas a las siguientes reglas:
+
+- El máximo autorizado es de 8 horas mensuales de capacitación en horario laboral.
+- Las horas deben estar previamente acordadas con el jefe directo y registradas en Google Calendar con la etiqueta "[Capacitación]".
+- Si la capacitación genera impacto en entregables o plazos del equipo, el jefe directo podrá rechazar la solicitud o reprogramarla.
+- Las capacitaciones asincrónicas (cursos grabados, plataformas e-learning) deben realizarse fuera del horario laboral, salvo autorización expresa del jefe directo.
+
+## 5. Plataformas de Aprendizaje Corporativas
+
+Soluciones Juárez S.A. mantiene suscripciones corporativas a las siguientes plataformas, accesibles para todo el personal sin cargo al presupuesto individual:
+
+- **Udemy Business:** Catálogo completo de cursos técnicos y de habilidades blandas. Acceso con correo corporativo.
+- **O'Reilly Learning:** Libros técnicos, videos y certificaciones (orientado a áreas de Tecnología y Datos).
+- **RRHHConnect Learning:** Módulos internos desarrollados por Soluciones Juárez (capacitaciones obligatorias y onboarding).
+
+El uso de estas plataformas es monitoreado. RRHH genera reportes trimestrales de utilización por área y empleado. La baja utilización sostenida de los recursos de capacitación disponibles podrá ser considerada en la evaluación de desempeño bajo la competencia "Desarrollo profesional continuo".
+
+## 6. Obligaciones Post-Capacitación
+
+Todo empleado que complete una capacitación financiada total o parcialmente por la empresa tiene las siguientes obligaciones:
+
+1. Cargar el certificado en RRHHConnect dentro de los 15 días hábiles de finalizado el curso.
+2. Realizar una sesión de transferencia de conocimiento (knowledge sharing) al equipo dentro de los 30 días de finalizado el curso, cuando el jefe directo lo considere pertinente. La sesión debe durar entre 30 y 60 minutos y registrarse en la base de conocimiento interna.
+3. Cumplir con el compromiso de permanencia asociado, cuando corresponda.
+
+La no realización de la sesión de transferencia de conocimiento cuando haya sido solicitada será registrada como incumplimiento en el legajo.
+
+## 7. Revocación del Beneficio
+
+La Dirección de Recursos Humanos podrá suspender o revocar el acceso al presupuesto de capacitación electiva en los siguientes casos:
+
+- Calificación inferior a 3.0 en la última evaluación de desempeño
+- Sanción disciplinaria vigente
+- Incumplimiento de compromisos de permanencia anteriores
+- Falta de presentación de certificados de cursos previos financiados por la empresa
+- Empleado en período de Plan de Mejora de Desempeño (PIP)
+
+La revocación se mantiene hasta que el empleado subsane la condición que la originó.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**
+- Correo: rrhh@solucionesjuarez.com.ar
+- Sistema: https://rrhhconnect.solucionesjuarez.internal > Sección "Capacitación"
+- Slack: #capacitacion-y-desarrollo
+- Teléfono interno: 4500
+
+*La inversión en capacitación es un compromiso mutuo. La empresa invierte recursos; el empleado invierte esfuerzo y permanencia.*

@@ -1,0 +1,95 @@
+# Soluciones Juárez S.A. — Procedimiento de Solicitud e Instalación de Software
+
+**Código de Política:** IT-POL-005
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 15 de febrero de 2024
+**Responsable:** Dirección de Tecnología — Soporte IT
+**Alcance:** Todo el personal con equipos corporativos asignados
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política regula el procedimiento para la solicitud, aprobación e instalación de software en equipos corporativos de Soluciones Juárez S.A. Queda terminantemente prohibida la instalación de software por parte del empleado sin autorización previa. Los equipos corporativos tienen deshabilitados los permisos de administrador local; cualquier intento de evadir esta restricción será considerado falta grave.
+
+## 2. Catálogo de Software Aprobado
+
+Soluciones Juárez S.A. mantiene un catálogo de software aprobado, disponible en SoporteDesk > Base de Conocimiento > "Catálogo de Software Autorizado" (artículo KB-SW-001). El catálogo se actualiza trimestralmente y contiene el software autorizado para instalación sin necesidad de aprobación especial.
+
+### 2.1 Software Pre-instalado (estándar para todos los empleados)
+- Sistema operativo: Windows 11 Pro o Ubuntu 22.04 LTS (según puesto)
+- Navegador: Google Chrome (última versión estable)
+- Suite ofimática: Google Workspace (Docs, Sheets, Slides, Gmail, Calendar, Drive)
+- Comunicación: Slack Desktop, Google Meet (integrado en Calendar)
+- VPN: GlobalProtect (ver IT-POL-003)
+- Antivirus: CrowdStrike Falcon
+- Gestión de proyectos: Jira, Confluence
+
+### 2.2 Software del Catálogo Aprobado (instalación a pedido, sin aprobación especial)
+Ejemplos de software incluido en el catálogo que puede solicitarse directamente:
+- IDEs: Visual Studio Code, IntelliJ IDEA (licencia corporativa), PyCharm
+- Herramientas de diseño: Figma (licencia corporativa)
+- Base de datos: DBeaver, pgAdmin, MongoDB Compass
+- Terminal: Windows Terminal, Terminator (Linux)
+- Utilitarios: 7-Zip, Postman, Notepad++, FileZilla (solo SFTP)
+- Reuniones: Zoom (licencia corporativa, para reuniones con clientes que no usen Meet)
+
+Para solicitar software del catálogo, abrir ticket en SoporteDesk > "Solicitud de Software" > "Software del Catálogo". SLA de resolución: 24 horas hábiles.
+
+### 2.3 Software Fuera del Catálogo (requiere aprobación)
+Cualquier software no incluido en el catálogo requiere un proceso de aprobación formal:
+
+1. El empleado abre ticket en SoporteDesk > "Solicitud de Software" > "Software Fuera de Catálogo".
+2. Debe completar: nombre del software, versión, proveedor, sitio web oficial, justificación de uso, y si requiere licencia paga (indicar costo estimado).
+3. Aprobación del jefe directo (en el ticket, dentro de 3 días hábiles).
+4. Revisión de Seguridad Informática: evaluación de riesgos, compatibilidad, licenciamiento y cumplimiento de políticas (plazo: 5 días hábiles).
+5. Si es aprobado, Soporte IT procede a la instalación. Si es rechazado, se notifica al solicitante con el motivo y, cuando sea posible, una alternativa aprobada.
+
+### 2.4 Software Prohibido
+Los siguientes tipos de software están expresamente prohibidos y su instalación o uso será considerado falta grave:
+
+- Software de torrents o P2P (BitTorrent, uTorrent, qBittorrent, etc.)
+- VPNs personales o proxies que evadan el filtrado corporativo
+- Software de acceso remoto no autorizado (TeamViewer, AnyDesk, etc., salvo autorización expresa de IT)
+- Software crackeado, pirateado o sin licencia válida
+- Herramientas de hacking, escaneo de puertos o explotación de vulnerabilidades (salvo para el equipo de Seguridad Informática con autorización escrita)
+- Videojuegos
+- Software de minería de criptomonedas
+- Extensiones de navegador no aprobadas por Seguridad Informática
+
+## 3. Licenciamiento
+
+Soluciones Juárez S.A. opera exclusivamente con software debidamente licenciado. La responsabilidad del licenciamiento recae en la Dirección de Tecnología.
+
+- Las licencias corporativas son gestionadas centralmente por Soporte IT. El empleado no debe adquirir licencias por su cuenta salvo autorización expresa.
+- El uso de licencias personales del empleado en equipos corporativos no está autorizado, salvo que Seguridad Informática lo apruebe por escrito.
+- Al producirse el egreso del empleado, todas las licencias asignadas son revocadas automáticamente como parte del proceso de offboarding.
+
+## 4. Actualizaciones
+
+- Las actualizaciones de seguridad del sistema operativo se aplican automáticamente los martes a las 22:00 horas (fuera del horario laboral). El empleado no debe posponer ni cancelar las actualizaciones automáticas.
+- Las actualizaciones de CrowdStrike (antivirus) se aplican en tiempo real y no pueden ser deshabilitadas.
+- Las actualizaciones de software del catálogo se gestionan centralmente. El empleado no debe actualizar software manualmente salvo que SoporteDesk lo indique expresamente.
+- Los equipos que no reciban actualizaciones durante más de 15 días (por ejemplo, por no reiniciar la notebook) serán marcados como "no conformes" y podrán ser restringidos en su acceso a la red corporativa hasta que se regularicen.
+
+## 5. Auditorías
+
+Soporte IT realiza auditorías trimestrales de software instalado en todos los equipos corporativos mediante la herramienta de inventario automatizado. Las auditorías verifican:
+
+- Que no haya software no autorizado instalado
+- Que las versiones sean las aprobadas
+- Que las licencias estén vigentes
+- Que no se hayan modificado configuraciones de seguridad
+
+Si la auditoría detecta software no autorizado, se notificará al empleado y a su jefe directo. El empleado tendrá 24 horas hábiles para justificar la instalación. De no existir justificación válida, el software será removido y se aplicarán las sanciones correspondientes.
+
+---
+
+**Contacto — Soporte IT:**
+- Portal: https://soportedesk.solucionesjuarez.internal
+- Correo: soporte-it@solucionesjuarez.com.ar
+- Slack: #soporte-it
+- Teléfono interno: 4200
+
+*La instalación de software sin autorización es una violación de las políticas de seguridad. Todo software debe ser solicitado y aprobado a través de SoporteDesk.*

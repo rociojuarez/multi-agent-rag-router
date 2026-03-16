@@ -1,0 +1,22 @@
+# LangChain stack (todas usan langchain-core 0.2.x)
+langchain==0.2.0
+langchain-openai==0.1.8
+langchain-community>=0.2.0,<0.3
+langgraph>=0.2.0,<0.3
+
+# Observabilidad y DB
+langfuse==2.7.0
+chromadb==0.4.24
+
+# OpenAI y utilidades
+openai==1.30.0
+tiktoken>=0.7,<1
+python-dotenv>=1.0.0
+pydantic==2.6.3
+
+# NumPy (wheels para Python 3.12; chromadb lo usa)
+numpy>=1.26.0,<2
+
+# Jupyter
+jupyter==1.0.0
+ipykernel>=6.29.0

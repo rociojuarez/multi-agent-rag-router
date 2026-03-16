@@ -1,0 +1,126 @@
+# Soluciones Juárez S.A. — Política de Vacaciones y Licencias con Goce de Haberes
+
+**Código de Política:** RRHH-POL-003  
+**Fecha de Vigencia:** 1 de enero de 2024  
+**Última Revisión:** 15 de marzo de 2024  
+**Responsable:** Dirección de Recursos Humanos  
+**Alcance:** Todo el personal en relación de dependencia (jornada completa y parcial mínima de 30 hs/semana)  
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece las normas, plazos y procedimientos que regulan el otorgamiento, solicitud y uso de las vacaciones anuales y licencias con goce de haberes en Soluciones Juárez S.A. El cumplimiento de esta política es obligatorio y su inobservancia constituye falta disciplinaria.
+
+Soluciones Juárez S.A. otorga los beneficios previstos por la Ley de Contrato de Trabajo N° 20.744 y, en los casos que corresponda, extiende beneficios adicionales conforme a lo detallado en este documento.
+
+## 2. Asignación de Días de Vacaciones
+
+La cantidad de días corridos de vacaciones anuales se determina según la antigüedad del empleado computada al 31 de diciembre del año al que correspondan:
+
+- Hasta 5 años de antigüedad: 14 días corridos
+- De 5 a 10 años de antigüedad: 21 días corridos
+- De 10 a 20 años de antigüedad: 28 días corridos
+- Más de 20 años de antigüedad: 35 días corridos
+
+Para acceder al período completo de vacaciones, el empleado deberá haber prestado servicios durante al menos la mitad de los días hábiles del año calendario. De no cumplirse este requisito, le corresponderá 1 día de vacaciones por cada 20 días trabajados.
+
+Soluciones Juárez S.A. no reconoce días adicionales de vacaciones fuera de lo aquí establecido, salvo disposición expresa de la Dirección General mediante comunicación escrita.
+
+## 3. Período de Otorgamiento
+
+Las vacaciones se otorgan dentro del período comprendido entre el 1 de octubre y el 30 de abril del año siguiente, conforme lo dispone la legislación vigente. La empresa se reserva el derecho exclusivo de determinar las fechas de inicio de las vacaciones de cada empleado, notificando con un mínimo de 45 días de anticipación.
+
+El empleado podrá elevar una solicitud de preferencia de fechas a través del sistema RRHHConnect, pero dicha solicitud no genera derecho adquirido alguno. La aprobación queda sujeta a las necesidades operativas del área y a la decisión del responsable directo, quien deberá registrar su aprobación o rechazo en el sistema dentro de los 5 días hábiles posteriores a la solicitud.
+
+**Queda terminantemente prohibido** iniciar el período vacacional sin la confirmación formal registrada en RRHHConnect. El abandono del puesto de trabajo sin autorización previa será considerado ausencia injustificada y dará lugar a las sanciones correspondientes.
+
+## 4. Fraccionamiento
+
+Las vacaciones podrán fraccionarse en un máximo de dos períodos, siempre que uno de ellos no sea inferior a 10 días corridos. El fraccionamiento requiere autorización expresa del jefe directo y del Director del área, ambas registradas en RRHHConnect.
+
+No se autorizará fraccionamiento en más de dos períodos bajo ninguna circunstancia, salvo disposición excepcional de la Dirección de Recursos Humanos debidamente fundamentada por escrito.
+
+## 5. Acumulación y Vencimiento
+
+Queda prohibida la acumulación de vacaciones de un período a otro. Los días no gozados dentro del plazo legal vencen el 30 de abril del año siguiente sin derecho a compensación económica, salvo en los supuestos previstos por la ley.
+
+En caso de que la empresa, por razones operativas, no pudiera otorgar las vacaciones dentro del período legal, se documentará fehacientemente y se reprogramarán dentro de los 30 días hábiles siguientes con intervención de la Dirección de Recursos Humanos.
+
+El empleado que no solicite ni utilice sus vacaciones dentro del plazo establecido no tendrá derecho a reclamar compensación posterior, excepto que demuestre que la omisión fue causada exclusivamente por decisión de la empresa.
+
+## 6. Períodos de Restricción
+
+Soluciones Juárez S.A. establece los siguientes períodos de restricción durante los cuales no se autorizarán vacaciones salvo causa de fuerza mayor debidamente acreditada:
+
+- **Cierre trimestral contable:** últimas 2 semanas de marzo, junio, septiembre y diciembre (aplica a Finanzas y Administración)
+- **Lanzamientos de producto:** ventanas definidas por la Dirección de Tecnología, comunicadas con 60 días de anticipación vía correo corporativo
+- **Auditorías externas:** durante el período de auditoría anual SOC 2 (aplica a Tecnología, Seguridad y Legal)
+
+La Dirección de Recursos Humanos publicará el calendario anual de restricciones en RRHHConnect antes del 15 de febrero de cada año. El desconocimiento de dicho calendario no exime al empleado de su cumplimiento.
+
+## 7. Licencias Especiales con Goce de Haberes
+
+Además de las vacaciones anuales, Soluciones Juárez S.A. reconoce las siguientes licencias conforme a la legislación vigente y al convenio colectivo aplicable:
+
+- **Nacimiento de hijo:** 2 días corridos (padre no gestante)
+- **Matrimonio:** 10 días corridos
+- **Fallecimiento de cónyuge, hijo o padre:** 3 días corridos
+- **Fallecimiento de hermano:** 1 día
+- **Examen universitario:** 2 días corridos por examen, con un máximo de 10 días por año calendario. El empleado deberá presentar constancia de examen emitida por la institución educativa dentro de las 48 horas posteriores. La no presentación de la constancia implicará el descuento del día como ausencia injustificada.
+- **Mudanza:** 1 día (requiere presentar contrato de alquiler o escritura)
+- **Donación de sangre:** 1 día (requiere presentar certificado del centro de extracción)
+
+Toda licencia especial debe ser notificada al jefe directo con la mayor anticipación posible y registrada en RRHHConnect adjuntando la documentación respaldatoria. La empresa se reserva el derecho de verificar la veracidad de la documentación presentada.
+
+## 8. Licencias por Enfermedad
+
+Las ausencias por enfermedad o accidente inculpable se rigen por lo dispuesto en los artículos 208 a 213 de la Ley de Contrato de Trabajo. El empleado deberá:
+
+1. Notificar su ausencia al jefe directo y a RRHH antes de las 09:00 del día de la inasistencia, por correo electrónico a rrhh@solucionesjuarez.com.ar o mediante el canal de Slack #avisos-rrhh.
+2. Indicar su domicilio para el eventual control médico domiciliario. El incumplimiento de esta obligación o la negativa al control médico faculta a la empresa a no abonar la remuneración correspondiente al período de ausencia.
+3. Presentar certificado médico con diagnóstico, tratamiento y días de reposo dentro de las 48 horas de reintegrado.
+
+Ausencias de 3 o más días consecutivos requieren certificado médico con firma, matrícula y sello del profesional. Soluciones Juárez S.A. podrá disponer la revisión por médico laboral de la empresa en cualquier caso.
+
+Las ausencias reiteradas sin justificación adecuada, o los patrones sospechosos de inasistencias (por ejemplo, ausencias sistemáticas los viernes o lunes), serán objeto de investigación por parte de Recursos Humanos y podrán derivar en sanciones disciplinarias.
+
+## 9. Feriados Nacionales
+
+Soluciones Juárez S.A. respeta todos los feriados nacionales establecidos por el Poder Ejecutivo Nacional para el año calendario vigente. La lista actualizada de feriados se publica en RRHHConnect antes del 31 de enero de cada año.
+
+El personal convocado a prestar servicios en día feriado percibirá su remuneración con el recargo del 100% conforme a la legislación vigente. La convocatoria deberá realizarse con un mínimo de 72 horas de anticipación y contar con la autorización del Director del área. La negativa injustificada a prestar servicios en feriado cuando se ha cursado convocatoria en tiempo y forma será considerada falta grave.
+
+## 10. Liquidación de Vacaciones por Egreso
+
+En caso de extinción del vínculo laboral por cualquier causa, el empleado tendrá derecho al cobro proporcional de las vacaciones no gozadas, calculado conforme al artículo 156 de la Ley de Contrato de Trabajo. Dicho importe será incluido en la liquidación final.
+
+No se autorizará el uso de días de vacaciones durante el período de preaviso, salvo acuerdo expreso y documentado entre ambas partes.
+
+## 11. Incumplimientos y Sanciones
+
+El incumplimiento de las disposiciones contenidas en esta política podrá dar lugar a las siguientes medidas disciplinarias, según la gravedad de la falta:
+
+- **Apercibimiento escrito:** primer incumplimiento menor (ej.: solicitud fuera de término)
+- **Suspensión de 1 a 5 días sin goce de haberes:** incumplimiento reiterado o ausencia sin justificación
+- **Suspensión de 5 a 30 días sin goce de haberes:** falsificación de documentación respaldatoria, abandono de puesto sin autorización
+- **Despido con causa:** reincidencia en faltas graves o conducta dolosa
+
+Toda sanción será comunicada por escrito y registrada en el legajo personal del empleado en RRHHConnect.
+
+## 12. Disposiciones Finales
+
+La Dirección de Recursos Humanos es el único órgano autorizado a interpretar el alcance de la presente política. Cualquier situación no contemplada expresamente será resuelta por la Dirección de Recursos Humanos en consulta con el área Legal, y su decisión será inapelable en el ámbito interno.
+
+La presente política podrá ser modificada en cualquier momento por decisión de la Dirección General. Las modificaciones serán comunicadas por correo electrónico corporativo y publicadas en RRHHConnect con una anticipación mínima de 15 días hábiles previos a su entrada en vigencia.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**  
+- Correo: rrhh@solucionesjuarez.com.ar  
+- Sistema: https://rrhhconnect.solucionesjuarez.internal  
+- Slack: #avisos-rrhh (solo para notificaciones de ausencia)  
+- Teléfono interno: 4500  
+
+*El desconocimiento de esta política no exime de su cumplimiento. Todo el personal en relación de dependencia tiene la obligación de leer, comprender y cumplir íntegramente las disposiciones aquí establecidas.*

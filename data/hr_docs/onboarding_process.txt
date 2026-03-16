@@ -1,0 +1,154 @@
+# Soluciones Juárez S.A. — Proceso de Inducción para Nuevos Empleados
+
+**Código de Política:** RRHH-POL-005  
+**Fecha de Vigencia:** 1 de enero de 2024  
+**Última Revisión:** 20 de febrero de 2024  
+**Responsable:** Dirección de Recursos Humanos  
+**Alcance:** Todo nuevo ingresante en relación de dependencia  
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+El presente documento establece el proceso obligatorio de inducción que todo nuevo empleado de Soluciones Juárez S.A. debe completar durante sus primeros 90 días corridos desde la fecha de ingreso. La inducción tiene como finalidad integrar al empleado a la cultura organizacional, capacitarlo en las herramientas y procesos internos, y establecer las expectativas de desempeño.
+
+El incumplimiento de las etapas de inducción dentro de los plazos aquí establecidos será comunicado al jefe directo y a la Dirección de Recursos Humanos, pudiendo afectar la evaluación del período de prueba.
+
+## 2. Período de Prueba
+
+Conforme al artículo 92 bis de la Ley de Contrato de Trabajo N° 20.744, los primeros 3 meses de la relación laboral constituyen período de prueba. Durante este período:
+
+- Cualquiera de las partes podrá extinguir la relación sin expresión de causa y sin derecho a indemnización, con preaviso de 15 días.
+- El empleado tendrá acceso a todos los beneficios y herramientas necesarias para el desempeño de sus funciones.
+- Se realizarán evaluaciones obligatorias en los días 30, 60 y 90 (ver Sección 6).
+
+La superación del período de prueba no es automática. Requiere aprobación formal del jefe directo mediante el formulario PT-001 en RRHHConnect.
+
+## 3. Documentación de Ingreso
+
+Antes de su primer día de trabajo o, a más tardar, durante las primeras 48 horas hábiles, el nuevo empleado deberá presentar en la Dirección de Recursos Humanos la siguiente documentación:
+
+1. DNI original y 2 copias (frente y dorso)
+2. CUIL (constancia de la ANSES)
+3. Certificado de domicilio actualizado (antigüedad no mayor a 30 días)
+4. Constancia de CBU para depósito de haberes
+5. Certificado de estudios (título máximo alcanzado)
+6. Certificado de antecedentes penales (antigüedad no mayor a 30 días)
+7. Apto médico emitido por el servicio de medicina laboral designado por la empresa
+8. Fotografía 4x4 color (fondo blanco)
+9. Datos del grupo familiar y beneficiarios de obra social
+10. Firma del contrato de trabajo y del acuerdo de confidencialidad (NDA)
+
+La falta de entrega de cualquiera de estos documentos dentro del plazo establecido impedirá la habilitación de accesos a sistemas internos y podrá retrasar el alta en la obra social y el sistema de liquidación de haberes.
+
+## 4. Cronograma de Inducción — Primeros 90 Días
+
+### Semana 1: Integración Administrativa
+
+| Día | Actividad | Responsable |
+|-----|-----------|-------------|
+| Día 1 | Bienvenida institucional y recorrida de oficinas | RRHH |
+| Día 1 | Entrega de credencial, equipo de trabajo y kit de bienvenida | Administración / IT |
+| Día 1 | Alta en sistemas: RRHHConnect, correo corporativo, Slack, SoporteDesk | Soporte IT |
+| Día 1 | Firma de políticas obligatorias (código de conducta, seguridad informática, confidencialidad) | RRHH |
+| Día 2 | Capacitación en herramientas internas: Slack, Google Workspace, Jira | Soporte IT |
+| Día 3 | Reunión con jefe directo: presentación de objetivos del período de prueba | Jefe directo |
+| Día 4–5 | Lectura obligatoria del Manual del Empleado (disponible en RRHHConnect) | Empleado |
+
+### Semanas 2–4: Capacitación Funcional
+
+- Asignación de un mentor del área (designado por el jefe directo)
+- Capacitación específica en procesos y herramientas del puesto
+- Acceso a la documentación técnica del área en la base de conocimiento interna
+- Participación como observador en reuniones de equipo
+- Completar los módulos obligatorios de capacitación en RRHHConnect:
+  - Módulo 1: Cultura y valores de Soluciones Juárez (duración: 45 min)
+  - Módulo 2: Seguridad de la información y protección de datos (duración: 60 min)
+  - Módulo 3: Prevención de acoso laboral y protocolo de denuncia (duración: 30 min)
+  - Módulo 4: Compliance y ética empresarial (duración: 45 min)
+
+Todos los módulos deben completarse antes del día 20. El sistema registra automáticamente la fecha y hora de finalización. La no completitud dentro del plazo será informada al jefe directo.
+
+### Semanas 5–8: Integración Operativa
+
+- Asunción gradual de responsabilidades completas del puesto
+- Participación activa en reuniones de equipo y proyectos asignados
+- Reunión quincenal de seguimiento con el mentor asignado
+- Evaluación intermedia en el día 60 (ver Sección 6)
+
+### Semanas 9–12: Consolidación
+
+- Desempeño autónomo en las funciones del puesto
+- Presentación de un breve informe de autoevaluación (máx. 1 página) sobre logros, dificultades y observaciones del proceso de inducción
+- Evaluación final en el día 90 (ver Sección 6)
+- Decisión formal de confirmación o desvinculación
+
+## 5. Responsabilidades
+
+### Del nuevo empleado:
+- Completar toda la documentación de ingreso en tiempo y forma
+- Asistir a todas las actividades de inducción programadas
+- Completar los módulos obligatorios de capacitación dentro de los plazos
+- Comunicar cualquier dificultad o necesidad al jefe directo o a RRHH
+
+### Del jefe directo:
+- Definir y comunicar los objetivos del período de prueba dentro de la primera semana
+- Designar un mentor del área
+- Realizar las evaluaciones de los días 30, 60 y 90
+- Completar el formulario PT-001 de confirmación o no confirmación en RRHHConnect
+
+### Del mentor asignado:
+- Acompañar al nuevo empleado durante las primeras 8 semanas
+- Realizar reuniones quincenales de seguimiento y registrarlas en RRHHConnect
+- Informar al jefe directo sobre dificultades de adaptación detectadas
+
+### De Recursos Humanos:
+- Coordinar la logística del ingreso (equipo, accesos, documentación)
+- Verificar la completitud de la documentación y los módulos de capacitación
+- Realizar seguimiento del cumplimiento del cronograma de inducción
+
+## 6. Evaluaciones del Período de Prueba
+
+Se realizarán tres evaluaciones obligatorias, todas registradas en RRHHConnect mediante el formulario EP-001:
+
+**Evaluación Día 30 — Adaptación Inicial:**
+- Puntualidad y asistencia
+- Integración con el equipo
+- Completitud de módulos de capacitación obligatorios
+- Comprensión básica de los procesos del área
+
+**Evaluación Día 60 — Desempeño Intermedio:**
+- Avance en los objetivos definidos para el período de prueba
+- Calidad del trabajo entregado
+- Proactividad y autonomía creciente
+- Feedback del mentor asignado
+
+**Evaluación Día 90 — Decisión Final:**
+- Cumplimiento de los objetivos del período de prueba
+- Alineación con los valores y la cultura de Soluciones Juárez
+- Competencias técnicas y blandas demostradas
+- Recomendación del jefe directo: confirmación o desvinculación
+
+La calificación utiliza la escala de 1 a 5:
+- 1 – Insatisfactorio
+- 2 – Necesita mejora significativa
+- 3 – Cumple parcialmente
+- 4 – Cumple satisfactoriamente
+- 5 – Supera las expectativas
+
+Un promedio inferior a 3.0 en la evaluación del día 90 resultará en la no confirmación del empleado, salvo justificación excepcional del Director del área aprobada por la Dirección de Recursos Humanos.
+
+## 7. Incumplimientos
+
+La no asistencia injustificada a las actividades de inducción, la falta de completitud de los módulos obligatorios de capacitación o la no entrega de la documentación de ingreso constituyen faltas que serán consideradas en la evaluación del período de prueba y podrán derivar en la no confirmación del empleado.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**  
+- Correo: rrhh@solucionesjuarez.com.ar  
+- Sistema: https://rrhhconnect.solucionesjuarez.internal  
+- Slack: #nuevos-ingresos  
+- Teléfono interno: 4500  
+
+*El desconocimiento de este proceso no exime de su cumplimiento.*

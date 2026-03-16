@@ -1,0 +1,109 @@
+# Soluciones Juárez S.A. — Criterios de Promoción y Crecimiento Profesional
+
+**Código de Política:** RRHH-POL-015
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 28 de febrero de 2024
+**Responsable:** Dirección de Recursos Humanos
+**Alcance:** Todo el personal en relación de dependencia
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece los criterios, requisitos y procedimientos para las promociones de puesto y nivel en Soluciones Juárez S.A. Las promociones no son automáticas por antigüedad ni por desempeño aislado. Constituyen decisiones estratégicas basadas en la evaluación integral del empleado, la disponibilidad de la posición y las necesidades de la organización.
+
+Ningún jefe directo, Director ni Gerente está facultado para comprometer verbalmente una promoción. Solo la Dirección de Recursos Humanos, con aprobación de la Dirección General, puede formalizar una promoción.
+
+## 2. Estructura de Niveles
+
+Soluciones Juárez S.A. opera con una estructura de niveles dual:
+
+### 2.1 Track de Contribuidor Individual (IC)
+Para empleados cuyo crecimiento se basa en la profundización de competencias técnicas:
+
+| Nivel | Denominación | Antigüedad Mínima en Nivel Anterior |
+|-------|-------------|--------------------------------------|
+| IC-1 | Junior | Ingreso |
+| IC-2 | Semi-Senior | 18 meses en IC-1 |
+| IC-3 | Senior | 24 meses en IC-2 |
+| IC-4 | Lead / Especialista | 24 meses en IC-3 |
+| IC-5 | Principal / Staff | 36 meses en IC-4 |
+
+### 2.2 Track de Gestión (Management)
+Para empleados que asumen responsabilidades de liderazgo y gestión de personas:
+
+| Nivel | Denominación | Requisito Previo |
+|-------|-------------|------------------|
+| M-1 | Team Lead | Mínimo nivel IC-3 + capacitación en liderazgo |
+| M-2 | Gerente de Área | 24 meses en M-1 + gestión de al menos 5 reportes directos |
+| M-3 | Director | 36 meses en M-2 + aprobación de Dirección General |
+
+El pasaje del track IC al track de Gestión no es reversible sin aprobación de la Dirección de Recursos Humanos. Un empleado que retorne al track IC mantendrá el nivel IC equivalente al momento del cambio, sin garantía de conservar el nivel de management.
+
+## 3. Requisitos para Promoción
+
+Para ser considerado para una promoción, el empleado debe cumplir todos los siguientes requisitos:
+
+### 3.1 Requisitos Obligatorios (eliminatorios)
+1. Cumplir la antigüedad mínima en el nivel actual (ver Sección 2).
+2. Haber obtenido calificación mínima de 3.5 ("Destacado") en las últimas 2 evaluaciones de desempeño consecutivas.
+3. No tener sanciones disciplinarias vigentes en los últimos 12 meses.
+4. Haber completado todas las capacitaciones obligatorias de su nivel actual.
+5. Contar con la recomendación formal del jefe directo, registrada en RRHHConnect.
+
+### 3.2 Requisitos Deseables (ponderan positivamente)
+- Certificaciones técnicas relevantes para el puesto objetivo
+- Participación como mentor de empleados Junior o Semi-Senior
+- Liderazgo de proyectos transversales o de alto impacto
+- Contribución documentada a mejoras de procesos o innovación
+- Feedback positivo de pares y áreas con las que colabora (evaluación 360° cuando aplique)
+
+## 4. Proceso de Promoción
+
+### 4.1 Ventana de Promociones
+Las promociones se procesan exclusivamente en dos ventanas anuales:
+- **Ventana 1:** abril (posterior a la evaluación ES2)
+- **Ventana 2:** octubre (posterior a la evaluación ES1)
+
+No se procesan promociones fuera de estas ventanas, salvo situaciones excepcionales aprobadas por la Dirección General (por ejemplo, retención de talento crítico con oferta laboral externa verificable).
+
+### 4.2 Etapas del Proceso
+1. **Nominación:** El jefe directo nomina al empleado mediante el formulario PROM-001 en RRHHConnect, fundamentando cada requisito obligatorio y adjuntando evidencia.
+2. **Revisión por RRHH:** La Dirección de Recursos Humanos valida el cumplimiento de los requisitos obligatorios. Si no se cumplen, la nominación es rechazada y se notifica al jefe directo con el detalle de los requisitos faltantes.
+3. **Comité de Calibración:** Las nominaciones aprobadas por RRHH pasan al Comité de Calibración, integrado por los Directores de área y el Director de RRHH. El comité evalúa la consistencia de las promociones entre áreas y prioriza según presupuesto disponible.
+4. **Aprobación:** La Dirección General aprueba las promociones finales.
+5. **Comunicación:** RRHH notifica al empleado y al jefe directo. La promoción se hace efectiva el primer día del mes siguiente a la aprobación.
+
+### 4.3 Ajuste Salarial por Promoción
+Toda promoción de nivel incluye un ajuste salarial mínimo del 10% sobre el salario bruto anterior, o el mínimo de la banda salarial del nuevo nivel (el mayor de ambos). Las bandas salariales se revisan anualmente y están disponibles para consulta de los Gerentes y Directores en RRHHConnect.
+
+## 5. Promociones Denegadas
+
+Cuando una nominación sea rechazada en cualquier etapa del proceso, el jefe directo recibirá un informe detallado con los motivos del rechazo y las recomendaciones para el desarrollo del empleado. Este informe debe compartirse con el empleado en una reunión de feedback dentro de los 10 días hábiles.
+
+El empleado podrá ser re-nominado en la siguiente ventana de promociones si ha subsanado los motivos del rechazo.
+
+Un empleado que sea rechazado para promoción en 3 ventanas consecutivas deberá acordar con su jefe directo y RRHH un plan de desarrollo específico antes de ser nominado nuevamente.
+
+## 6. Promociones por Concurso Interno
+
+Cuando se genere una vacante de nivel M-1 o superior, Soluciones Juárez S.A. dará prioridad al concurso interno antes de recurrir a búsqueda externa. El proceso de concurso interno incluye:
+
+1. Publicación de la vacante en RRHHConnect y en el canal de Slack #oportunidades-internas durante un mínimo de 10 días hábiles.
+2. Postulación voluntaria del empleado con CV actualizado y carta de motivación.
+3. Entrevista con el jefe del área destino y con la Dirección de RRHH.
+4. Evaluación de competencias técnicas y de liderazgo (según el puesto).
+5. Decisión final comunicada a todos los postulantes dentro de los 15 días hábiles posteriores al cierre de entrevistas.
+
+La postulación a concursos internos no requiere autorización del jefe directo actual, pero el empleado deberá informarle una vez que avance a la etapa de entrevistas.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**
+- Correo: rrhh@solucionesjuarez.com.ar
+- Sistema: https://rrhhconnect.solucionesjuarez.internal > Sección "Carrera Profesional"
+- Slack: #oportunidades-internas (solo publicaciones de vacantes)
+- Teléfono interno: 4500
+
+*Las promociones son decisiones de la organización. La antigüedad y el buen desempeño son condiciones necesarias pero no suficientes.*

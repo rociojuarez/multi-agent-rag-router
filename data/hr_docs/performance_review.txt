@@ -1,0 +1,159 @@
+# Soluciones Juárez S.A. — Política de Evaluación de Desempeño
+
+**Código de Política:** RRHH-POL-008  
+**Fecha de Vigencia:** 1 de enero de 2024  
+**Última Revisión:** 5 de marzo de 2024  
+**Responsable:** Dirección de Recursos Humanos  
+**Alcance:** Todo el personal en relación de dependencia con más de 3 meses de antigüedad  
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política regula el proceso de evaluación de desempeño de Soluciones Juárez S.A. La evaluación de desempeño es un instrumento de gestión obligatorio cuyo propósito es medir el rendimiento individual, identificar brechas de competencias, determinar elegibilidad para promociones y ajustes salariales, y documentar el historial de performance de cada empleado.
+
+La participación en el proceso de evaluación es obligatoria tanto para el evaluado como para el evaluador. La no participación injustificada de cualquiera de las partes será considerada falta y registrada en el legajo correspondiente.
+
+## 2. Ciclo de Evaluación
+
+Soluciones Juárez S.A. realiza dos ciclos formales de evaluación por año calendario:
+
+- **Evaluación Semestral 1 (ES1):** Período evaluado: enero a junio. Ejecución: primera quincena de julio.
+- **Evaluación Semestral 2 (ES2):** Período evaluado: julio a diciembre. Ejecución: primera quincena de enero del año siguiente.
+
+Adicionalmente, se realizan **evaluaciones extraordinarias** en los siguientes casos:
+- Finalización del período de prueba (día 90)
+- Solicitud de promoción o cambio de puesto
+- Inicio de un Plan de Mejora de Desempeño (PIP)
+- Solicitud fundamentada del jefe directo o de la Dirección de Recursos Humanos
+
+El calendario de evaluaciones se publica en RRHHConnect antes del 15 de enero de cada año. Los plazos son improrrogables.
+
+## 3. Participantes del Proceso
+
+### 3.1 Evaluado
+Todo empleado con más de 90 días de antigüedad. Debe completar su autoevaluación dentro de los plazos establecidos y participar de la reunión de feedback con su jefe directo.
+
+### 3.2 Evaluador Principal
+El jefe directo del empleado. Es responsable de:
+- Completar la evaluación en RRHHConnect dentro del plazo
+- Fundamentar cada calificación con evidencia concreta (entregables, métricas, incidentes documentados)
+- Conducir la reunión de feedback
+- Definir los objetivos para el siguiente período
+
+### 3.3 Evaluador Secundario (opcional)
+El Director del área o un líder técnico que haya trabajado directamente con el evaluado. Su participación es a solicitud del evaluador principal o de Recursos Humanos.
+
+### 3.4 Recursos Humanos
+Supervisa el cumplimiento del proceso, valida la consistencia de las calificaciones entre áreas (calibración), y archiva los resultados en el legajo digital del empleado.
+
+## 4. Metodología de Evaluación
+
+La evaluación se compone de tres dimensiones, cada una con un peso específico en la calificación final:
+
+### 4.1 Cumplimiento de Objetivos (50%)
+Se evalúa el grado de cumplimiento de los objetivos específicos definidos al inicio del período. Los objetivos deben ser SMART (Específicos, Medibles, Alcanzables, Relevantes, con Plazo). Cada empleado debe tener entre 3 y 5 objetivos registrados en RRHHConnect.
+
+Escala de cumplimiento:
+- 0% a 40%: No cumplido
+- 41% a 70%: Parcialmente cumplido
+- 71% a 90%: Cumplido
+- 91% a 100%: Cumplido con excelencia
+- Más de 100%: Superado (aplica cuando se exceden las metas cuantitativas)
+
+### 4.2 Competencias Organizacionales (30%)
+Se evalúan las siguientes competencias core de Soluciones Juárez S.A.:
+
+1. **Orientación a resultados:** Capacidad de entregar trabajo de calidad dentro de los plazos.
+2. **Trabajo en equipo:** Colaboración efectiva con pares y otras áreas.
+3. **Comunicación:** Claridad, oportunidad y profesionalismo en la comunicación oral y escrita.
+4. **Resolución de problemas:** Capacidad de identificar problemas, analizar alternativas y proponer soluciones.
+5. **Adaptabilidad:** Respuesta ante cambios de prioridades, procesos o herramientas.
+6. **Cumplimiento normativo:** Adhesión a las políticas internas, procedimientos y regulaciones aplicables.
+
+Cada competencia se califica de 1 a 5 (ver Sección 5).
+
+### 4.3 Competencias Técnicas del Puesto (20%)
+Se evalúan entre 3 y 5 competencias técnicas específicas del rol, definidas en la descripción de puesto vigente en RRHHConnect. Ejemplos: dominio de lenguajes de programación, conocimiento regulatorio, gestión de proyectos, atención al cliente.
+
+## 5. Escala de Calificación
+
+Todas las dimensiones utilizan la siguiente escala unificada:
+
+| Calificación | Descriptor | Definición |
+|:---:|---|---|
+| 1 | Insatisfactorio | No cumple los requisitos mínimos del puesto. Requiere intervención inmediata. |
+| 2 | Necesita mejora | Cumple parcialmente. Presenta brechas significativas que deben corregirse. |
+| 3 | Competente | Cumple con las expectativas del puesto de manera consistente. |
+| 4 | Destacado | Supera las expectativas de manera frecuente. Referente en su equipo. |
+| 5 | Excepcional | Desempeño sobresaliente sostenido. Candidato a promoción o reconocimiento especial. |
+
+La calificación final ponderada se calcula automáticamente en RRHHConnect y determina la categoría de desempeño del empleado:
+
+- **1.0 a 1.9 — Crítico:** Ingreso obligatorio a Plan de Mejora de Desempeño (PIP)
+- **2.0 a 2.9 — Bajo:** Plan de desarrollo con seguimiento mensual
+- **3.0 a 3.4 — Competente:** Cumple expectativas. Elegible para ajuste salarial estándar.
+- **3.5 a 4.4 — Destacado:** Elegible para ajuste salarial por mérito y/o bonificación.
+- **4.5 a 5.0 — Excepcional:** Elegible para promoción, bonificación y/o asignación de proyectos estratégicos.
+
+## 6. Plan de Mejora de Desempeño (PIP)
+
+Los empleados con calificación final inferior a 2.0 ingresarán obligatoriamente a un Plan de Mejora de Desempeño (Performance Improvement Plan). El PIP:
+
+- Tiene una duración de 60 días corridos
+- Define objetivos específicos de mejora con indicadores medibles
+- Establece reuniones de seguimiento semanales con el jefe directo
+- Se documenta íntegramente en RRHHConnect mediante el formulario PIP-001
+- Requiere la aprobación de la Dirección de Recursos Humanos antes de su inicio
+
+Al finalizar el PIP, se realiza una evaluación extraordinaria:
+- Si el empleado alcanza una calificación de 3.0 o superior: se cierra el PIP y se reintegra al ciclo normal.
+- Si el empleado no alcanza la calificación mínima de 3.0: la empresa podrá iniciar el proceso de desvinculación conforme a la legislación vigente.
+
+Un empleado que ingrese a PIP dos veces en un período de 18 meses consecutivos podrá ser desvinculado al cierre del segundo PIP, independientemente del resultado.
+
+## 7. Reunión de Feedback
+
+El evaluador principal debe realizar una reunión presencial o por videollamada con el evaluado dentro de los 10 días hábiles posteriores al cierre de la evaluación en el sistema. La reunión debe:
+
+- Durar un mínimo de 30 minutos
+- Cubrir los resultados de las tres dimensiones evaluadas
+- Incluir evidencia concreta para fundamentar las calificaciones
+- Definir los objetivos para el siguiente período
+- Registrar los puntos principales en el acta de feedback en RRHHConnect
+
+El evaluado tiene derecho a expresar su desacuerdo con la calificación recibida. Si no se alcanza acuerdo, el empleado puede solicitar una revisión ante la Dirección de Recursos Humanos dentro de los 5 días hábiles siguientes a la reunión. La decisión de RRHH será definitiva.
+
+## 8. Confidencialidad
+
+Los resultados de las evaluaciones de desempeño son estrictamente confidenciales. Solo tienen acceso:
+
+- El empleado evaluado (su propia evaluación)
+- El evaluador principal
+- El Director del área
+- La Dirección de Recursos Humanos
+- La Dirección General (solo datos agregados y casos críticos)
+
+Compartir resultados de evaluaciones propias o ajenas con personas no autorizadas constituye violación de la política de confidencialidad y será sancionada conforme al Código de Conducta (RRHH-POL-001).
+
+## 9. Relación con Compensaciones
+
+Los resultados de la evaluación de desempeño son el principal insumo para las decisiones de:
+
+- Ajustes salariales anuales (proceso de revisión salarial en abril)
+- Bonificaciones por desempeño (cuando aplique, según resultados de la empresa)
+- Promociones de puesto y/o nivel
+- Asignación a proyectos estratégicos o de alta visibilidad
+
+Una calificación inferior a 3.0 en la última evaluación inhabilita al empleado para recibir ajustes salariales por mérito o bonificaciones, salvo decisión excepcional de la Dirección General.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**  
+- Correo: rrhh@solucionesjuarez.com.ar  
+- Sistema: https://rrhhconnect.solucionesjuarez.internal > Sección "Evaluaciones"  
+- Slack: #consultas-evaluaciones (habilitado únicamente durante períodos de evaluación)  
+- Teléfono interno: 4500  
+
+*La participación en el proceso de evaluación de desempeño es obligatoria e inexcusable. La no participación será considerada falta disciplinaria.*

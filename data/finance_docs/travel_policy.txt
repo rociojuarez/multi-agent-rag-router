@@ -1,0 +1,145 @@
+# Soluciones Juárez S.A. — Política de Viajes Corporativos
+
+**Código de Política:** FIN-POL-003
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 1 de marzo de 2024
+**Responsable:** Dirección de Finanzas y Administración
+**Alcance:** Todo el personal que deba trasladarse fuera de su ciudad de trabajo habitual por motivos laborales
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política regula la planificación, autorización, ejecución y rendición de los viajes corporativos de Soluciones Juárez S.A. Todo viaje realizado en nombre de la empresa debe ajustarse a las condiciones aquí establecidas. Los gastos de viaje que no cumplan esta política no serán reembolsados.
+
+Soluciones Juárez S.A. prioriza la eficiencia en los costos de viaje sin comprometer la seguridad ni la productividad del empleado. Se espera que todo empleado aplique criterio de austeridad y racionalidad en las decisiones de gasto durante un viaje corporativo.
+
+## 2. Autorización Previa
+
+Todo viaje corporativo requiere autorización previa registrada en FinanzasHub antes de incurrir en cualquier gasto:
+
+### 2.1 Viajes Nacionales
+- Solicitud mediante formulario VIAJE-001 en FinanzasHub con un mínimo de 7 días hábiles de anticipación.
+- Aprobación requerida: jefe directo.
+- Para viajes de más de 3 noches: aprobación adicional del Director del área.
+
+### 2.2 Viajes Internacionales
+- Solicitud mediante formulario VIAJE-001 en FinanzasHub con un mínimo de 15 días hábiles de anticipación.
+- Aprobación requerida: jefe directo + Director del área + Director de Finanzas.
+- Viajes a destinos con alerta migratoria o sanitaria vigente del Ministerio de Relaciones Exteriores requieren adicionalmente la aprobación de la Dirección General.
+
+### 2.3 Contenido de la Solicitud
+La solicitud de viaje debe incluir:
+- Destino, fechas de ida y vuelta
+- Propósito del viaje (reunión con cliente, evento, capacitación, auditoría, etc.)
+- Agenda preliminar de actividades
+- Presupuesto estimado desglosado (transporte, alojamiento, viáticos)
+- Justificación de por qué el viaje no puede reemplazarse por una videollamada
+
+Un viaje sin autorización previa aprobada en FinanzasHub será considerado viaje personal. Los gastos asociados no serán reembolsados y el empleado podrá recibir una sanción disciplinaria.
+
+## 3. Transporte
+
+### 3.1 Pasajes Aéreos
+- Todos los vuelos deben ser en clase económica, independientemente del nivel jerárquico del empleado, para vuelos nacionales y vuelos internacionales de hasta 6 horas de duración.
+- Clase ejecutiva (business): autorizada únicamente para vuelos internacionales de más de 6 horas de duración y exclusivamente para niveles Director (M-3) y Dirección General. Los Gerentes (M-2) podrán acceder a clase ejecutiva en vuelos de más de 10 horas con aprobación del Director de Finanzas.
+- Los pasajes deben adquirirse con un mínimo de 10 días de anticipación para vuelos nacionales y 20 días para vuelos internacionales, salvo emergencias debidamente justificadas.
+- La compra de pasajes se canaliza a través de la agencia de viajes corporativa contratada (actualmente: Almundo Corporate, contacto: corporativo@almundo.com). Las compras directas por parte del empleado en sitios web de aerolíneas solo se reembolsan si el precio es igual o inferior al cotizado por la agencia, con captura de pantalla de comparación adjunta.
+- Se debe seleccionar siempre la opción más económica disponible que cumpla con los horarios operativos necesarios. La diferencia de costo por preferencia personal de horario o aerolínea no será reembolsada.
+
+### 3.2 Transporte Terrestre
+- Viajes de hasta 400 km: se privilegia el transporte terrestre (ómnibus de larga distancia en categoría semi-cama o auto corporativo del pool de la empresa).
+- Alquiler de vehículos: autorizado cuando el destino no cuenta con transporte público adecuado o cuando la agenda del viaje requiere traslados múltiples. Se contrata a través de la agencia corporativa. Categoría máxima: compacto (ej.: Chevrolet Onix o equivalente). El seguro contra todo riesgo es obligatorio.
+- Taxi/remís en destino: reembolsable contra comprobante, con un máximo de $12.000 ARS diarios en destinos nacionales.
+
+### 3.3 Kilometraje en Vehículo Personal
+Solo autorizado cuando no existan alternativas razonables de transporte. Tarifa: $150 ARS/km con un máximo de 500 km por viaje. Requiere registro detallado de origen, destino y kilómetros en el formulario VIAJE-KM en FinanzasHub. Los peajes se reembolsan contra comprobante.
+
+## 4. Alojamiento
+
+### 4.1 Hoteles
+Las reservas de alojamiento se realizan a través de la agencia corporativa o de la plataforma de reservas autorizada en FinanzasHub. Los límites por noche son:
+
+| Destino | Límite por noche (habitación estándar single) |
+|---------|----------------------------------------------|
+| CABA / Buenos Aires | $45.000 ARS |
+| Córdoba, Mendoza, Rosario | $35.000 ARS |
+| Otras ciudades nacionales | $28.000 ARS |
+| Ciudades internacionales Tier 1 (NYC, London, SF, SP) | USD 200 |
+| Ciudades internacionales Tier 2 (Santiago, Lima, Bogotá, México DF) | USD 150 |
+| Otras ciudades internacionales | USD 120 |
+
+Los límites incluyen impuestos. Las tarifas que excedan estos límites requieren aprobación previa del Director de Finanzas con justificación (por ejemplo, evento en hotel sede donde no hay alternativas cercanas).
+
+- No se autorizan habitaciones de categoría suite, ejecutiva o premium salvo para Dirección General.
+- El minibar, lavandería, spa, room service y pay-per-view no son reembolsables, salvo la lavandería en viajes de más de 5 noches (máximo $8.000 ARS por viaje).
+- El alojamiento en Airbnb o similar no está autorizado por razones de facturación y seguridad, salvo aprobación excepcional de Finanzas.
+
+### 4.2 Alojamiento en Domicilio de Familiares o Amigos
+Si el empleado opta voluntariamente por alojarse en un domicilio particular, no percibirá reembolso de alojamiento ni viáticos adicionales por este concepto.
+
+## 5. Viáticos
+
+### 5.1 Viáticos Nacionales
+El empleado percibirá un viático diario para cubrir gastos de comidas e imprevistos durante el viaje:
+
+| Destino | Viático diario |
+|---------|---------------|
+| CABA / Buenos Aires | $18.000 ARS |
+| Otras ciudades | $14.000 ARS |
+
+Los viáticos se abonan por adelantado mediante transferencia a la cuenta sueldo, previa aprobación del formulario VIAJE-001. No se requiere rendición de comprobantes individuales de comidas cuando el gasto se encuentra dentro del viático. Si el empleado incurre en gastos de comidas que excedan el viático, deberá rendir la diferencia conforme al procedimiento de rendición de gastos (FIN-POL-001), con la aprobación correspondiente.
+
+El viático no aplica en los días en que la empresa provea desayuno, almuerzo o cena (por ejemplo, eventos con catering, hoteles con desayuno incluido, cenas de equipo organizadas por la empresa). En esos casos, el viático se reduce proporcionalmente: se descuenta el 20% por desayuno provisto, 40% por almuerzo provisto y 40% por cena provista.
+
+### 5.2 Viáticos Internacionales
+
+| Destino | Viático diario |
+|---------|---------------|
+| Ciudades Tier 1 | USD 80 |
+| Ciudades Tier 2 | USD 60 |
+| Otras ciudades | USD 50 |
+
+Los viáticos internacionales se abonan en pesos argentinos al tipo de cambio oficial del Banco Nación del día de la transferencia. Aplican las mismas reglas de reducción proporcional que los viáticos nacionales.
+
+## 6. Seguro de Viaje
+
+### 6.1 Viajes Nacionales
+El empleado se encuentra cubierto por la ART durante viajes laborales dentro del territorio nacional, conforme a lo comunicado por RRHH.
+
+### 6.2 Viajes Internacionales
+La empresa contrata un seguro de viaje internacional (actualmente: Assist Card Corporate) que cubre: asistencia médica hasta USD 100.000, repatriación sanitaria, pérdida de equipaje, cancelación de vuelos y responsabilidad civil. La póliza se emite automáticamente al aprobarse el formulario VIAJE-001 para viajes internacionales. El empleado recibe la credencial y el número de póliza por correo electrónico antes de la fecha de partida.
+
+Es responsabilidad del empleado verificar que ha recibido la información del seguro antes de viajar. Viajar al exterior sin seguro vigente por omisión del empleado en verificar exime a la empresa de responsabilidad por gastos médicos o contingencias no cubiertas.
+
+## 7. Rendición Post-Viaje
+
+Dentro de los 10 días hábiles posteriores al regreso del viaje, el empleado debe completar la rendición en FinanzasHub:
+
+1. Completar el formulario VIAJE-REND en FinanzasHub.
+2. Adjuntar todos los comprobantes de gastos no cubiertos por viáticos (alojamiento, transporte, gastos excepcionales aprobados).
+3. Devolver el saldo no utilizado del adelanto de viáticos, si lo hubiere, mediante depósito en la cuenta bancaria de la empresa (datos disponibles en FinanzasHub).
+4. Si los gastos reales superaron el adelanto, FinanzasHub calcula el saldo a favor del empleado, que se abonará en el siguiente ciclo de pago.
+
+La no presentación de la rendición dentro del plazo de 10 días hábiles resultará en el descuento del adelanto de viáticos completo de la siguiente liquidación de haberes, sin perjuicio de la obligación del empleado de presentar la rendición posteriormente.
+
+## 8. Extensión Personal del Viaje
+
+El empleado podrá extender un viaje corporativo por motivos personales (por ejemplo, quedarse un fin de semana adicional en destino) bajo las siguientes condiciones:
+
+- Debe informarlo previamente en el formulario VIAJE-001 y contar con la aprobación del jefe directo.
+- Los días adicionales no generan viáticos ni cobertura de seguro de viaje.
+- El alojamiento y gastos de los días personales son a cargo exclusivo del empleado.
+- Si la extensión personal modifica el costo del pasaje aéreo, se reembolsará únicamente el valor equivalente al pasaje sin la extensión (el empleado debe adjuntar cotización comparativa).
+
+---
+
+**Contacto — Dirección de Finanzas:**
+- Correo: finanzas@solucionesjuarez.com.ar
+- Agencia corporativa: corporativo@almundo.com
+- Sistema: https://finanzashub.solucionesjuarez.internal
+- Slack: #consultas-finanzas / #viajes-corporativos
+- Teléfono interno: 4300
+
+*Todo viaje corporativo debe ser autorizado previamente. La austeridad y la transparencia son principios rectores de esta política.*

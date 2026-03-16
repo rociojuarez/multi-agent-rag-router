@@ -1,0 +1,123 @@
+# Soluciones Juárez S.A. — Política de Aprobación de Presupuestos y Compras
+
+**Código de Política:** FIN-POL-005
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 20 de enero de 2024
+**Responsable:** Dirección de Finanzas y Administración
+**Alcance:** Todo el personal con responsabilidad sobre centros de costo o autoridad de compra
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece los niveles de autorización, procedimientos y controles para la aprobación de presupuestos departamentales, la adquisición de bienes y servicios, y la contratación de proveedores en Soluciones Juárez S.A. Ninguna compra, contratación o compromiso de pago puede realizarse sin la aprobación correspondiente según los niveles aquí definidos.
+
+Todo compromiso económico asumido sin la autorización requerida será responsabilidad personal del empleado que lo haya contraído. La empresa podrá exigir el reintegro del monto y aplicar las sanciones disciplinarias que correspondan.
+
+## 2. Presupuesto Anual Departamental
+
+### 2.1 Elaboración
+El presupuesto anual de cada departamento se elabora durante el mes de noviembre del año anterior, conforme al siguiente proceso:
+
+1. La Dirección de Finanzas distribuye los lineamientos presupuestarios y las planillas de carga a cada Director de área antes del 1 de noviembre.
+2. Cada Director, en conjunto con sus Gerentes, elabora la propuesta presupuestaria de su área para el año siguiente, desglosada por trimestre y por categoría de gasto (personal, tecnología, marketing, viajes, capacitación, servicios profesionales, otros).
+3. Las propuestas se cargan en FinanzasHub > "Planificación Presupuestaria" antes del 30 de noviembre.
+4. La Dirección de Finanzas consolida las propuestas y las presenta a la Dirección General para su aprobación durante la primera quincena de diciembre.
+5. El presupuesto aprobado se comunica a cada Director antes del 20 de diciembre y se carga como presupuesto operativo en FinanzasHub para el año siguiente.
+
+### 2.2 Ejecución y Control
+Cada Director de área es responsable de la ejecución de su presupuesto. FinanzasHub muestra en tiempo real el porcentaje de ejecución por categoría y alerta cuando se alcanza el 80% y el 95% del presupuesto asignado.
+
+La superación del presupuesto asignado en cualquier categoría requiere una solicitud de ampliación presupuestaria (formulario AMP-001 en FinanzasHub), aprobada por el Director de Finanzas y, si la ampliación supera el 15% del presupuesto original de la categoría, por la Dirección General.
+
+### 2.3 Revisión de Medio Año
+En julio se realiza una revisión presupuestaria de medio año (Mid-Year Review). Cada Director presenta a Finanzas la ejecución del primer semestre y los ajustes proyectados para el segundo. Esta revisión puede resultar en reasignaciones entre categorías o entre departamentos, sujetas a la aprobación de la Dirección General.
+
+## 3. Niveles de Autorización de Compras
+
+Toda adquisición de bienes o servicios debe contar con la aprobación correspondiente según el monto total (IVA incluido):
+
+| Monto total (ARS) | Aprobación requerida |
+|--------------------|---------------------|
+| Hasta $50.000 | Jefe directo |
+| $50.001 a $200.000 | Gerente del área (M-2) |
+| $200.001 a $500.000 | Director del área (M-3) |
+| $500.001 a $2.000.000 | Director del área + Director de Finanzas |
+| $2.000.001 a $5.000.000 | Director de Finanzas + Dirección General |
+| Más de $5.000.000 | Dirección General + Directorio (según corresponda) |
+
+Para compras recurrentes (suscripciones, servicios mensuales, licencias anuales), el monto de referencia es el costo total anual estimado, no la cuota mensual. Por ejemplo, una suscripción de $100.000 ARS mensuales tiene un costo anual de $1.200.000 ARS y requiere la aprobación correspondiente a ese nivel.
+
+Las compras que se fraccionan artificialmente para evadir un nivel de autorización superior serán consideradas falta grave. Finanzas realiza controles periódicos para detectar este tipo de prácticas.
+
+## 4. Proceso de Compra
+
+### 4.1 Solicitud de Compra
+El empleado que identifique una necesidad de compra debe generar una Solicitud de Compra en FinanzasHub > "Nueva Solicitud", completando:
+
+- Descripción del bien o servicio requerido
+- Justificación de la necesidad (vinculación con objetivos del área o proyecto)
+- Cantidad requerida
+- Presupuesto estimado (con cotización de al menos 1 proveedor)
+- Centro de costo al que se imputará el gasto
+- Urgencia (estándar: 10 días hábiles / urgente: 3 días hábiles — la urgencia debe justificarse)
+
+### 4.2 Cotización Comparativa
+Para compras superiores a $100.000 ARS, es obligatorio presentar un mínimo de 3 cotizaciones de proveedores diferentes. Las cotizaciones deben:
+- Ser comparables en alcance, calidad y plazo de entrega
+- Estar vigentes (no más de 30 días de antigüedad)
+- Incluir desglose de IVA y condiciones de pago
+- Adjuntarse en FinanzasHub como documentación de respaldo de la solicitud
+
+Excepciones a la cotización comparativa:
+- Proveedor único (monopolio técnico o contractual): debe justificarse por escrito y ser aprobada por el Director de Finanzas.
+- Renovación de contrato vigente sin cambio de condiciones: no requiere nuevas cotizaciones si el contrato fue licitado originalmente.
+- Emergencias operativas que impidan la demora: aprobación del Director del área con ratificación posterior del Director de Finanzas dentro de los 5 días hábiles.
+
+### 4.3 Orden de Compra
+Una vez aprobada la solicitud con las autorizaciones correspondientes, Administración genera una Orden de Compra (OC) formal en FinanzasHub. Ningún proveedor debe recibir un encargo ni iniciar un trabajo sin OC emitida. Las facturas recibidas sin OC asociada no serán procesadas para pago.
+
+### 4.4 Recepción y Conformidad
+Al recibir el bien o servicio, el solicitante debe registrar la conformidad en FinanzasHub dentro de los 3 días hábiles. La conformidad libera la factura para su procesamiento de pago. Si el bien o servicio no cumple con lo acordado, el solicitante debe registrar una no conformidad y coordinar con Administración la resolución con el proveedor.
+
+## 5. Gestión de Proveedores
+
+### 5.1 Alta de Proveedores
+Todo proveedor nuevo debe darse de alta en FinanzasHub mediante el formulario PROV-001 antes de emitirse la primera OC. El alta requiere:
+
+- Razón social y CUIT
+- Constancia de inscripción en AFIP vigente
+- Datos bancarios para pago (CBU)
+- Certificado de no figurar en el Registro de Deudores Alimentarios Morosos (RDAM) — para proveedores individuales
+- Firma del acuerdo de confidencialidad estándar de Soluciones Juárez (para proveedores con acceso a información interna)
+
+La Dirección de Finanzas verifica la situación fiscal del proveedor ante la AFIP antes de aprobar el alta. No se darán de alta proveedores con situación fiscal irregular.
+
+### 5.2 Evaluación de Proveedores
+Administración realiza una evaluación anual de proveedores con facturación superior a $500.000 ARS anuales, basada en: cumplimiento de plazos, calidad del bien/servicio, competitividad de precios, y atención post-venta. Los proveedores con calificación inferior a 3.0 (sobre 5.0) son puestos en observación y su continuidad se revisa con el área solicitante.
+
+### 5.3 Pagos a Proveedores
+Los pagos a proveedores se procesan según las siguientes condiciones estándar:
+- Pago a 30 días de la fecha de factura, salvo acuerdo contractual diferente.
+- Los pagos se realizan mediante transferencia bancaria los días 10 y 25 de cada mes (ciclos de pago fijos).
+- Los pagos anticipados solo se autorizan para proveedores nuevos que lo requieran contractualmente, con aprobación del Director de Finanzas, y por un máximo del 30% del valor total de la OC.
+- No se realizan pagos en efectivo bajo ninguna circunstancia.
+
+## 6. Gastos de Capital (CAPEX)
+
+Las inversiones en activos fijos (equipamiento, hardware, mobiliario, obras de infraestructura) que superen los $500.000 ARS se clasifican como gastos de capital y requieren, además de la aprobación por nivel de monto:
+
+- Análisis de retorno de inversión (ROI) o justificación técnica elaborada por el área solicitante.
+- Inclusión en el plan de inversiones anual o solicitud de inversión no planificada (formulario CAPEX-001), aprobada por la Dirección General.
+- Alta del activo en el registro contable de bienes de uso, gestionado por Finanzas.
+
+---
+
+**Contacto — Dirección de Finanzas:**
+- Correo: finanzas@solucionesjuarez.com.ar
+- Sistema: https://finanzashub.solucionesjuarez.internal
+- Slack: #consultas-finanzas
+- Teléfono interno: 4300
+
+*Ningún compromiso económico es válido sin la autorización correspondiente. La transparencia y el control son pilares de la gestión financiera de Soluciones Juárez S.A.*

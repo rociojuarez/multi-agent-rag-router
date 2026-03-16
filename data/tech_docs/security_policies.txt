@@ -1,0 +1,126 @@
+# Soluciones Juárez S.A. — Política de Seguridad de la Información
+
+**Código de Política:** IT-POL-006
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 28 de febrero de 2024
+**Responsable:** Dirección de Tecnología — Seguridad Informática
+**Alcance:** Todo el personal, contratistas, pasantes y terceros con acceso a sistemas o información de la empresa
+**Clasificación:** Uso interno — Obligatorio — Crítico
+
+---
+
+## 1. Objeto
+
+La presente política establece los requisitos de seguridad de la información que todo empleado y colaborador de Soluciones Juárez S.A. debe cumplir para proteger la confidencialidad, integridad y disponibilidad de los activos de información de la empresa y de sus clientes. Esta política es de cumplimiento obligatorio y su violación constituye falta grave o gravísima según el régimen disciplinario vigente (RRHH-POL-025).
+
+Soluciones Juárez S.A. mantiene certificación SOC 2 Tipo II y se encuentra en proceso de certificación ISO 27001. El cumplimiento de esta política es requisito para el mantenimiento de ambas certificaciones.
+
+## 2. Clasificación de la Información
+
+Toda información manejada por Soluciones Juárez S.A. se clasifica en cuatro niveles:
+
+| Nivel | Etiqueta | Descripción | Ejemplos |
+|-------|----------|-------------|----------|
+| 1 | Pública | Información destinada a difusión pública | Website, blog, comunicados de prensa |
+| 2 | Interna | Información de uso interno general | Políticas internas, comunicaciones generales, organigramas |
+| 3 | Confidencial | Información restringida a personal autorizado | Datos de clientes, código fuente, reportes financieros, datos salariales |
+| 4 | Estrictamente Confidencial | Información de máxima sensibilidad | Credenciales de acceso, claves de encriptación, datos médicos de empleados, planes estratégicos, información de M&A |
+
+Todo documento, archivo o comunicación debe ser tratado según su nivel de clasificación. En caso de duda, el empleado debe tratarlo como Confidencial (Nivel 3) hasta que el propietario de la información defina su clasificación.
+
+## 3. Controles de Acceso
+
+### 3.1 Principio de Mínimo Privilegio
+Cada empleado recibe acceso únicamente a los sistemas, datos y recursos necesarios para el desempeño de sus funciones. Los accesos se revisan trimestralmente por Seguridad Informática y los jefes de cada área.
+
+### 3.2 Gestión de Cuentas
+- Cada empleado posee una cuenta individual e intransferible. Queda prohibido compartir cuentas o credenciales bajo cualquier circunstancia.
+- Las cuentas genéricas o compartidas (admin, root, servicio) están prohibidas para uso cotidiano. Solo se permiten para cuentas de servicio gestionadas por Seguridad Informática con credenciales rotadas automáticamente.
+- Las cuentas de empleados egresados se deshabilitan dentro de las 2 horas posteriores a la notificación de egreso (ver IT-POL-020 Offboarding IT).
+
+### 3.3 Autenticación Multi-Factor (MFA)
+La MFA es obligatoria para los siguientes sistemas:
+- VPN corporativa (GlobalProtect)
+- Consola de administración cloud (AWS, GCP)
+- Google Workspace (correo, Drive)
+- RRHHConnect
+- Acceso a repositorios de código (GitHub Enterprise)
+- Cualquier sistema que contenga información clasificada como Nivel 3 o 4
+
+La desactivación de MFA en cualquier sistema que lo requiera está prohibida y será investigada por Seguridad Informática.
+
+## 4. Uso Aceptable de Recursos Tecnológicos
+
+### 4.1 Correo Electrónico
+- El correo corporativo es para uso exclusivamente laboral.
+- Queda prohibido enviar información clasificada como Nivel 3 o 4 por correo electrónico sin cifrado. Para enviar información confidencial externamente, utilizar Google Workspace con la opción "Modo confidencial" activada.
+- No abrir archivos adjuntos ni hacer clic en enlaces de correos sospechosos. Reenviar cualquier correo sospechoso a phishing@solucionesjuarez.com.ar y eliminarlo.
+- El correo corporativo no debe utilizarse para registrarse en servicios personales (redes sociales, tiendas online, suscripciones).
+
+### 4.2 Navegación Web
+- El acceso a internet desde la red corporativa y la VPN es filtrado por categorías. Las siguientes categorías están bloqueadas: contenido para adultos, juegos de azar, P2P/torrents, proxies/anonymizers, malware/phishing.
+- La navegación personal limitada durante pausas de almuerzo es tolerada, pero monitoreada. El abuso será notificado al jefe directo.
+- Queda prohibido descargar archivos ejecutables (.exe, .msi, .sh, .bat) de internet sin autorización de Soporte IT.
+
+### 4.3 Almacenamiento de Datos
+- Toda información laboral debe almacenarse en Google Drive corporativo o en los repositorios autorizados (GitHub Enterprise, Confluence).
+- Queda prohibido almacenar información corporativa en dispositivos USB, discos externos o servicios cloud personales (Dropbox personal, Google Drive personal, OneDrive personal, WeTransfer).
+- Los discos locales de las notebooks están cifrados con BitLocker (Windows) o LUKS (Linux). El empleado no debe desactivar ni modificar la configuración de cifrado.
+
+## 5. Gestión de Incidentes de Seguridad
+
+Todo empleado que detecte o sospeche un incidente de seguridad debe reportarlo inmediatamente:
+
+### 5.1 Canales de Reporte
+- **Correo:** seguridad-it@solucionesjuarez.com.ar
+- **Slack:** #incidentes-seguridad (mención @seguridad-team)
+- **Teléfono interno:** 4250 (horario laboral) / guardia pasiva fuera de horario
+
+### 5.2 Ejemplos de Incidentes Reportables
+- Correos de phishing recibidos o enlaces sospechosos clickeados
+- Pérdida o robo de equipos corporativos
+- Acceso no autorizado a sistemas o datos (propio o ajeno)
+- Sospecha de malware o comportamiento anómalo del equipo
+- Divulgación accidental de información confidencial
+- Detección de cuentas comprometidas o actividad inusual
+
+### 5.3 Protocolo de Respuesta
+1. El empleado reporta el incidente por cualquiera de los canales indicados.
+2. Seguridad Informática clasifica el incidente según severidad (S1-Crítico, S2-Alto, S3-Medio, S4-Bajo).
+3. Para incidentes S1 y S2, se activa el protocolo de respuesta inmediata: contención en un máximo de 30 minutos, investigación dentro de las 4 horas, comunicación a la Dirección dentro de las 24 horas.
+4. Todo incidente se documenta en el sistema de gestión de incidentes y se realiza un análisis post-mortem (para S1 y S2).
+
+### 5.4 Demora en el Reporte
+La demora injustificada en reportar un incidente de seguridad conocido será considerada falta grave. Si la demora resultare en un daño ampliado (por ejemplo, propagación de malware o exfiltración de datos que pudo haberse contenido), podrá considerarse causal de despido.
+
+## 6. Seguridad Física
+
+- Los equipos corporativos deben bloquearse (Win + L o Ctrl + Command + Q) cada vez que el empleado se aleje de su puesto, incluso dentro de la oficina.
+- Las credenciales de acceso físico a la oficina son personales e intransferibles. No se permite ingresar a terceros no registrados.
+- Las áreas restringidas (sala de servidores, sala de comunicaciones, archivo confidencial) requieren autorización de Seguridad Informática y registro en el libro de acceso.
+- Queda prohibido fotografiar pantallas, pizarras o documentos que contengan información clasificada como Nivel 3 o 4 con dispositivos personales.
+
+## 7. Capacitación y Concientización
+
+- Todo el personal debe completar anualmente el módulo obligatorio de "Seguridad de la Información y Protección de Datos" en RRHHConnect (duración: 60 minutos).
+- Seguridad Informática realiza ejercicios de simulación de phishing trimestrales. Los empleados que caigan en el simulacro recibirán una capacitación adicional obligatoria. La reincidencia en 3 simulacros consecutivos será informada al jefe directo.
+- El equipo de Seguridad Informática publica alertas y recomendaciones periódicas en el canal de Slack #seguridad-tips.
+
+## 8. Sanciones
+
+La violación de esta política se sanciona conforme al régimen disciplinario (RRHH-POL-025):
+
+- **Violaciones menores** (ej.: equipo no bloqueado, navegación personal excesiva): apercibimiento.
+- **Violaciones moderadas** (ej.: almacenamiento en cloud personal, no completar capacitación obligatoria): apercibimiento escrito a suspensión.
+- **Violaciones graves** (ej.: compartir credenciales, evadir controles de seguridad, demorar reporte de incidente): suspensión de 5 a 30 días.
+- **Violaciones gravísimas** (ej.: exfiltración de datos, instalación de malware, acceso no autorizado intencional): despido con justa causa y posibles acciones legales.
+
+---
+
+**Contacto — Seguridad Informática:**
+- Correo: seguridad-it@solucionesjuarez.com.ar
+- Slack: #incidentes-seguridad / #seguridad-tips
+- Teléfono interno: 4250
+- Reporte de phishing: phishing@solucionesjuarez.com.ar
+
+*La seguridad de la información es responsabilidad de todos. Todo incidente, por menor que parezca, debe ser reportado.*

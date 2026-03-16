@@ -1,0 +1,130 @@
+# Soluciones Juárez S.A. — Política de Trabajo Remoto
+
+**Código de Política:** RRHH-POL-012  
+**Fecha de Vigencia:** 1 de marzo de 2024  
+**Última Revisión:** 15 de marzo de 2024  
+**Responsable:** Dirección de Recursos Humanos  
+**Alcance:** Personal en relación de dependencia que cumpla los requisitos de elegibilidad  
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política regula las condiciones bajo las cuales Soluciones Juárez S.A. autoriza la modalidad de trabajo remoto, conforme a lo dispuesto por la Ley N° 27.555 de Régimen Legal del Contrato de Teletrabajo y su Decreto Reglamentario 27/2021.
+
+El trabajo remoto es una modalidad excepcional que la empresa otorga como beneficio a quienes cumplan los requisitos de elegibilidad. No constituye un derecho adquirido y puede ser revocado en cualquier momento por decisión de la empresa con un preaviso de 10 días hábiles, conforme a las necesidades operativas.
+
+## 2. Modalidades Autorizadas
+
+Soluciones Juárez S.A. reconoce exclusivamente las siguientes modalidades:
+
+### 2.1 Modalidad Híbrida (por defecto)
+- 3 días presenciales obligatorios (martes, miércoles y jueves)
+- 2 días remotos opcionales (lunes y viernes)
+- Los días presenciales no son intercambiables ni negociables
+
+### 2.2 Modalidad Remota Completa (excepcional)
+- Autorizada únicamente para puestos que no requieran presencia física
+- Requiere aprobación del Director del área y de la Dirección de Recursos Humanos
+- Sujeta a revisión trimestral de desempeño
+- El empleado deberá presentarse en oficina un mínimo de 2 días al mes para reuniones de equipo, según calendario definido por el jefe directo
+
+### 2.3 Trabajo Remoto Temporario
+- Autorizado por un máximo de 2 semanas consecutivas por año calendario
+- Destinado a situaciones excepcionales (mudanza, cuidado de familiar, trámites que requieran presencia en otra localidad)
+- Requiere solicitud con 10 días hábiles de anticipación mediante el formulario TR-001 en RRHHConnect
+
+## 3. Requisitos de Elegibilidad
+
+Para acceder a la modalidad de trabajo remoto, el empleado deberá cumplir todos los siguientes requisitos:
+
+1. Haber superado el período de prueba de 90 días. Durante el período de prueba, la asistencia presencial es obligatoria de lunes a viernes, sin excepción.
+2. Obtener una calificación mínima de 3.0 en la última evaluación de desempeño.
+3. No tener sanciones disciplinarias vigentes (apercibimientos o suspensiones de los últimos 6 meses).
+4. Contar con la aprobación escrita del jefe directo, registrada en RRHHConnect.
+5. Disponer de un espacio de trabajo adecuado con conexión a internet estable (mínimo 20 Mbps de descarga / 5 Mbps de subida).
+6. Haber firmado el Anexo de Trabajo Remoto al contrato de trabajo.
+7. Haber completado el módulo de capacitación "Seguridad Informática en Trabajo Remoto" en RRHHConnect.
+
+La pérdida de cualquiera de estos requisitos (por ejemplo, calificación inferior a 3.0 en una evaluación o recepción de una sanción disciplinaria) resultará en la suspensión inmediata del beneficio de trabajo remoto hasta que el requisito sea restituido.
+
+## 4. Obligaciones del Empleado en Modalidad Remota
+
+### 4.1 Disponibilidad Horaria
+El empleado remoto debe cumplir el mismo horario que el personal presencial: 09:00 a 18:00 horas, con pausa de almuerzo de 13:00 a 14:00. Durante este horario, el empleado debe:
+
+- Estar conectado y disponible en Slack con estado "activo"
+- Responder mensajes de Slack en un plazo máximo de 15 minutos durante horario laboral
+- Responder correos electrónicos en un plazo máximo de 1 hora
+- Estar disponible para videollamadas sin necesidad de aviso previo
+- Mantener la cámara encendida durante todas las reuniones por videollamada
+
+La desconexión injustificada durante más de 30 minutos sin aviso previo al jefe directo será registrada como ausencia parcial. Tres ausencias parciales en un mes calendario equivalen a una ausencia injustificada completa.
+
+### 4.2 Espacio de Trabajo
+El empleado debe disponer de:
+- Un espacio dedicado, libre de ruidos e interrupciones
+- Escritorio y silla ergonómica (la empresa no provee mobiliario para trabajo remoto)
+- Conexión a internet estable (el empleado es responsable del costo del servicio)
+- Iluminación adecuada para videollamadas
+
+Soluciones Juárez S.A. podrá solicitar evidencia fotográfica del espacio de trabajo al momento de la solicitud del beneficio y en auditorías posteriores.
+
+### 4.3 Seguridad de la Información
+En modalidad remota, el empleado deberá:
+- Utilizar exclusivamente el equipo provisto por la empresa
+- Conectarse a través de la VPN corporativa en todo momento (ver IT-POL-003)
+- No trabajar desde redes WiFi públicas (cafeterías, aeropuertos, coworkings abiertos)
+- No permitir que terceros (incluidos familiares) accedan al equipo de trabajo
+- Bloquear la pantalla al alejarse del equipo, incluso dentro de su domicilio
+- No imprimir documentos corporativos en impresoras domésticas sin autorización de Seguridad Informática
+
+La violación de cualquiera de estas normas de seguridad será considerada falta grave y podrá resultar en la revocación inmediata del beneficio de trabajo remoto, sin perjuicio de las sanciones disciplinarias correspondientes.
+
+## 5. Obligaciones de la Empresa
+
+Conforme a la Ley N° 27.555, Soluciones Juárez S.A.:
+
+- Proveerá el equipo informático necesario (notebook, teclado, mouse). En caso de desperfecto, el empleado deberá reportarlo a SoporteDesk y concurrir a la oficina al día hábil siguiente con el equipo para su reparación o reemplazo.
+- Otorgará una compensación mensual de $15.000 ARS (ajustable semestralmente) en concepto de gastos de conectividad y servicios, abonada junto con los haberes mensuales.
+- Garantizará el derecho a la desconexión digital fuera del horario laboral. No se enviarán comunicaciones que requieran respuesta entre las 18:00 y las 09:00 del día hábil siguiente, ni durante fines de semana o feriados, salvo situaciones de emergencia operativa calificadas por la Dirección.
+
+## 6. Control y Monitoreo
+
+Soluciones Juárez S.A. implementa las siguientes herramientas de control para la modalidad remota:
+
+- Registro de conexión/desconexión a la VPN corporativa
+- Estado de actividad en Slack (verificación periódica automatizada)
+- Registro de asistencia a reuniones agendadas en Google Calendar
+- Reportes semanales de tareas completadas en Jira (obligatorio para todos los empleados remotos)
+
+La Dirección de Recursos Humanos realizará auditorías trimestrales del cumplimiento de las condiciones de trabajo remoto. Los resultados de dichas auditorías podrán derivar en la continuidad, modificación o revocación del beneficio.
+
+## 7. Reversibilidad
+
+Tanto el empleado como la empresa pueden solicitar el retorno a la modalidad presencial completa:
+
+- **Por decisión del empleado:** mediante solicitud en RRHHConnect con 10 días hábiles de anticipación. La empresa deberá restituir las condiciones de trabajo presencial.
+- **Por decisión de la empresa:** mediante notificación escrita con 10 días hábiles de anticipación, sin necesidad de expresar causa, conforme a las necesidades operativas. Esta decisión es inapelable.
+- **Por revocación disciplinaria:** efecto inmediato ante incumplimiento de las obligaciones detalladas en la Sección 4.
+
+## 8. Accidentes de Trabajo en Modalidad Remota
+
+El empleado en modalidad remota se encuentra cubierto por la ART (Aseguradora de Riesgos del Trabajo) conforme a la normativa vigente. Para garantizar la cobertura:
+
+- El empleado debe declarar en RRHHConnect la dirección del lugar desde donde realizará trabajo remoto. Solo se admite una dirección registrada.
+- Todo cambio de lugar de trabajo remoto debe ser notificado con 48 horas de anticipación y aprobado por RRHH.
+- En caso de accidente durante la jornada remota, el empleado deberá notificar inmediatamente al jefe directo y a RRHH, y seguir el procedimiento de siniestro de la ART.
+
+El trabajo remoto desde un domicilio no declarado o desde el exterior del país queda terminantemente prohibido y anula la cobertura de ART y del seguro corporativo.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**  
+- Correo: rrhh@solucionesjuarez.com.ar  
+- Sistema: https://rrhhconnect.solucionesjuarez.internal > Sección "Trabajo Remoto"  
+- Slack: #ask-rrhh  
+- Teléfono interno: 4500  
+
+*El trabajo remoto es un beneficio, no un derecho. Su continuidad depende del cumplimiento estricto de las condiciones aquí establecidas.*

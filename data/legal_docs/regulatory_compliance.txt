@@ -1,0 +1,195 @@
+# Soluciones Juárez S.A. — Política de Compliance y Cumplimiento Regulatorio
+
+**Código de Política:** LEG-POL-008
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 15 de marzo de 2024
+**Responsable:** Dirección Legal — Oficina de Compliance
+**Alcance:** Todo el personal en relación de dependencia, la Dirección, contratistas y proveedores
+**Clasificación:** Uso interno — Obligatorio — Crítico
+
+---
+
+## 1. Objeto
+
+La presente política establece el marco de cumplimiento regulatorio (compliance) de Soluciones Juárez S.A. e identifica las obligaciones legales, regulatorias y éticas que la empresa y su personal deben observar. Soluciones Juárez S.A. opera en un entorno regulado que incluye normativa de protección de datos, prevención de lavado de activos, estándares de seguridad de la información, legislación laboral y regulaciones del sector tecnológico.
+
+El incumplimiento de las obligaciones regulatorias puede resultar en sanciones económicas severas, inhabilitaciones, pérdida de certificaciones, daño reputacional irreparable y responsabilidad personal de directivos y empleados. El cumplimiento no es opcional ni delegable: es responsabilidad de cada persona que trabaja en o para Soluciones Juárez S.A.
+
+## 2. Marco Regulatorio Aplicable
+
+### 2.1 Normativa Argentina
+- Ley N° 25.326 de Protección de Datos Personales y su decreto reglamentario 1558/2001
+- Ley N° 25.246 de Encubrimiento y Lavado de Activos de origen delictivo (modificada por Ley 26.683) y resoluciones de la Unidad de Información Financiera (UIF)
+- Ley N° 27.401 de Responsabilidad Penal de las Personas Jurídicas (delitos contra la administración pública, soborno transnacional, negociaciones incompatibles, concusión, enriquecimiento ilícito)
+- Ley N° 20.744 de Contrato de Trabajo y normativa laboral complementaria
+- Ley N° 24.240 de Defensa del Consumidor
+- Ley N° 27.555 de Régimen Legal del Contrato de Teletrabajo
+- Resoluciones de la AAIP (Agencia de Acceso a la Información Pública)
+
+### 2.2 Normativa Internacional (aplicable por relación con clientes globales)
+- GDPR (Reglamento General de Protección de Datos de la UE)
+- CCPA (California Consumer Privacy Act)
+- SOC 2 (Service Organization Control Type 2) — estándar de seguridad y disponibilidad
+- ISO 27001 (Sistema de Gestión de Seguridad de la Información) — en proceso de certificación
+
+### 2.3 Normativa Sectorial
+- PCI DSS (Payment Card Industry Data Security Standard) — aplicable si la plataforma procesa datos de tarjetas de pago
+- Regulaciones de exportación de software y tecnología (Wassenaar Arrangement, regulaciones ITAR/EAR cuando corresponda)
+
+## 3. Programa de Compliance
+
+### 3.1 Estructura
+Soluciones Juárez S.A. cuenta con una Oficina de Compliance dependiente de la Dirección Legal e independiente de las áreas operativas. El Oficial de Compliance reporta funcionalmente al Directorio de la empresa para garantizar su independencia.
+
+Integrantes de la Oficina de Compliance:
+- Oficial de Compliance: [Nombre], compliance@solucionesjuarez.com.ar
+- DPO (Oficial de Protección de Datos): dpo@solucionesjuarez.com.ar
+- Oficial de Prevención de Lavado de Activos: pla@solucionesjuarez.com.ar
+
+### 3.2 Componentes del Programa
+El programa de compliance de Soluciones Juárez S.A. comprende:
+
+1. **Políticas y procedimientos escritos:** Todas las políticas de la empresa (RRHH-POL, IT-POL, FIN-POL, LEG-POL) constituyen el cuerpo normativo interno del programa de compliance.
+2. **Código de Conducta y Ética (RRHH-POL-001):** Documento rector del comportamiento esperado.
+3. **Canal de Denuncias:** Mecanismo para reportar irregularidades de forma segura y, cuando se desee, anónima (ver Sección 6).
+4. **Capacitación obligatoria:** Módulos anuales para todo el personal (ver Sección 7).
+5. **Evaluación de riesgos:** Análisis anual de riesgos de compliance por área, con plan de mitigación documentado.
+6. **Due diligence de terceros:** Evaluación de riesgo de proveedores, socios y clientes antes de iniciar relaciones comerciales.
+7. **Auditorías y monitoreo:** Revisiones periódicas del cumplimiento de políticas y controles.
+8. **Respuesta ante incumplimientos:** Protocolo de investigación, sanción y remediación.
+
+## 4. Prevención de Soborno y Corrupción
+
+### 4.1 Prohibición Absoluta
+Soluciones Juárez S.A. prohíbe terminantemente el soborno en cualquiera de sus formas, tanto activo (ofrecer, prometer o dar) como pasivo (solicitar o aceptar), directa o indirectamente, a cualquier persona, empresa u organismo, sea público o privado, nacional o extranjero.
+
+Esta prohibición incluye:
+- Pagos en efectivo o en especie a funcionarios públicos para obtener o acelerar trámites, permisos, contratos o decisiones favorables (incluyendo los denominados "pagos de facilitación")
+- Obsequios, invitaciones, viajes o entretenimiento que excedan lo razonable y habitual en el contexto de una relación comercial profesional
+- Contribuciones a partidos políticos, candidatos o funcionarios realizadas en nombre de la empresa o con fondos de la empresa
+- Donaciones benéficas utilizadas como mecanismo indirecto de soborno
+- Contratación de parientes de funcionarios públicos con el fin de obtener beneficios indebidos
+
+### 4.2 Obsequios y Atenciones
+El otorgamiento y la recepción de obsequios, invitaciones y atenciones está regulado por las siguientes reglas:
+
+- Obsequios de hasta $5.000 ARS (o equivalente): permitidos si son razonables, no recurrentes y no vinculados a una decisión de negocio pendiente. No requieren declaración.
+- Obsequios de $5.001 a $20.000 ARS: permitidos con declaración obligatoria en LegalDoc > "Registro de Obsequios" dentro de las 48 horas. Requieren aprobación del jefe directo.
+- Obsequios de más de $20.000 ARS: prohibidos sin aprobación previa de la Oficina de Compliance.
+- Obsequios en efectivo o equivalentes (gift cards, vouchers): prohibidos sin excepción, independientemente del monto.
+- Obsequios a/de funcionarios públicos: prohibidos sin excepción, independientemente del monto.
+
+### 4.3 Responsabilidad Penal Empresarial
+La Ley N° 27.401 establece la responsabilidad penal de las personas jurídicas por delitos de soborno, negociaciones incompatibles, concusión y enriquecimiento ilícito. Un programa de compliance adecuado es un atenuante legal reconocido por la ley. Todo empleado que tenga conocimiento de un acto de corrupción debe reportarlo inmediatamente al Canal de Denuncias. La omisión de reporte puede configurar encubrimiento.
+
+## 5. Prevención de Lavado de Activos y Financiamiento del Terrorismo (PLA/FT)
+
+### 5.1 Obligaciones Generales
+Soluciones Juárez S.A., como empresa del sector tecnológico que presta servicios financieros complementarios a través de su plataforma, está sujeta a las disposiciones de la Ley N° 25.246 y las resoluciones de la UIF aplicables a Sujetos Obligados.
+
+El Oficial de PLA es responsable de:
+- Implementar y mantener actualizado el Manual de PLA/FT
+- Reportar operaciones sospechosas a la UIF dentro de los plazos legales
+- Mantener el registro de operaciones inusuales
+- Coordinar el proceso de KYC (Know Your Customer) para nuevos clientes
+
+### 5.2 Conocimiento del Cliente (KYC)
+Antes de iniciar una relación comercial con un nuevo cliente, el área Comercial debe completar el formulario KYC-001 en LegalDoc, que incluye:
+- Identificación del cliente (razón social, CUIT/NIF, representantes legales)
+- Verificación de que el cliente no figure en listas de sanciones (ONU, OFAC, UE)
+- Identificación del beneficiario final (Ultimate Beneficial Owner) cuando corresponda
+- Evaluación del nivel de riesgo PLA/FT del cliente
+
+Los clientes clasificados como de alto riesgo PLA/FT requieren la aprobación del Oficial de PLA antes de la firma del contrato y están sujetos a monitoreo reforzado durante toda la relación comercial.
+
+### 5.3 Operaciones Sospechosas
+Todo empleado que detecte una operación inusual o sospechosa (pagos provenientes de jurisdicciones de alto riesgo, solicitudes de facturación a nombre de terceros sin justificación, transferencias por montos inconsistentes con el perfil del cliente) debe reportarla inmediatamente al Oficial de PLA (pla@solucionesjuarez.com.ar). La confidencialidad del reporte es absoluta; está prohibido alertar al cliente sobre la existencia de un reporte de operación sospechosa (tipping off), bajo pena de responsabilidad penal.
+
+## 6. Canal de Denuncias
+
+### 6.1 Alcance
+El Canal de Denuncias de Soluciones Juárez S.A. está disponible para reportar cualquier irregularidad, incumplimiento legal, violación de políticas internas o conducta contraria a la ética empresarial. Incluye pero no se limita a: actos de corrupción, fraude, lavado de activos, discriminación, acoso, violación de datos, conflictos de intereses, manipulación contable, y cualquier otra conducta ilícita o antiética.
+
+### 6.2 Canales Disponibles
+- **Correo confidencial:** etica@solucionesjuarez.com.ar
+- **Formulario anónimo:** LegalDoc > "Canal de Ética" > "Denuncia Anónima"
+- **Línea telefónica:** Interno 4599 (horario laboral)
+- **Buzón físico:** ubicado en recepción del piso 1 (vaciado semanalmente por el Oficial de Compliance)
+
+### 6.3 Protección del Denunciante
+Soluciones Juárez S.A. prohíbe toda forma de represalia contra quien formule una denuncia de buena fe. La protección se extiende a testigos y colaboradores de la investigación. Las represalias serán sancionadas con la máxima severidad, incluyendo despido con justa causa para quien las ejerza.
+
+### 6.4 Proceso de Investigación
+La Oficina de Compliance investiga las denuncias recibidas conforme al siguiente procedimiento:
+1. Acuse de recibo dentro de las 48 horas (cuando el denunciante sea identificable).
+2. Evaluación preliminar: 5 días hábiles.
+3. Investigación: plazo máximo de 30 días hábiles, prorrogable por 15 días.
+4. Informe de conclusiones elevado a la Dirección General (o al Directorio cuando involucre a la Dirección).
+5. Determinación de medidas correctivas y/o sancionatorias.
+6. Seguimiento de implementación de medidas.
+
+## 7. Capacitación Obligatoria
+
+Todo el personal debe completar anualmente los siguientes módulos de capacitación en compliance, disponibles en RRHHConnect:
+
+| Módulo | Duración | Público objetivo |
+|--------|----------|-----------------|
+| Compliance y Ética Empresarial | 45 min | Todo el personal |
+| Prevención de Lavado de Activos y FT | 90 min | Todo el personal |
+| Prevención de Soborno y Corrupción | 60 min | Niveles Senior y superiores, áreas Comercial, Finanzas y Legal |
+| Protección de Datos Personales (básico) | 45 min | Todo el personal |
+| Protección de Datos Personales (avanzado) | 90 min | Áreas de Tecnología, Product, y personal con acceso a datos de clientes |
+
+Los módulos deben completarse antes del 31 de marzo de cada año. La no completitud dentro del plazo será informada al jefe directo y afectará la evaluación de desempeño. El personal que ingrese durante el año deberá completar los módulos dentro de los 60 días posteriores a su ingreso.
+
+## 8. Certificaciones y Auditorías
+
+### 8.1 SOC 2 Tipo II
+Soluciones Juárez S.A. mantiene certificación SOC 2 Tipo II, que verifica los controles de seguridad, disponibilidad, integridad del procesamiento, confidencialidad y privacidad de los datos. La auditoría SOC 2 es realizada anualmente por un auditor externo independiente. El reporte SOC 2 se comparte con clientes bajo NDA.
+
+### 8.2 ISO 27001 (en proceso)
+La empresa se encuentra en proceso de certificación ISO 27001 (Sistema de Gestión de Seguridad de la Información), con implementación objetivo para el segundo semestre de 2024. La Oficina de Compliance coordina la implementación junto con Seguridad Informática.
+
+### 8.3 Auditoría Interna
+La Oficina de Compliance realiza auditorías internas semestrales sobre el cumplimiento de las políticas de la empresa. Las auditorías incluyen: revisión documental, entrevistas con personal clave, verificación de controles técnicos y pruebas de cumplimiento. Los hallazgos se documentan y se establece un plan de remediación con responsables y plazos. Los hallazgos críticos se reportan inmediatamente a la Dirección General.
+
+## 9. Due Diligence de Terceros
+
+Antes de iniciar una relación comercial significativa (contratos superiores a $500.000 ARS anuales), la Oficina de Compliance debe realizar un proceso de due diligence sobre el tercero que incluye:
+
+- Verificación de identidad legal y representación
+- Consulta en listas de sanciones internacionales (ONU, OFAC, UE) y nacionales (UIF, Registro de Procesos de Ejecución de la AFIP)
+- Evaluación de riesgo de PLA/FT
+- Verificación de situación fiscal ante AFIP
+- Evaluación de riesgo reputacional (búsqueda en medios, litigios públicos)
+- Para proveedores con acceso a datos: verificación de medidas de seguridad y firma de DPA
+
+El resultado del due diligence se registra en LegalDoc y determina si la relación puede iniciarse, si requiere controles adicionales o si debe rechazarse.
+
+## 10. Consecuencias del Incumplimiento
+
+El incumplimiento de esta política o de cualquier norma regulatoria aplicable puede resultar en:
+
+**Para el empleado o contratista:**
+- Sanciones disciplinarias conforme al régimen vigente (hasta despido con justa causa)
+- Responsabilidad penal personal (Ley 25.246, Ley 27.401, Código Penal)
+- Responsabilidad civil por daños y perjuicios causados a la empresa
+
+**Para la empresa:**
+- Multas administrativas (AAIP, UIF, autoridades de protección de datos europeas)
+- Pérdida de certificaciones (SOC 2, ISO 27001)
+- Inhabilitación para contratar con el Estado
+- Sanciones penales conforme a la Ley 27.401
+- Daño reputacional irreparable y pérdida de clientes
+
+---
+
+**Contacto — Oficina de Compliance:**
+- Correo: compliance@solucionesjuarez.com.ar
+- Canal de Ética: etica@solucionesjuarez.com.ar
+- DPO: dpo@solucionesjuarez.com.ar
+- PLA: pla@solucionesjuarez.com.ar
+- Sistema: https://legaldoc.solucionesjuarez.internal
+- Teléfono interno: 4650 (Compliance) / 4600 (Legal)
+
+*El cumplimiento regulatorio no es negociable. Ante cualquier duda, consulte a la Oficina de Compliance antes de actuar.*

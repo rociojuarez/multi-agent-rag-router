@@ -1,0 +1,157 @@
+# Soluciones Juárez S.A. — Protocolo de Prevención y Actuación ante Acoso Laboral y Sexual
+
+**Código de Política:** RRHH-POL-002
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 10 de enero de 2024
+**Responsable:** Dirección de Recursos Humanos y Dirección Legal
+**Alcance:** Todo el personal en relación de dependencia, contratistas, pasantes, proveedores y visitantes
+**Clasificación:** Uso interno — Obligatorio — Confidencial
+
+---
+
+## 1. Objeto
+
+El presente protocolo establece el marco de actuación de Soluciones Juárez S.A. para la prevención, detección, investigación y sanción de conductas de acoso laboral, acoso sexual y violencia en el ámbito de trabajo, en cumplimiento de la Ley N° 26.485 de Protección Integral a las Mujeres, la Ley N° 23.592 contra Actos Discriminatorios, el Convenio N° 190 de la OIT sobre Violencia y Acoso en el Mundo del Trabajo (ratificado por Argentina), y demás normativa aplicable.
+
+Soluciones Juárez S.A. adopta una política de tolerancia cero frente a toda forma de acoso y violencia laboral. Toda persona que trabaje en o para la empresa tiene derecho a desempeñarse en un ambiente libre de hostilidad, intimidación y abuso.
+
+## 2. Definiciones
+
+### 2.1 Acoso Laboral (Mobbing)
+Toda conducta reiterada, ejercida por una o más personas, dirigida contra un trabajador o trabajadora, que tenga por objeto o por efecto la degradación de las condiciones de trabajo, susceptible de atentar contra sus derechos y dignidad, de alterar su salud física o mental, o de comprometer su futuro profesional. Incluye, sin limitarse a:
+
+- Aislamiento deliberado del empleado respecto de su equipo o de información necesaria para su trabajo
+- Asignación de tareas humillantes, excesivas o manifiestamente inferiores a su capacidad y categoría
+- Gritos, insultos, amenazas o trato degradante de manera sistemática
+- Difusión de rumores maliciosos sobre la vida profesional o personal del empleado
+- Vigilancia desproporcionada y crítica constante sin fundamento objetivo
+- Bloqueo sistemático de oportunidades de desarrollo o promoción sin justificación de desempeño
+
+### 2.2 Acoso Sexual
+Toda conducta de naturaleza sexual, no deseada por la persona que la recibe, que tenga por objeto o por efecto atentar contra su dignidad, generar un ambiente intimidatorio, hostil o humillante, o condicionar el mantenimiento de su empleo, su evaluación o cualquier beneficio laboral. Incluye, sin limitarse a:
+
+- Comentarios, chistes o insinuaciones de contenido sexual
+- Contacto físico no deseado de cualquier tipo
+- Exhibición de material de contenido sexual (físico o digital)
+- Envío de mensajes, imágenes o contenido de naturaleza sexual por cualquier medio (correo, Slack, WhatsApp, redes sociales)
+- Propuestas sexuales explícitas o implícitas, especialmente cuando provengan de un superior jerárquico o se vinculen con beneficios o perjuicios laborales (acoso quid pro quo)
+- Miradas persistentes e intimidatorias dirigidas a zonas corporales
+
+### 2.3 Violencia Laboral
+Todo acto de agresión física o verbal que ocurra en el ámbito de trabajo o con motivo de la relación laboral.
+
+## 3. Ámbito de Aplicación
+
+Este protocolo se aplica a conductas que ocurran:
+- En las instalaciones de Soluciones Juárez S.A.
+- Durante viajes de trabajo, eventos corporativos o actividades laborales fuera de la oficina
+- A través de medios digitales de la empresa (correo corporativo, Slack, sistemas internos)
+- A través de medios personales cuando el contenido esté vinculado a la relación laboral
+- En el contexto de trabajo remoto
+
+Aplica independientemente de la jerarquía de las personas involucradas. El acoso puede ser vertical descendente (de superior a subordinado), vertical ascendente (de subordinado a superior) u horizontal (entre pares).
+
+## 4. Canal de Denuncia
+
+### 4.1 Vías de Denuncia
+Cualquier persona que sea víctima o testigo de una conducta de acoso o violencia puede formular denuncia por las siguientes vías:
+
+1. **Correo confidencial:** etica@solucionesjuarez.com.ar — Buzón con acceso exclusivo de la Responsable de Ética y del Director Legal.
+2. **Formulario anónimo:** RRHHConnect > Sección "Canal de Ética" > "Denuncia Anónima". El sistema no registra la identidad del denunciante.
+3. **Entrevista presencial reservada:** Solicitada a la Dirección de Recursos Humanos o a la Dirección Legal. Se garantiza espacio privado y confidencial.
+4. **Línea telefónica interna:** Interno 4599 (Oficina de Ética, disponible de 09:00 a 18:00 hs).
+
+### 4.2 Contenido de la Denuncia
+Para facilitar la investigación, se recomienda incluir (sin que sea requisito excluyente):
+- Identificación de la persona denunciada (nombre, área, puesto)
+- Descripción detallada de los hechos (fechas, lugares, circunstancias)
+- Identificación de testigos, si los hubiere
+- Evidencia disponible (capturas de pantalla, correos, mensajes, grabaciones lícitas)
+
+La falta de evidencia no impide la recepción ni la investigación de la denuncia.
+
+## 5. Procedimiento de Investigación
+
+### 5.1 Recepción y Evaluación Preliminar
+Dentro de las 48 horas hábiles de recibida la denuncia, la Oficina de Ética (integrada por el Director Legal y la Responsable de RRHH) realizará una evaluación preliminar para determinar si los hechos denunciados constituyen prima facie una conducta de acoso o violencia conforme a las definiciones de esta política.
+
+### 5.2 Medidas Cautelares Inmediatas
+Si la evaluación preliminar lo justifica, se podrán adoptar de inmediato las siguientes medidas cautelares, sin que impliquen prejuzgamiento:
+- Separación física de los puestos de trabajo del denunciante y el denunciado
+- Cambio temporario de área, horario o modalidad de trabajo de cualquiera de las partes
+- Restricción de contacto directo entre las partes
+- Suspensión preventiva del denunciado con goce de haberes (en casos de gravedad extrema)
+
+### 5.3 Investigación
+La investigación se desarrollará dentro de un plazo máximo de 15 días hábiles, prorrogable por 10 días adicionales en casos de complejidad, y comprenderá:
+- Entrevista con el denunciante (salvo denuncia anónima)
+- Entrevista con el denunciado, quien será informado de los hechos denunciados y tendrá derecho a presentar su descargo
+- Entrevistas con testigos identificados
+- Análisis de evidencia documental y digital
+- Consulta con asesores externos si la complejidad del caso lo requiere
+
+Todas las actuaciones serán documentadas y archivadas en expediente confidencial bajo custodia de la Dirección Legal.
+
+### 5.4 Resolución
+Concluida la investigación, la Oficina de Ética emitirá un informe con:
+- Descripción de los hechos verificados
+- Calificación de la conducta (acoso laboral, acoso sexual, violencia, conducta inapropiada no constitutiva de acoso, o denuncia no acreditada)
+- Recomendación de sanción, si corresponde
+- Medidas de acompañamiento para la víctima
+
+El informe se eleva a la Dirección General para la decisión final sobre sanciones.
+
+## 6. Sanciones
+
+Las conductas de acoso y violencia verificadas darán lugar a sanciones proporcionales a la gravedad, que pueden incluir:
+
+- **Apercibimiento escrito** y capacitación obligatoria adicional (conductas inapropiadas leves, primer episodio)
+- **Suspensión de 5 a 30 días sin goce de haberes** (conductas de acoso acreditadas)
+- **Despido con justa causa** (acoso sexual acreditado, violencia física, reincidencia en conductas de acoso, o cualquier conducta de gravedad suficiente que impida la continuidad del vínculo laboral)
+
+La jerarquía del denunciado se considerará como agravante. Un superior jerárquico que incurra en conductas de acoso recibirá sanciones más severas que las aplicables a un par.
+
+## 7. Protección del Denunciante
+
+### 7.1 Confidencialidad
+Todas las personas intervinientes en el proceso (denunciante, denunciado, testigos, investigadores) tienen obligación de mantener estricta confidencialidad sobre los hechos y las actuaciones. La violación de la confidencialidad será sancionada como falta grave.
+
+### 7.2 Prohibición de Represalias
+Queda terminantemente prohibida toda forma de represalia contra quien formule una denuncia de buena fe o participe como testigo en una investigación. Se consideran represalias, entre otras:
+- Despido, no renovación de contrato o no confirmación de período de prueba motivados por la denuncia
+- Cambio perjudicial de funciones, horario o condiciones de trabajo
+- Aislamiento, hostilidad o trato diferenciado negativo
+- Evaluación de desempeño sesgada por la denuncia
+
+Toda represalia será sancionada con la misma severidad que la conducta de acoso original y podrá constituir causa de despido para quien la ejerza.
+
+### 7.3 Denuncias de Mala Fe
+La formulación deliberada de denuncias falsas con el propósito de perjudicar a un compañero será investigada y, de acreditarse, sancionada como falta grave. La denuncia no acreditada no es lo mismo que denuncia falsa: solo se considerará denuncia de mala fe aquella en la que se demuestre intención deliberada de fabricar hechos inexistentes.
+
+## 8. Acompañamiento a la Víctima
+
+Soluciones Juárez S.A. ofrecerá a la víctima de acoso o violencia:
+- Asistencia psicológica a través de la prepaga corporativa (Swiss Medical) o de un profesional externo, con costo a cargo de la empresa durante los primeros 6 meses posteriores a la denuncia.
+- Flexibilidad horaria o cambio de modalidad de trabajo durante el proceso de investigación y hasta 30 días posteriores a la resolución.
+- Seguimiento trimestral por parte de RRHH durante los 12 meses posteriores a la resolución, para verificar la ausencia de represalias y la normalización del ambiente de trabajo.
+
+## 9. Prevención
+
+### 9.1 Capacitación Obligatoria
+Todo el personal debe completar anualmente el módulo de "Prevención de Acoso Laboral y Sexual" en RRHHConnect (duración: 30 minutos). Los niveles de gestión (M-1 en adelante) deben completar adicionalmente el módulo "Liderazgo Responsable y Detección Temprana de Acoso" (duración: 60 minutos).
+
+### 9.2 Compromiso de la Dirección
+La Dirección General de Soluciones Juárez S.A. se compromete a:
+- Garantizar los recursos necesarios para la implementación efectiva de este protocolo
+- Revisar anualmente el protocolo y actualizarlo conforme a cambios normativos
+- Publicar estadísticas agregadas y anonimizadas sobre denuncias recibidas y su resolución
+
+---
+
+**Contacto — Canal de Ética:**
+- Correo: etica@solucionesjuarez.com.ar
+- Formulario anónimo: RRHHConnect > "Canal de Ética"
+- Teléfono interno: 4599
+- RRHH: rrhh@solucionesjuarez.com.ar / Interno 4500
+
+*Soluciones Juárez S.A. no tolera ninguna forma de acoso ni violencia en el ámbito laboral. Toda denuncia será investigada. Toda conducta acreditada será sancionada.*

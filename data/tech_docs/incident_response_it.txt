@@ -1,0 +1,140 @@
+# Soluciones Juárez S.A. — Procedimiento de Gestión de Incidentes IT
+
+**Código de Política:** IT-POL-012
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 20 de marzo de 2024
+**Responsable:** Dirección de Tecnología — Soporte IT y Seguridad Informática
+**Alcance:** Todo el personal de Tecnología y usuarios reportantes
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+El presente documento define el procedimiento para la gestión de incidentes de tecnología que afecten la disponibilidad, rendimiento o seguridad de los sistemas y servicios de Soluciones Juárez S.A. Establece la clasificación de severidades, los tiempos de respuesta comprometidos, la cadena de escalamiento y las responsabilidades de cada rol involucrado.
+
+## 2. Definición de Incidente IT
+
+Se considera incidente IT todo evento no planificado que cause o pueda causar una interrupción o degradación del servicio de los sistemas de información de la empresa. Ejemplos:
+
+- Caída de servidores o servicios cloud (AWS, GCP)
+- Indisponibilidad de correo electrónico, Slack, Jira u otros sistemas críticos
+- Degradación de rendimiento que afecte la operación normal
+- Pérdida de datos o corrupción de bases de datos
+- Incidentes de seguridad (malware, acceso no autorizado, brecha de datos)
+- Fallas en la red corporativa o VPN
+
+No se consideran incidentes: solicitudes de servicio (instalación de software, alta de cuentas), consultas generales, ni requerimientos de mejora. Estos se gestionan como tickets de servicio estándar en SoporteDesk.
+
+## 3. Clasificación de Severidad
+
+| Severidad | Nombre | Criterio | Ejemplo |
+|-----------|--------|----------|---------|
+| S1 | Crítico | Servicio core inaccesible para todos los usuarios o brecha de seguridad activa. Impacto en clientes externos. | Plataforma de producción caída, ransomware activo, exfiltración de datos en curso |
+| S2 | Alto | Servicio core degradado significativamente o inaccesible para un grupo grande de usuarios. Sin impacto externo inmediato. | Correo caído para toda la empresa, VPN intermitente para >50% de usuarios, base de datos primaria con errores |
+| S3 | Medio | Servicio no-core inaccesible o servicio core degradado para un grupo reducido de usuarios. | Jira inaccesible, impresoras de red caídas, lentitud en Drive para un equipo |
+| S4 | Bajo | Problema menor que afecta a un usuario individual o un servicio no crítico sin impacto operativo. | Outlook no sincroniza para un usuario, monitor externo no detectado, problema de audio en Meet |
+
+## 4. Tiempos de Respuesta y Resolución (SLA)
+
+| Severidad | Tiempo de respuesta | Tiempo de resolución objetivo | Comunicación |
+|-----------|--------------------|-----------------------------|--------------|
+| S1 | 15 minutos | 2 horas (contención) / 24 horas (resolución completa) | Cada 30 minutos hasta contención; luego cada 2 horas hasta resolución |
+| S2 | 30 minutos | 4 horas (contención) / 48 horas (resolución completa) | Cada 1 hora hasta contención; luego cada 4 horas |
+| S3 | 2 horas | 24 horas hábiles | Actualización al reportante al resolver |
+| S4 | 4 horas | 48 horas hábiles | Actualización al reportante al resolver |
+
+Los SLA se computan en horario hábil (lunes a viernes, 08:00 a 19:00) para S3 y S4. Para S1 y S2, los SLA aplican las 24 horas, los 7 días de la semana (guardia 24/7 para el equipo de infraestructura y seguridad).
+
+## 5. Canales de Reporte
+
+### 5.1 Para Usuarios Finales
+- **SoporteDesk:** https://soportedesk.solucionesjuarez.internal > "Reportar Incidente"
+- **Slack:** #soporte-it (horario laboral) / #emergencias-it (fuera de horario, solo S1 y S2)
+- **Correo:** soporte-it@solucionesjuarez.com.ar
+- **Teléfono interno:** 4200
+
+Para incidentes S1 y S2, el reporte debe ser simultáneo por al menos dos canales (SoporteDesk + Slack o teléfono) para garantizar la atención inmediata.
+
+### 5.2 Para el Equipo de Tecnología
+- Los miembros del equipo de Tecnología que detecten un incidente S1 o S2 deben activar el canal de Slack #war-room-incidentes y convocar al Incident Commander de turno.
+- Para incidentes de seguridad, se activa adicionalmente #incidentes-seguridad y se notifica al CISO (Chief Information Security Officer) o a Seguridad Informática.
+
+## 6. Roles y Responsabilidades
+
+### 6.1 Incident Commander (IC)
+Persona responsable de coordinar la respuesta al incidente. Para S1 y S2, el IC es el responsable de turno de infraestructura. Para S3 y S4, el IC es el técnico de Soporte IT asignado al ticket.
+
+Responsabilidades del IC:
+- Clasificar la severidad del incidente
+- Coordinar al equipo de respuesta
+- Mantener la comunicación con stakeholders según los plazos de SLA
+- Documentar acciones tomadas en tiempo real en el canal #war-room-incidentes
+- Declarar la resolución del incidente y coordinar el post-mortem
+
+### 6.2 Equipo de Respuesta
+Personal técnico convocado por el IC según la naturaleza del incidente (infraestructura, desarrollo, base de datos, seguridad). Todo miembro convocado debe responder dentro de los 15 minutos para S1 y 30 minutos para S2, independientemente de si se encuentra en horario laboral o guardia.
+
+### 6.3 Comunicador
+Para incidentes S1, se designa un comunicador (distinto del IC) responsable de:
+- Publicar actualizaciones en #status-sistemas (canal visible para toda la empresa)
+- Notificar a la Dirección General si el incidente afecta a clientes externos
+- Coordinar comunicación a clientes afectados con el equipo de Customer Success
+
+## 7. Procedimiento de Gestión
+
+### 7.1 Detección y Reporte
+El incidente es detectado por monitoreo automatizado (alertas de Datadog, PagerDuty) o por reporte de un usuario/empleado.
+
+### 7.2 Clasificación y Asignación
+Soporte IT clasifica la severidad y asigna un IC. Si la severidad es S1 o S2, se abre el canal #war-room-incidentes.
+
+### 7.3 Contención
+El equipo de respuesta ejecuta acciones para contener el impacto:
+- Aislar el sistema afectado si es necesario
+- Activar redundancias o failover
+- Aplicar workarounds para restaurar el servicio parcialmente
+- Para incidentes de seguridad: preservar evidencia antes de cualquier acción correctiva
+
+### 7.4 Resolución
+Corregir la causa raíz o aplicar una solución definitiva. Verificar que el servicio opera con normalidad. Obtener confirmación del usuario reportante (para S3 y S4) o de los stakeholders afectados (para S1 y S2).
+
+### 7.5 Cierre y Documentación
+El IC cierra el incidente en SoporteDesk con un resumen que incluye: cronología de eventos, causa raíz identificada, acciones tomadas, impacto (usuarios afectados, duración de la interrupción), y estado final.
+
+## 8. Post-Mortem
+
+Todo incidente S1 y S2 requiere un informe post-mortem dentro de los 5 días hábiles posteriores a la resolución. El informe, elaborado por el IC con participación del equipo de respuesta, debe incluir:
+
+1. Cronología detallada del incidente (timeline)
+2. Causa raíz (Root Cause Analysis)
+3. Impacto cuantificado (usuarios afectados, minutos de downtime, impacto en SLA de clientes)
+4. Qué funcionó bien en la respuesta
+5. Qué debe mejorarse
+6. Acciones correctivas y preventivas con responsable y fecha de implementación
+
+El post-mortem se publica en Confluence bajo el espacio "Incidentes IT" y se revisa en la reunión semanal del equipo de Tecnología. Los post-mortems son documentos de aprendizaje, no de culpa. Soluciones Juárez S.A. promueve una cultura de blameless post-mortems enfocada en mejorar procesos y sistemas, no en señalar responsables individuales.
+
+Los incidentes S3 y S4 no requieren post-mortem formal, pero el IC puede solicitarlo si considera que el incidente reveló una vulnerabilidad sistémica.
+
+## 9. Métricas y Reportes
+
+La Dirección de Tecnología reporta mensualmente a la Dirección General las siguientes métricas:
+
+- Cantidad de incidentes por severidad
+- Porcentaje de cumplimiento de SLA por severidad
+- MTTR (Mean Time to Resolution) promedio por severidad
+- Top 5 causas raíz recurrentes
+- Estado de cumplimiento de acciones correctivas de post-mortems
+
+Estos reportes son insumo para la revisión trimestral de la infraestructura y para las auditorías SOC 2.
+
+---
+
+**Contacto — Soporte IT / Seguridad Informática:**
+- Portal: https://soportedesk.solucionesjuarez.internal
+- Slack: #soporte-it / #emergencias-it / #incidentes-seguridad
+- Correo: soporte-it@solucionesjuarez.com.ar
+- Teléfono interno: 4200 (Soporte) / 4250 (Seguridad)
+
+*Todo incidente debe ser reportado. La detección temprana reduce el impacto. La colaboración rápida resuelve más rápido.*

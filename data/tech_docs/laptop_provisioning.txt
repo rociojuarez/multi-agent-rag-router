@@ -1,0 +1,117 @@
+# Soluciones Juárez S.A. — Provisión y Gestión de Equipos Informáticos
+
+**Código de Política:** IT-POL-007
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 10 de febrero de 2024
+**Responsable:** Dirección de Tecnología — Soporte IT y Administración
+**Alcance:** Todo el personal en relación de dependencia
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política regula la asignación, uso, mantenimiento y devolución de equipos informáticos provistos por Soluciones Juárez S.A. Todos los equipos son propiedad exclusiva de la empresa y se entregan en calidad de herramienta de trabajo. El empleado es responsable de su cuidado y conservación durante todo el período de asignación.
+
+## 2. Asignación de Equipos por Nivel y Puesto
+
+### 2.1 Notebooks
+
+| Categoría de puesto | Equipo asignado | Especificaciones mínimas |
+|---------------------|----------------|--------------------------|
+| Administración, RRHH, Finanzas, Legal | Lenovo ThinkPad L14 | Intel i5, 16GB RAM, 256GB SSD, pantalla 14" |
+| Desarrollo (Junior / Semi-Senior) | Lenovo ThinkPad T14 | Intel i7 / AMD Ryzen 7, 16GB RAM, 512GB SSD, pantalla 14" |
+| Desarrollo (Senior / Lead) | Lenovo ThinkPad X1 Carbon | Intel i7, 32GB RAM, 1TB SSD, pantalla 14" |
+| Data / DevOps / Infraestructura | Lenovo ThinkPad P16s | Intel i7, 32GB RAM, 1TB SSD, GPU dedicada |
+| Diseño UX/UI | MacBook Pro 14" | Apple M3 Pro, 18GB RAM, 512GB SSD |
+| Dirección y Gerencia | Lenovo ThinkPad X1 Carbon o MacBook Pro 14" (a elección) | Especificaciones máximas del catálogo |
+
+### 2.2 Periféricos
+
+Todo empleado recibe junto con la notebook:
+- Mouse inalámbrico Logitech M330
+- Teclado externo (solo para puestos de desarrollo y diseño): Logitech K380
+- Candado de seguridad Kensington
+- Funda de transporte
+
+Los monitores externos se asignan según disponibilidad y necesidad del puesto:
+- Puestos de desarrollo y diseño: 1 monitor externo 24" (asignado automáticamente)
+- Otros puestos: solicitud vía SoporteDesk, sujeta a disponibilidad y aprobación del jefe directo
+
+## 3. Proceso de Entrega
+
+### 3.1 Nuevos Ingresos
+El equipo es preparado por Soporte IT antes de la fecha de ingreso del empleado. La preparación incluye:
+- Instalación del sistema operativo y software estándar (ver IT-POL-005)
+- Configuración de cuenta de usuario, correo corporativo y accesos iniciales
+- Instalación y configuración de GlobalProtect (VPN) y CrowdStrike (antivirus)
+- Registro del equipo en el inventario corporativo con número de serie y asignación al legajo del empleado
+
+El equipo se entrega el primer día de trabajo mediante el formulario de recepción EQUIP-001, firmado por el empleado y el responsable de Soporte IT. Al firmar, el empleado:
+- Confirma haber recibido el equipo en buen estado
+- Acepta las condiciones de uso establecidas en esta política
+- Se compromete a devolverlo en igual estado al momento de su egreso (considerando el desgaste normal por uso)
+
+### 3.2 Reemplazo por Actualización
+El ciclo de vida estándar de las notebooks corporativas es de 3 años. Al cumplirse este período, Soporte IT coordinará el reemplazo:
+1. Notificación al empleado con 15 días de anticipación.
+2. Backup de datos del equipo antiguo en Drive corporativo (responsabilidad del empleado).
+3. Entrega del equipo nuevo y devolución del antiguo el mismo día.
+4. Migración de configuraciones por Soporte IT (plazo: 24 horas hábiles).
+
+El equipo antiguo es formateado (borrado seguro DOD 5220.22-M) y reasignado o dado de baja según su estado.
+
+## 4. Obligaciones del Empleado
+
+- Utilizar el equipo exclusivamente para fines laborales.
+- No permitir el uso del equipo por parte de terceros (incluidos familiares).
+- No alterar la configuración de hardware (no abrir el equipo, no agregar memoria, no reemplazar componentes).
+- No aplicar stickers, calcomanías o modificaciones estéticas que no puedan removerse sin dejar residuo.
+- Transportar el equipo siempre en su funda protectora.
+- No dejar el equipo desatendido en lugares públicos (cafeterías, transporte público, vehículos).
+- Reportar inmediatamente cualquier daño, robo o extravío a Soporte IT y a su jefe directo.
+- Mantener el equipo conectado a internet al menos una vez por semana para recibir actualizaciones de seguridad.
+
+## 5. Reparaciones y Soporte Técnico
+
+Ante cualquier desperfecto de hardware o software:
+
+1. Abrir ticket en SoporteDesk > "Hardware" > describir el problema con detalle.
+2. No intentar reparar el equipo por cuenta propia. Cualquier intervención no autorizada sobre el hardware anula la garantía y podrá generar responsabilidad económica del empleado.
+3. Soporte IT evaluará si el equipo puede repararse in situ o requiere envío al servicio técnico del fabricante.
+
+### SLA de soporte de hardware:
+- Problema de software (no enciende, pantalla azul, lentitud extrema): diagnóstico en 4 horas hábiles, resolución en 24 horas.
+- Problema de hardware menor (teclado, trackpad, cargador): reemplazo del componente o préstamo de equipo en 24 horas hábiles.
+- Problema de hardware mayor (placa madre, pantalla rota): equipo de préstamo en 24 horas, reparación o reemplazo en 5 a 10 días hábiles.
+
+### Equipo de préstamo:
+En caso de que la reparación exceda las 24 horas hábiles, Soporte IT asignará un equipo de préstamo temporal de stock, con configuración estándar. El empleado debe devolver el equipo de préstamo el mismo día en que reciba su equipo reparado o reemplazado.
+
+## 6. Robo o Extravío
+
+En caso de robo o extravío del equipo corporativo:
+
+1. El empleado debe notificar a Soporte IT y a su jefe directo dentro de las 2 horas de detectado el hecho.
+2. Soporte IT procederá al borrado remoto del equipo (wipe) y a la revocación de todos los accesos asociados.
+3. El empleado debe realizar la denuncia policial dentro de las 24 horas y entregar copia a RRHH.
+4. Si el equipo estaba fuera de la oficina y no se encontraba en la funda protectora o fue dejado desatendido en contravención de esta política, la empresa podrá requerir al empleado el reintegro parcial o total del valor del equipo, conforme al artículo 135 de la LCT y previa autorización administrativa o judicial.
+
+## 7. Devolución por Egreso
+
+La devolución del equipo es obligatoria y se realiza conforme al proceso de offboarding (ver RRHH-POL-020):
+- El empleado devuelve notebook, cargador, mouse, teclado, monitor, candado, funda y todo periférico asignado.
+- Soporte IT verifica el estado del equipo y registra la devolución en el formulario DEV-001.
+- Los datos del empleado son respaldados por Soporte IT durante 30 días y luego eliminados de forma segura.
+
+La no devolución del equipo será tratada como retención indebida de bienes de la empresa y podrá dar lugar a acciones legales, además del descuento del valor en la liquidación final.
+
+---
+
+**Contacto — Soporte IT:**
+- Portal: https://soportedesk.solucionesjuarez.internal
+- Correo: soporte-it@solucionesjuarez.com.ar
+- Slack: #soporte-it
+- Teléfono interno: 4200
+
+*Los equipos informáticos son propiedad de Soluciones Juárez S.A. El empleado es responsable de su cuidado y conservación.*

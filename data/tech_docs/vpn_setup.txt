@@ -1,0 +1,123 @@
+# Soluciones Juárez S.A. — Configuración y Uso de la VPN Corporativa
+
+**Código de Política:** IT-POL-003
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 1 de marzo de 2024
+**Responsable:** Dirección de Tecnología — Seguridad Informática
+**Alcance:** Todo el personal que acceda a recursos corporativos desde fuera de la red de oficina
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece las condiciones, configuración y normas de uso de la VPN (Virtual Private Network) corporativa de Soluciones Juárez S.A. La conexión a la VPN es obligatoria para acceder a cualquier recurso corporativo desde fuera de la red de la oficina central. El acceso a sistemas internos sin VPN está bloqueado a nivel de firewall, sin excepciones.
+
+## 2. Software Autorizado
+
+El único cliente VPN autorizado en Soluciones Juárez S.A. es **GlobalProtect de Palo Alto Networks**. Queda terminantemente prohibido utilizar clientes VPN alternativos, extensiones de navegador VPN, o servicios VPN personales (NordVPN, ExpressVPN, etc.) para acceder a recursos corporativos.
+
+### 2.1 Descarga e Instalación
+
+| Plataforma | Método de instalación |
+|-----------|----------------------|
+| Windows (equipos corporativos) | Pre-instalado por Soporte IT en el proceso de provisioning. Si fue desinstalado accidentalmente, solicitar reinstalación vía SoporteDesk. |
+| macOS (equipos corporativos) | Pre-instalado. Reinstalación vía SoporteDesk. |
+| Linux (equipos corporativos autorizados) | Descarga desde https://vpn.solucionesjuarez.internal/downloads. Requiere paquete .deb o .rpm según distribución. Manual de instalación disponible en la base de conocimiento de SoporteDesk (artículo KB-VPN-003). |
+| Dispositivos móviles (BYOD autorizado) | Descargar GlobalProtect desde App Store (iOS) o Google Play Store (Android). Requiere aprobación BYOD previa (ver política IT-POL-010). |
+
+No se autoriza la instalación de GlobalProtect en equipos personales de escritorio o notebooks personales sin aprobación BYOD previa de Seguridad Informática.
+
+### 2.2 Configuración del Portal
+- Portal VPN: vpn.solucionesjuarez.com.ar
+- Usuario: nombre.apellido (mismo que Active Directory)
+- Contraseña: contraseña de Active Directory
+- Autenticación de dos factores (MFA): obligatoria. Se utiliza la aplicación **Google Authenticator** o **Microsoft Authenticator** como segundo factor.
+
+La configuración de MFA se realiza durante el onboarding IT (primer día de trabajo). Los empleados que no tengan MFA configurado no podrán conectarse a la VPN. Para configurar o reconfigurar MFA, abrir ticket en SoporteDesk categoría "Accesos y Contraseñas" > "Configuración MFA".
+
+## 3. Procedimiento de Conexión
+
+1. Abrir la aplicación GlobalProtect en el equipo.
+2. En el campo "Portal", ingresar: vpn.solucionesjuarez.com.ar
+3. Ingresar usuario y contraseña de Active Directory.
+4. Cuando se solicite el segundo factor, abrir Google Authenticator o Microsoft Authenticator y copiar el código de 6 dígitos. El código se renueva cada 30 segundos.
+5. La conexión se establece automáticamente. El ícono de GlobalProtect en la barra de tareas cambia a verde cuando la conexión está activa.
+
+### 3.1 Verificación de Conexión
+Para verificar que la VPN está activa:
+- Windows/macOS: Clic en el ícono de GlobalProtect en la barra de tareas > debe indicar "Conectado" con IP interna asignada (rango 10.10.x.x).
+- Terminal/CMD: Ejecutar `ping 10.10.0.1` — si responde, la VPN está activa.
+- Acceder a https://intranet.solucionesjuarez.internal — si carga, la conexión es correcta.
+
+## 4. Normas de Uso
+
+### 4.1 Obligaciones
+- La VPN debe estar conectada durante toda la jornada laboral cuando se trabaje de forma remota.
+- El empleado debe desconectarse de la VPN al finalizar la jornada laboral.
+- La VPN no debe utilizarse para tráfico personal (streaming, descargas personales, navegación recreativa). El tráfico es monitoreado.
+
+### 4.2 Prohibiciones
+- Conectarse a la VPN desde redes WiFi públicas no seguras (cafeterías, aeropuertos, hoteles sin clave, redes abiertas de coworkings). Si el empleado necesita trabajar desde una ubicación con WiFi público, debe utilizar el hotspot de su teléfono celular personal.
+- Compartir credenciales de VPN con terceros, incluidos familiares.
+- Mantener la VPN conectada mientras se utiliza simultáneamente una red P2P o software de torrents.
+- Intentar evadir, desactivar o modificar la configuración de la VPN o del firewall corporativo.
+- Conectarse desde fuera del territorio argentino sin autorización previa de Seguridad Informática (las conexiones desde IPs extranjeras son bloqueadas automáticamente por el firewall).
+
+### 4.3 Monitoreo
+Seguridad Informática registra y monitorea:
+- Horarios de conexión y desconexión
+- Dirección IP de origen
+- Volumen de tráfico
+- Sitios web accedidos a través de la VPN
+- Intentos de conexión fallidos
+
+Los registros se conservan por un período mínimo de 12 meses. Anomalías detectadas (conexiones en horarios inusuales, tráfico excesivo, accesos desde ubicaciones no habituales) son investigadas por el equipo de Seguridad Informática.
+
+## 5. Troubleshooting — Problemas Frecuentes
+
+### 5.1 Error: "Portal no encontrado"
+- Verificar que el portal configurado sea exactamente: vpn.solucionesjuarez.com.ar (sin https://, sin barra final)
+- Verificar conectividad a internet (abrir cualquier sitio web público)
+- Si persiste, reiniciar el servicio de GlobalProtect: en Windows, buscar "Servicios" > "PanGPS" > Reiniciar
+
+### 5.2 Error: "Credenciales inválidas"
+- Verificar que la contraseña de Active Directory no haya vencido (intentar iniciar sesión en https://mail.google.com con cuenta corporativa)
+- Si la contraseña venció, restablecerla vía SSPR (https://sspr.solucionesjuarez.internal) y luego reintentar la VPN
+- Si la cuenta está bloqueada, abrir ticket en SoporteDesk con prioridad Alta
+
+### 5.3 Error: "Segundo factor rechazado" / Código MFA no funciona
+- Verificar que la hora del teléfono celular esté sincronizada automáticamente (Ajustes > Fecha y hora > Automático). Los códigos TOTP requieren sincronización de reloj.
+- Si cambió de teléfono, deberá reconfigurar MFA. Abrir ticket en SoporteDesk categoría "Configuración MFA".
+- No utilizar códigos generados por aplicaciones de autenticación de terceros no autorizadas.
+
+### 5.4 Conexión lenta / Desconexiones frecuentes
+- Verificar velocidad de internet: se requiere un mínimo de 20 Mbps de descarga y 5 Mbps de subida.
+- Cerrar aplicaciones que consuman ancho de banda (streaming, descargas en segundo plano).
+- Si utiliza WiFi doméstico, acercarse al router o utilizar conexión por cable Ethernet.
+- Si el problema persiste, abrir ticket en SoporteDesk con captura de pantalla de test de velocidad (https://www.speedtest.net) y log de GlobalProtect.
+
+### 5.5 Conexión bloqueada desde ubicación habitual
+- Verificar que su ISP no haya cambiado la IP pública a un rango no reconocido.
+- Si se mudó o cambió de proveedor de internet, notificar a Seguridad Informática para actualizar la whitelist.
+
+Para cualquier problema no cubierto en esta sección, abrir ticket en SoporteDesk categoría "VPN y Conectividad" incluyendo: sistema operativo, versión de GlobalProtect (visible en la ventana de la aplicación > "Acerca de"), capturas de pantalla del error, y hora exacta del incidente.
+
+## 6. Desconexión y Revocación
+
+La VPN del empleado se desconecta y revoca automáticamente en los siguientes casos:
+- Egreso de la empresa (revocación inmediata como parte del offboarding, ver RRHH-POL-020)
+- Suspensión disciplinaria (revocación durante el período de suspensión)
+- Licencia sin goce de haberes superior a 30 días (revocación preventiva, reactivación al reintegro)
+- Detección de actividad maliciosa o violación de políticas de seguridad (revocación inmediata, investigación por Seguridad Informática)
+
+---
+
+**Contacto — Soporte IT / Seguridad Informática:**
+- Portal: https://soportedesk.solucionesjuarez.internal
+- Correo Soporte: soporte-it@solucionesjuarez.com.ar
+- Correo Seguridad: seguridad-it@solucionesjuarez.com.ar
+- Slack: #soporte-it / #incidentes-seguridad
+- Teléfono interno: 4200 (Soporte) / 4250 (Seguridad)
+
+*La conexión a la VPN corporativa es obligatoria para todo acceso remoto. El incumplimiento de esta política será sancionado conforme al régimen disciplinario vigente.*

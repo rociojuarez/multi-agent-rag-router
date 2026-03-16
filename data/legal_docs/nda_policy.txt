@@ -1,0 +1,156 @@
+# Soluciones Juárez S.A. — Política de Acuerdos de Confidencialidad (NDA)
+
+**Código de Política:** LEG-POL-001
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 15 de enero de 2024
+**Responsable:** Dirección Legal
+**Alcance:** Todo el personal en relación de dependencia, contratistas, pasantes, proveedores y terceros con acceso a información de la empresa
+**Clasificación:** Uso interno — Obligatorio — Confidencial
+
+---
+
+## 1. Objeto
+
+La presente política establece las normas, procedimientos y obligaciones relativas a los Acuerdos de Confidencialidad (Non-Disclosure Agreements, NDA) que Soluciones Juárez S.A. celebra con su personal, contratistas y terceros. El objetivo es proteger la información confidencial, los secretos comerciales, la propiedad intelectual y los datos de clientes que constituyen activos estratégicos de la empresa.
+
+La firma del NDA es condición indispensable para el acceso a cualquier sistema, información o instalación de Soluciones Juárez S.A. Ninguna persona podrá iniciar actividades laborales, de consultoría o de provisión de servicios sin haber firmado previamente el NDA correspondiente.
+
+## 2. Definición de Información Confidencial
+
+A los efectos de los NDA celebrados por Soluciones Juárez S.A., se considera Información Confidencial toda información no pública, en cualquier formato (escrito, oral, digital, visual), que sea divulgada o a la que se acceda en virtud de la relación laboral, contractual o comercial. Incluye, sin limitarse a:
+
+### 2.1 Información Comercial y Estratégica
+- Planes de negocio, estrategias de expansión, proyecciones financieras
+- Listados de clientes, prospectos y condiciones comerciales pactadas
+- Precios, descuentos, márgenes de rentabilidad y estructuras de costos
+- Estrategias de marketing, campañas no publicadas, estudios de mercado
+- Información sobre fusiones, adquisiciones, alianzas estratégicas o inversiones en evaluación
+- Resultados financieros no publicados, presupuestos internos, informes de auditoría
+
+### 2.2 Información Técnica y Tecnológica
+- Código fuente, arquitectura de software, algoritmos y bases de datos
+- Documentación técnica, especificaciones de producto, roadmaps de desarrollo
+- Infraestructura de servidores, configuraciones de red, credenciales de acceso
+- Metodologías de trabajo, procesos operativos y herramientas internas
+- Resultados de pruebas, benchmarks, métricas de rendimiento
+
+### 2.3 Información de Clientes y Usuarios
+- Datos personales de clientes conforme a la Ley N° 25.326 de Protección de Datos Personales
+- Configuraciones, integraciones y personalizaciones implementadas para cada cliente
+- Volúmenes de uso, métricas de engagement, datos de facturación de clientes
+- Comunicaciones con clientes, actas de reuniones, planes de implementación
+
+### 2.4 Información de Recursos Humanos
+- Datos personales de empleados (remuneraciones, evaluaciones de desempeño, legajos médicos)
+- Estructura salarial, bandas de compensación, políticas de bonificación
+- Información sobre procesos disciplinarios, investigaciones internas y denuncias al canal de ética
+
+### 2.5 Exclusiones
+No se considera Información Confidencial aquella que:
+- Sea de dominio público al momento de la divulgación, sin que dicha publicidad sea resultado de una violación del NDA
+- Haya sido conocida por el receptor antes de su divulgación, sin obligación de confidencialidad previa
+- Sea desarrollada independientemente por el receptor sin utilizar Información Confidencial
+- Sea divulgada con autorización escrita expresa de la Dirección Legal de Soluciones Juárez S.A.
+- Deba ser revelada por orden judicial, requerimiento de autoridad competente o mandato legal, siempre que el receptor notifique a la empresa con la mayor anticipación posible para que pueda ejercer sus derechos
+
+## 3. Tipos de NDA
+
+### 3.1 NDA de Empleados
+Firmado por todo empleado al momento del ingreso como parte de la documentación contractual. Características:
+- Vigencia: durante toda la relación laboral y por 2 años posteriores a la extinción del vínculo, independientemente de la causa de egreso.
+- Alcance: toda la Información Confidencial definida en la Sección 2.
+- Se firma una única vez al ingreso. No requiere renovación salvo que se modifiquen sustancialmente sus términos, en cuyo caso se solicitará nueva firma.
+
+### 3.2 NDA de Contratistas y Consultores
+Firmado por toda persona física o jurídica que preste servicios a Soluciones Juárez S.A. bajo modalidad de locación de servicios, consultoría o similar. Características:
+- Vigencia: durante toda la vigencia del contrato de servicios y por 3 años posteriores a su finalización.
+- Alcance: limitado a la Información Confidencial a la que acceda el contratista en función de los servicios prestados.
+- Cada contrato de servicios debe tener un NDA asociado. No se procesarán pagos a contratistas sin NDA firmado registrado en LegalDoc.
+
+### 3.3 NDA Comercial (con Terceros)
+Firmado con potenciales socios, inversores, proveedores tecnológicos u otras empresas con las que se evalúe una relación comercial que implique intercambio de información sensible. Características:
+- Puede ser unilateral (solo una parte divulga) o bilateral (ambas partes divulgan).
+- Vigencia: según lo pactado en cada caso, con un mínimo de 2 años y un máximo de 5 años.
+- Debe ser revisado y aprobado por la Dirección Legal antes de su firma (ver Sección 5).
+
+### 3.4 NDA de Candidatos (Proceso de Selección)
+Para posiciones que requieran compartir información confidencial durante el proceso de selección (por ejemplo, puestos de dirección o roles técnicos con acceso a información estratégica), RRHH podrá solicitar a la Dirección Legal un NDA simplificado para candidatos. Este NDA tiene vigencia de 2 años desde la firma, independientemente del resultado del proceso de selección.
+
+## 4. Obligaciones del Firmante
+
+Toda persona que haya firmado un NDA con Soluciones Juárez S.A. queda obligada a:
+
+1. No divulgar, publicar, transmitir ni compartir Información Confidencial con ninguna persona o entidad no autorizada, por ningún medio (oral, escrito, digital, en redes sociales, en conversaciones informales, en conferencias o eventos, ni en entrevistas laborales posteriores).
+2. Utilizar la Información Confidencial exclusivamente para los fines autorizados por la relación laboral o contractual.
+3. No copiar, reproducir, descargar ni extraer Información Confidencial de los sistemas de la empresa a dispositivos personales, servicios cloud personales, correos electrónicos personales, memorias USB ni ningún otro medio no autorizado.
+4. Tomar todas las medidas razonables para proteger la confidencialidad de la información, incluyendo el bloqueo de pantalla, el uso de auriculares en espacios públicos, y la no discusión de temas confidenciales en espacios donde puedan ser escuchados por terceros.
+5. Devolver o destruir toda copia de Información Confidencial en su poder al finalizar la relación laboral o contractual, incluyendo documentos impresos, archivos digitales y notas personales que contengan información de la empresa.
+6. Notificar inmediatamente a la Dirección Legal (legal@solucionesjuarez.com.ar) ante cualquier divulgación accidental, sospecha de filtración, o requerimiento de terceros (judicial, gubernamental o privado) para la entrega de Información Confidencial.
+
+## 5. Gestión y Aprobación de NDAs
+
+### 5.1 Repositorio Central
+Todos los NDA firmados por Soluciones Juárez S.A. se archivan en el sistema LegalDoc (https://legaldoc.solucionesjuarez.internal), el repositorio central de documentación legal de la empresa. Cada NDA se registra con: partes firmantes, fecha de firma, vigencia, alcance, y responsable interno del seguimiento.
+
+### 5.2 Templates Aprobados
+La Dirección Legal mantiene templates estandarizados para cada tipo de NDA en LegalDoc > "Templates Legales":
+- NDA-EMP-v3.2: Template para empleados
+- NDA-CONT-v2.1: Template para contratistas
+- NDA-COM-UNI-v2.0: Template comercial unilateral
+- NDA-COM-BIL-v2.0: Template comercial bilateral
+- NDA-CAND-v1.0: Template para candidatos
+
+Queda terminantemente prohibido modificar los templates aprobados sin autorización de la Dirección Legal. Todo cambio, adición o eliminación de cláusulas debe ser revisado y aprobado por el Director Legal o su designado.
+
+### 5.3 Proceso de Aprobación para NDA Comerciales
+Cuando un área de la empresa necesite firmar un NDA con un tercero:
+
+1. El responsable del área solicita el NDA mediante ticket en LegalDoc > "Solicitud de NDA Comercial".
+2. Debe completar: datos del tercero (razón social, CUIT, representante legal), propósito del NDA, información que se compartirá, duración estimada de la relación, y si es unilateral o bilateral.
+3. La Dirección Legal prepara el NDA basándose en el template correspondiente, adaptándolo según las particularidades del caso.
+4. Plazo de preparación: 5 días hábiles para NDAs estándar, 10 días hábiles para NDAs con modificaciones o con contrapartes que propongan su propio formato.
+5. Si el tercero propone utilizar su propio formato de NDA, la Dirección Legal lo revisará y negociará las cláusulas que no se ajusten a los estándares de Soluciones Juárez. El área solicitante no está autorizada a negociar directamente cláusulas legales con el tercero.
+6. El NDA se firma digitalmente a través de LegalDoc o, cuando la contraparte lo requiera, en formato físico con firmas certificadas. Solo el Director Legal, el Director General o sus apoderados con poder especial están autorizados a firmar NDAs en representación de Soluciones Juárez S.A.
+
+## 6. Vigencia Post-Contractual
+
+Las obligaciones de confidencialidad no se extinguen con la finalización de la relación laboral o contractual. Los plazos post-contractuales son:
+
+| Tipo de NDA | Vigencia post-contractual |
+|-------------|--------------------------|
+| Empleados | 2 años |
+| Contratistas | 3 años |
+| Comercial | Según lo pactado (mínimo 2, máximo 5 años) |
+| Candidatos | 2 años |
+| Secretos comerciales | Indefinida (mientras la información mantenga su carácter de secreto) |
+
+La Dirección Legal mantiene un registro de vencimientos de NDA en LegalDoc y envía recordatorios a los responsables internos 60 días antes del vencimiento de NDAs comerciales para evaluar la necesidad de renovación.
+
+## 7. Incumplimientos y Consecuencias
+
+### 7.1 Incumplimiento por Empleados
+La violación del NDA por parte de un empleado constituye falta gravísima y será sancionada conforme al régimen disciplinario (RRHH-POL-025), pudiendo resultar en despido con justa causa. Adicionalmente, Soluciones Juárez S.A. se reserva el derecho de iniciar acciones civiles por daños y perjuicios y/o acciones penales por violación de secretos comerciales (artículo 156 del Código Penal) y por las infracciones que correspondan a la normativa de protección de datos personales.
+
+### 7.2 Incumplimiento por Contratistas o Terceros
+La violación del NDA por parte de un contratista o tercero habilitará a Soluciones Juárez S.A. a:
+- Resolver el contrato de servicios con causa y sin derecho a indemnización para el infractor.
+- Reclamar los daños y perjuicios emergentes y el lucro cesante derivados de la divulgación.
+- Solicitar medidas cautelares (incluyendo medidas de no innovar) para prevenir la continuidad o ampliación de la divulgación.
+- Denunciar penalmente al infractor cuando corresponda.
+
+### 7.3 Divulgación Accidental
+Si un empleado o contratista divulga accidentalmente Información Confidencial (por ejemplo, envío de correo electrónico a destinatario incorrecto, publicación involuntaria en repositorio público, pérdida de dispositivo con información), debe notificar inmediatamente a la Dirección Legal. La notificación oportuna permite tomar medidas de contención y será considerada atenuante en la evaluación de la responsabilidad del individuo. La omisión de notificar una divulgación accidental será considerada agravante.
+
+## 8. Capacitación
+
+Todo el personal recibe capacitación sobre confidencialidad y manejo de información como parte del onboarding (módulo obligatorio en RRHHConnect). Adicionalmente, la Dirección Legal realiza sesiones de actualización anuales sobre buenas prácticas de confidencialidad, que son de asistencia obligatoria para niveles Senior (IC-3) y superiores.
+
+---
+
+**Contacto — Dirección Legal:**
+- Correo: legal@solucionesjuarez.com.ar
+- Sistema: https://legaldoc.solucionesjuarez.internal
+- Slack: #consultas-legales
+- Teléfono interno: 4600
+
+*La información confidencial es un activo estratégico. Su protección es responsabilidad de todos.*

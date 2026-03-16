@@ -1,0 +1,27 @@
+[
+  {
+    "query": "What is the company's vacation policy and how many days do I get per year?",
+    "expected_department": "hr",
+    "difficulty": "easy"
+  },
+  {
+    "query": "I need help setting up my laptop with the new development environment. What are the system requirements?",
+    "expected_department": "tech",
+    "difficulty": "medium"
+  },
+  {
+    "query": "Can you explain the process for submitting an expense report and what documentation is required for reimbursement?",
+    "expected_department": "finance",
+    "difficulty": "medium"
+  },
+  {
+    "query": "What compliance regulations must we follow when handling customer data in our contracts?",
+    "expected_department": "legal",
+    "difficulty": "hard"
+  },
+  {
+    "query": "How do I request time off and who do I notify?",
+    "expected_department": "hr",
+    "difficulty": "easy"
+  }
+]

@@ -1,0 +1,116 @@
+# Soluciones Juárez S.A. — Política de Tarjeta Corporativa
+
+**Código de Política:** FIN-POL-010
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 5 de febrero de 2024
+**Responsable:** Dirección de Finanzas y Administración
+**Alcance:** Empleados con tarjeta corporativa asignada (niveles M-2 y superiores, y casos especiales autorizados)
+**Clasificación:** Uso interno — Obligatorio — Confidencial
+
+---
+
+## 1. Objeto
+
+La presente política regula la asignación, uso, control y rendición de la tarjeta corporativa emitida por Soluciones Juárez S.A. La tarjeta corporativa es un instrumento de pago de la empresa, no un beneficio personal. Su uso está restringido a gastos autorizados vinculados exclusivamente a la actividad laboral.
+
+## 2. Asignación
+
+### 2.1 Titulares Permanentes
+La tarjeta corporativa Visa Business del Banco Galicia se asigna de manera permanente a los siguientes niveles:
+
+| Nivel | Límite mensual de compra | Límite de extracción en efectivo |
+|-------|-------------------------|----------------------------------|
+| Gerente (M-2) | $300.000 ARS | $0 (no habilitado) |
+| Director (M-3) | $600.000 ARS | $50.000 ARS |
+| Dirección General | Según aprobación del Directorio | $100.000 ARS |
+
+### 2.2 Titulares Temporarios
+En casos excepcionales, la Dirección de Finanzas podrá emitir tarjetas temporarias (con vencimiento de 90 días y límite reducido) para empleados de niveles inferiores que deban realizar viajes corporativos prolongados o gestionar compras recurrentes aprobadas. La solicitud debe realizarse mediante el formulario TC-001 en FinanzasHub con un mínimo de 15 días hábiles de anticipación, y requiere aprobación del Director del área y del Director de Finanzas.
+
+### 2.3 Entrega y Activación
+La tarjeta se entrega personalmente en la oficina de Finanzas (piso 4, oficina 402) contra firma del Acuerdo de Uso de Tarjeta Corporativa. No se envían tarjetas por correo ni por terceros. La activación requiere que el titular llame al 0800 del Banco Galicia con su línea telefónica registrada.
+
+El PIN de la tarjeta es personal e intransferible. El titular no debe anotarlo en ningún lugar físico ni digital accesible a terceros. En caso de olvido del PIN, debe gestionarse directamente con el Banco Galicia.
+
+## 3. Usos Autorizados
+
+La tarjeta corporativa puede utilizarse exclusivamente para los siguientes tipos de gastos, siempre dentro de los límites de la política de rendición de gastos (FIN-POL-001) y de viajes corporativos (FIN-POL-003):
+
+- Pasajes aéreos y terrestres (cuando no se canalicen por la agencia corporativa)
+- Alojamiento en hoteles durante viajes corporativos
+- Comidas de negocios con clientes, proveedores o equipo
+- Compras de materiales, insumos o servicios previamente aprobados mediante Orden de Compra
+- Inscripciones a eventos, conferencias o capacitaciones aprobadas
+- Gastos menores de representación (solo Gerentes y superiores)
+
+### 3.1 Restricciones Específicas
+Queda expresamente prohibido utilizar la tarjeta corporativa para:
+
+- Gastos personales de cualquier tipo o monto
+- Compras en cuotas (salvo autorización escrita del Director de Finanzas para compras específicas)
+- Suscripciones recurrentes no autorizadas previamente (Netflix, Spotify, servicios cloud personales, etc.)
+- Retiro de efectivo en cajeros automáticos (excepto Directores, dentro del límite asignado y con rendición posterior)
+- Compras en comercios no vinculados a la actividad laboral (indumentaria personal, supermercados, farmacias para uso personal, etc.)
+- Pagos a personas físicas o transferencias entre cuentas
+- Compras online en sitios no verificados o sin facturación fiscal
+
+## 4. Rendición Mensual
+
+### 4.1 Plazo
+El titular de la tarjeta debe rendir todos los consumos del mes dentro de los 5 días hábiles posteriores al cierre del resumen mensual (fecha de cierre: día 15 de cada mes). La rendición se realiza en FinanzasHub > "Rendición de Tarjeta Corporativa".
+
+### 4.2 Procedimiento
+1. Descargar el resumen mensual de la tarjeta desde la banca online del Banco Galicia o solicitarlo a Finanzas.
+2. En FinanzasHub, ingresar cada consumo con: fecha, comercio, monto, categoría de gasto, justificación, y adjuntar el comprobante fiscal correspondiente (factura o ticket fiscal).
+3. Enviar a aprobación del Director de Finanzas.
+4. Los consumos aprobados se imputan al centro de costo del área del titular.
+
+### 4.3 Consumos No Rendidos
+Los consumos que no sean rendidos dentro del plazo de 5 días hábiles serán descontados automáticamente de la liquidación de haberes del titular, sin excepción ni aviso previo. El descuento se realiza como concepto "Adelanto — Tarjeta Corporativa No Rendida" en el recibo de haberes.
+
+Si el titular rinde el consumo posteriormente y este es aprobado, el monto descontado se reintegra en la siguiente liquidación. Sin embargo, la demora reiterada (3 o más meses en 12 meses) en la rendición podrá resultar en la cancelación de la tarjeta corporativa.
+
+### 4.4 Consumos Rechazados
+Si un consumo es rechazado en la rendición por no cumplir con esta política (gasto no autorizado, falta de comprobante, exceso de límite):
+- El monto se descuenta de la liquidación de haberes del titular.
+- Si el titular considera que el rechazo es injustificado, puede presentar descargo ante el Director de Finanzas dentro de los 5 días hábiles.
+
+## 5. Seguridad
+
+### 5.1 Protección de la Tarjeta
+- La tarjeta es personal. Queda prohibido prestarla, entregarla a asistentes o compartir los datos (número, vencimiento, CVV) por correo electrónico, Slack, WhatsApp o cualquier medio digital.
+- Para compras online autorizadas, utilizar exclusivamente la versión virtual de la tarjeta disponible en la app del Banco Galicia, que genera un CVV dinámico.
+- No almacenar los datos de la tarjeta corporativa en sitios web de comercio electrónico ni en navegadores.
+
+### 5.2 Robo, Extravío o Uso Fraudulento
+En caso de robo, extravío o sospecha de uso fraudulento:
+
+1. Bloquear la tarjeta inmediatamente llamando al 0800-444-6500 (Banco Galicia, línea 24/7).
+2. Notificar al Director de Finanzas y a Seguridad Informática dentro de las 2 horas.
+3. Realizar la denuncia policial dentro de las 24 horas y enviar copia a Finanzas.
+4. Completar el formulario TC-INCIDENTE en FinanzasHub con el detalle de los consumos no reconocidos.
+
+La empresa gestionará el desconocimiento de los consumos fraudulentos ante el banco emisor. Los consumos no reconocidos que no sean reportados dentro de los plazos indicados podrán quedar a cargo del titular.
+
+## 6. Cancelación de la Tarjeta
+
+La tarjeta corporativa se cancela automáticamente en los siguientes casos:
+- Egreso del empleado (cancelación inmediata como parte del offboarding)
+- Cambio de nivel jerárquico que no corresponda a titular de tarjeta (cancelación dentro de los 30 días)
+- Uso indebido comprobado (cancelación inmediata + sanción disciplinaria)
+- Demora reiterada en la rendición (3 o más meses en un período de 12 meses)
+- Solicitud del titular (cancelación dentro de los 10 días hábiles)
+
+Al producirse la cancelación, el titular debe destruir la tarjeta física (cortarla con tijera) en presencia de un representante de Finanzas y entregar los fragmentos. Si la tarjeta se encuentra extraviada, debe firmarse una declaración jurada de extravío.
+
+Los consumos pendientes de rendición al momento de la cancelación deben rendirse dentro de los 5 días hábiles posteriores. Los no rendidos se descontarán de la liquidación final.
+
+---
+
+**Contacto — Dirección de Finanzas:**
+- Correo: finanzas@solucionesjuarez.com.ar
+- Sistema: https://finanzashub.solucionesjuarez.internal
+- Teléfono interno: 4300
+- Banco Galicia emergencias (robo/extravío): 0800-444-6500
+
+*La tarjeta corporativa es un instrumento de la empresa. Su uso indebido será sancionado con la máxima severidad.*

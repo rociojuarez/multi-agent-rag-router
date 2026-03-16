@@ -1,0 +1,201 @@
+# Soluciones Juárez S.A. — Política de Protección de Datos Personales
+
+**Código de Política:** LEG-POL-003
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 1 de marzo de 2024
+**Responsable:** Dirección Legal — Oficial de Protección de Datos (DPO)
+**Alcance:** Todo el personal, contratistas y terceros que traten datos personales en nombre de o para Soluciones Juárez S.A.
+**Clasificación:** Uso interno — Obligatorio — Crítico
+
+---
+
+## 1. Objeto
+
+La presente política establece los principios, procedimientos y controles que Soluciones Juárez S.A. implementa para garantizar el cumplimiento de la Ley N° 25.326 de Protección de los Datos Personales, su Decreto Reglamentario 1558/2001, las disposiciones de la Agencia de Acceso a la Información Pública (AAIP), y las normas internacionales aplicables a los datos de clientes que operan bajo jurisdicción del Reglamento General de Protección de Datos de la Unión Europea (GDPR) y la California Consumer Privacy Act (CCPA).
+
+Soluciones Juárez S.A., en su condición de empresa SaaS que procesa datos de clientes de múltiples jurisdicciones, tiene la obligación legal y ética de garantizar la protección de los datos personales que trata. El incumplimiento de esta política puede exponer a la empresa a sanciones administrativas, demandas civiles y daño reputacional severo.
+
+## 2. Definiciones
+
+- **Dato Personal:** Información de cualquier tipo referida a personas humanas o de existencia ideal determinadas o determinables (artículo 2, Ley 25.326). Incluye: nombre, DNI/CUIL, dirección, correo electrónico, teléfono, datos biométricos, dirección IP, cookies identificatorias, datos de localización.
+- **Dato Sensible:** Datos personales que revelan origen racial y étnico, opiniones políticas, convicciones religiosas, filosóficas o morales, afiliación sindical e información referente a la salud o a la vida sexual (artículo 2, Ley 25.326). El tratamiento de datos sensibles está sujeto a restricciones adicionales.
+- **Titular de los Datos:** Persona humana o de existencia ideal titular de los datos personales que son objeto de tratamiento.
+- **Responsable del Tratamiento (Data Controller):** Soluciones Juárez S.A. cuando decide sobre la finalidad y los medios del tratamiento de datos personales (por ejemplo, datos de empleados, datos de marketing).
+- **Encargado del Tratamiento (Data Processor):** Soluciones Juárez S.A. cuando trata datos personales por cuenta y orden de sus clientes a través de la plataforma SaaS.
+- **DPO (Data Protection Officer / Oficial de Protección de Datos):** Responsable designado por la empresa para supervisar el cumplimiento de la normativa de protección de datos. Actualmente: [Nombre], contacto: dpo@solucionesjuarez.com.ar.
+
+## 3. Principios Rectores
+
+Todo tratamiento de datos personales en Soluciones Juárez S.A. debe ajustarse a los siguientes principios:
+
+### 3.1 Licitud y Consentimiento
+Los datos personales solo pueden tratarse cuando exista una base legal que lo justifique:
+- Consentimiento libre, expreso e informado del titular
+- Ejecución de un contrato del que el titular es parte
+- Cumplimiento de una obligación legal del responsable
+- Interés legítimo del responsable que no prevalezca sobre los derechos del titular
+- Protección de intereses vitales del titular o de un tercero
+
+Para clientes ubicados en la UE, el consentimiento debe cumplir los requisitos del artículo 7 del GDPR (libre, específico, informado e inequívoco, con posibilidad de revocación).
+
+### 3.2 Finalidad
+Los datos personales deben recolectarse para finalidades determinadas, explícitas y legítimas. No pueden tratarse de manera incompatible con dichas finalidades (principio de limitación de la finalidad).
+
+### 3.3 Minimización
+Solo deben recolectarse y tratarse los datos personales adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados. Queda prohibida la recolección excesiva o preventiva de datos.
+
+### 3.4 Exactitud
+Los datos personales deben ser exactos y estar actualizados. Soluciones Juárez S.A. implementa mecanismos para que los titulares puedan actualizar o corregir sus datos.
+
+### 3.5 Limitación del Plazo de Conservación
+Los datos personales deben conservarse solo durante el tiempo necesario para los fines del tratamiento. Al cumplirse la finalidad o al vencimiento del plazo legal de conservación, los datos deben ser eliminados o anonimizados de manera irreversible.
+
+### 3.6 Seguridad
+Los datos personales deben protegerse mediante medidas técnicas y organizativas apropiadas contra el acceso no autorizado, la pérdida, la destrucción o la alteración. Las medidas de seguridad se detallan en la política IT-POL-006 (Seguridad de la Información).
+
+### 3.7 Responsabilidad Proactiva (Accountability)
+Soluciones Juárez S.A. debe poder demostrar en todo momento el cumplimiento de estos principios mediante documentación, registros de actividades de tratamiento y evidencia de las medidas implementadas.
+
+## 4. Roles y Responsabilidades
+
+### 4.1 Dirección Legal y DPO
+- Definir y actualizar las políticas de protección de datos
+- Supervisar el cumplimiento normativo y responder consultas de la AAIP u otras autoridades
+- Evaluar el impacto en la protección de datos (DPIA) para nuevos tratamientos
+- Gestionar las solicitudes de ejercicio de derechos de los titulares
+- Coordinar la respuesta ante incidentes de seguridad que involucren datos personales
+- Capacitar al personal en materia de protección de datos
+
+### 4.2 Áreas de Negocio (Product, Engineering, Marketing, Sales, RRHH)
+- Consultar al DPO antes de implementar cualquier nuevo tratamiento de datos personales
+- Incorporar la protección de datos desde el diseño (privacy by design) y por defecto (privacy by default) en productos, funcionalidades y procesos
+- No recolectar datos personales más allá de lo estrictamente necesario para la finalidad declarada
+- Mantener actualizados los registros de actividades de tratamiento de su área
+
+### 4.3 Tecnología y Seguridad Informática
+- Implementar y mantener las medidas técnicas de protección (cifrado, control de acceso, logs de auditoría)
+- Monitorear accesos a bases de datos que contengan datos personales
+- Colaborar con el DPO en la evaluación de impacto y en la respuesta ante incidentes
+
+### 4.4 Todo el Personal
+- Tratar los datos personales a los que acceda exclusivamente para los fines autorizados por su función
+- No copiar, descargar ni compartir datos personales fuera de los sistemas autorizados
+- Reportar inmediatamente al DPO cualquier incidente o sospecha de incidente que involucre datos personales
+
+## 5. Derechos de los Titulares de Datos
+
+Soluciones Juárez S.A. garantiza a los titulares de datos personales el ejercicio de los siguientes derechos:
+
+### 5.1 Derecho de Acceso
+El titular puede solicitar información sobre si sus datos personales están siendo tratados, qué datos se tratan, con qué finalidad, y a quiénes se han cedido o transferido.
+
+### 5.2 Derecho de Rectificación
+El titular puede solicitar la corrección de datos inexactos o incompletos.
+
+### 5.3 Derecho de Supresión
+El titular puede solicitar la eliminación de sus datos personales cuando: ya no sean necesarios para la finalidad que motivó su recolección, retire su consentimiento, o el tratamiento sea ilícito.
+
+### 5.4 Derecho de Oposición
+El titular puede oponerse al tratamiento de sus datos personales por motivos legítimos.
+
+### 5.5 Derecho a la Portabilidad (GDPR)
+Para titulares bajo jurisdicción del GDPR, Soluciones Juárez S.A. facilitará la entrega de los datos en formato estructurado, de uso común y lectura mecánica.
+
+### 5.6 Procedimiento para Ejercicio de Derechos
+Las solicitudes deben dirigirse a: dpo@solucionesjuarez.com.ar, identificando al titular, el derecho que desea ejercer y la información o acción solicitada. El DPO acusará recibo dentro de los 5 días hábiles y resolverá la solicitud dentro de los 10 días hábiles (Ley 25.326) o 30 días corridos (GDPR), según la jurisdicción aplicable.
+
+Cuando los datos personales sean tratados por Soluciones Juárez S.A. en calidad de Encargado del Tratamiento (datos de clientes procesados a través de la plataforma SaaS), las solicitudes de los titulares serán derivadas al cliente correspondiente (Responsable del Tratamiento), y Soluciones Juárez colaborará con el cliente para dar cumplimiento al ejercicio de derechos.
+
+## 6. Tratamiento de Datos de Empleados
+
+Soluciones Juárez S.A. trata datos personales de sus empleados para las siguientes finalidades:
+- Gestión de la relación laboral (contrato, liquidación de haberes, ART, obra social)
+- Evaluación de desempeño y gestión de carrera
+- Seguridad y control de acceso a instalaciones y sistemas
+- Cumplimiento de obligaciones legales (AFIP, ANSES, autoridades laborales)
+
+Los datos de empleados se almacenan en RRHHConnect y se conservan durante toda la relación laboral y por un plazo de 10 años posteriores al egreso, conforme a las obligaciones legales de conservación de documentación laboral y fiscal.
+
+Los empleados pueden consultar sus datos personales en RRHHConnect > "Mi Legajo" y solicitar rectificaciones a rrhh@solucionesjuarez.com.ar.
+
+## 7. Tratamiento de Datos de Clientes (Plataforma SaaS)
+
+Cuando Soluciones Juárez S.A. procesa datos personales de los usuarios finales de sus clientes a través de la plataforma SaaS, actúa como Encargado del Tratamiento. En esta condición:
+
+### 7.1 Data Processing Agreement (DPA)
+Todo cliente que contrate la plataforma SaaS firma un DPA (Acuerdo de Procesamiento de Datos) que establece:
+- Las instrucciones del cliente para el tratamiento de datos
+- Las categorías de datos tratados y los titulares afectados
+- Las medidas de seguridad implementadas
+- Las obligaciones de Soluciones Juárez como Encargado
+- Los subprocesadores autorizados
+- Los procedimientos de notificación de incidentes
+- Los plazos de eliminación de datos al finalizar el contrato
+
+### 7.2 Subprocesadores
+Soluciones Juárez S.A. utiliza subprocesadores para ciertos aspectos del tratamiento (infraestructura cloud, servicios de soporte). La lista actualizada de subprocesadores está disponible en https://www.solucionesjuarez.com.ar/subprocesadores y se notifica a los clientes con 30 días de anticipación ante cualquier cambio.
+
+Subprocesadores actuales:
+- Amazon Web Services (AWS) — Infraestructura cloud (región: sa-east-1, São Paulo)
+- Google Cloud Platform (GCP) — Servicios de backup y disaster recovery
+- Datadog — Monitoreo de infraestructura y aplicaciones
+- Zendesk — Plataforma de soporte al cliente
+
+### 7.3 Transferencias Internacionales de Datos
+Soluciones Juárez S.A. almacena los datos de clientes primariamente en servidores ubicados en la región de São Paulo, Brasil (AWS sa-east-1). Para clientes con datos sujetos al GDPR, se implementan Cláusulas Contractuales Tipo (SCCs) aprobadas por la Comisión Europea como mecanismo de transferencia.
+
+Las transferencias de datos a países que no cuenten con un nivel adecuado de protección reconocido por la AAIP o por la Comisión Europea requieren la aprobación previa del DPO y la implementación de garantías adicionales.
+
+## 8. Evaluación de Impacto (DPIA)
+
+Antes de implementar cualquier nuevo tratamiento de datos personales que implique un riesgo elevado para los derechos y libertades de los titulares, debe realizarse una Evaluación de Impacto en la Protección de Datos (DPIA). Son ejemplos de tratamientos que requieren DPIA:
+
+- Implementación de nuevas funcionalidades en la plataforma SaaS que traten nuevas categorías de datos
+- Uso de inteligencia artificial o machine learning sobre datos personales
+- Monitoreo sistemático a gran escala de personas (por ejemplo, análisis de comportamiento de usuarios)
+- Tratamiento de datos sensibles o de datos de menores
+
+El DPIA es coordinado por el DPO con la participación del área responsable del tratamiento, Seguridad Informática y, cuando corresponda, asesores legales externos. El resultado del DPIA se documenta en LegalDoc y determina si el tratamiento puede proceder, si requiere medidas de mitigación adicionales, o si debe ser rechazado.
+
+## 9. Incidentes de Seguridad con Datos Personales (Data Breach)
+
+Cuando un incidente de seguridad involucre datos personales (acceso no autorizado, pérdida, divulgación accidental, destrucción), se aplica el siguiente protocolo adicional al procedimiento general de incidentes IT (IT-POL-012):
+
+### 9.1 Notificación Interna
+El DPO debe ser notificado dentro de las 2 horas de detectado el incidente, además de Seguridad Informática. El DPO evalúa el alcance del incidente y determina las obligaciones de notificación externa.
+
+### 9.2 Notificación a la Autoridad de Control
+- **AAIP (Argentina):** Notificación según las disposiciones vigentes de la agencia.
+- **Autoridades de protección de datos de la UE (GDPR):** Notificación dentro de las 72 horas de conocido el incidente cuando sea probable que constituya un riesgo para los derechos y libertades de los titulares.
+
+### 9.3 Notificación a los Titulares Afectados
+Cuando el incidente suponga un alto riesgo para los derechos y libertades de los titulares (por ejemplo, datos financieros expuestos, credenciales comprometidas, datos sensibles divulgados), se notificará a los titulares sin dilación indebida, informando la naturaleza del incidente, los datos afectados, las medidas adoptadas y las recomendaciones para proteger sus intereses.
+
+### 9.4 Notificación a Clientes
+Cuando el incidente afecte datos procesados por Soluciones Juárez S.A. como Encargado del Tratamiento, se notificará al cliente (Responsable del Tratamiento) dentro de las 24 horas conforme a lo estipulado en el DPA, para que el cliente pueda cumplir con sus propias obligaciones de notificación.
+
+### 9.5 Registro
+Todo incidente de seguridad con datos personales se registra en LegalDoc > "Registro de Incidentes de Datos", incluyendo: descripción del incidente, datos afectados, titulares afectados, medidas adoptadas, notificaciones realizadas, y resultado de la investigación.
+
+## 10. Sanciones
+
+El incumplimiento de esta política por parte de empleados o contratistas será sancionado conforme al régimen disciplinario (RRHH-POL-025):
+
+- Tratamiento inadecuado sin intención dolosa: apercibimiento escrito y capacitación obligatoria adicional.
+- Acceso no autorizado a datos personales: suspensión de 5 a 30 días y revocación de accesos.
+- Divulgación deliberada de datos personales: despido con justa causa y acciones legales civiles y penales.
+- Obstrucción al ejercicio de derechos de los titulares: sanción proporcional a la gravedad y reporte al DPO.
+
+---
+
+**Contacto — Oficial de Protección de Datos (DPO):**
+- Correo: dpo@solucionesjuarez.com.ar
+- Teléfono interno: 4610
+
+**Contacto — Dirección Legal:**
+- Correo: legal@solucionesjuarez.com.ar
+- Sistema: https://legaldoc.solucionesjuarez.internal
+- Slack: #consultas-legales
+- Teléfono interno: 4600
+
+*La protección de datos personales es un derecho fundamental. Todo empleado es responsable de cumplir esta política.*

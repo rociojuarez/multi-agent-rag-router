@@ -1,0 +1,83 @@
+# Soluciones Juárez S.A. — Programa de Referidos
+
+**Código de Política:** RRHH-POL-022
+**Fecha de Vigencia:** 1 de junio de 2024
+**Última Revisión:** 1 de junio de 2024
+**Responsable:** Dirección de Recursos Humanos
+**Alcance:** Todo el personal en relación de dependencia que haya superado el período de prueba
+**Clasificación:** Uso interno — Informativo
+
+---
+
+## 1. Objeto
+
+El presente documento regula el Programa de Referidos de Soluciones Juárez S.A., mediante el cual la empresa incentiva al personal a recomendar candidatos para las búsquedas laborales activas. El programa busca reducir los tiempos de contratación y mejorar la calidad de los ingresos, aprovechando el conocimiento que los empleados tienen de la cultura organizacional.
+
+## 2. Elegibilidad
+
+### 2.1 Quiénes Pueden Referir
+- Todo empleado en relación de dependencia que haya superado el período de prueba de 90 días.
+- Quedan excluidos: empleados de la Dirección de Recursos Humanos, Directores y Gerentes que tengan participación directa en la decisión de contratación de la posición referida, y empleados con sanciones disciplinarias vigentes.
+
+### 2.2 Quiénes Pueden Ser Referidos
+- Cualquier persona externa a la empresa que cumpla con los requisitos de la búsqueda activa publicada.
+- No se aceptan referidos de: familiares directos del referente (cónyuge, padres, hijos, hermanos), ex empleados desvinculados por causa disciplinaria, ni candidatos que ya se encuentren en un proceso de selección activo con la empresa.
+
+## 3. Proceso
+
+1. **Consulta de búsquedas activas:** El empleado consulta las posiciones abiertas en RRHHConnect > Sección "Oportunidades" o en el canal de Slack #oportunidades-internas.
+2. **Carga del referido:** El empleado completa el formulario REF-001 en RRHHConnect, adjuntando el CV del candidato e indicando la posición a la que lo refiere. Debe incluir una breve descripción de cómo conoce al candidato y por qué lo recomienda.
+3. **Validación:** RRHH valida que el candidato no se encuentre duplicado en la base de datos ni en un proceso activo. Si el candidato ya fue cargado previamente por otro referente o por una fuente externa, se notificará al empleado y no se considerará como referido.
+4. **Proceso de selección:** El candidato referido ingresa al proceso de selección estándar de la empresa. Ser referido no garantiza la contratación ni otorga ventaja en la evaluación. La decisión de contratación se basa exclusivamente en el mérito y la adecuación al puesto.
+5. **Notificación:** RRHH informa al referente sobre el avance del proceso (ingreso al proceso, avance a entrevistas, contratación o descarte) dentro de los 15 días hábiles de cada etapa. No se compartirán detalles de las evaluaciones del candidato.
+
+## 4. Bonificación
+
+### 4.1 Monto
+La bonificación por referido contratado se abona según el nivel de la posición cubierta:
+
+| Nivel de la posición | Bonificación bruta |
+|---------------------|-------------------|
+| Junior (IC-1) | $50.000 ARS |
+| Semi-Senior (IC-2) | $80.000 ARS |
+| Senior (IC-3) | $120.000 ARS |
+| Lead / Especialista (IC-4) | $180.000 ARS |
+| Gerente (M-2) o superior | $250.000 ARS |
+
+Los montos son brutos y están sujetos a las retenciones de ley (Impuesto a las Ganancias e IBAN). Se actualizan semestralmente por decisión de la Dirección General.
+
+### 4.2 Condiciones de Pago
+La bonificación se abona en dos tramos:
+- **50% al cumplirse 90 días** desde el ingreso del referido (superación del período de prueba).
+- **50% restante al cumplirse 180 días** desde el ingreso del referido.
+
+Si el referido se desvincula (por renuncia o despido) antes de cumplir los 180 días, el referente pierde el derecho al segundo tramo. No se exigirá la devolución del primer tramo si ya fue abonado.
+
+### 4.3 Límites
+- Un empleado puede referir un máximo de 5 candidatos por trimestre.
+- No hay límite anual en la cantidad de bonificaciones que un empleado puede percibir, siempre que los referidos sean contratados y cumplan las condiciones.
+- Si dos o más empleados refieren al mismo candidato para la misma posición, se reconocerá como referente a quien haya cargado primero el formulario REF-001 en RRHHConnect. La fecha y hora del sistema son inapelables.
+
+## 5. Exclusiones
+
+No se abonarán bonificaciones en los siguientes casos:
+- El referente participó directamente en la decisión de contratación del candidato.
+- El candidato fue referido para una posición diferente a la que finalmente fue contratado (salvo que RRHH haya redirigido expresamente la candidatura, en cuyo caso se respeta la bonificación).
+- El referente se desvincula de la empresa antes de que se cumpla la condición de pago del tramo correspondiente.
+- El candidato referido es un ex empleado que se desvinculó hace menos de 12 meses.
+
+## 6. Responsabilidad del Referente
+
+El referente no asume responsabilidad alguna sobre el desempeño, la conducta ni la permanencia del candidato contratado. Sin embargo, Soluciones Juárez S.A. espera que los referentes actúen de buena fe y recomienden únicamente a personas que consideren genuinamente aptas para el puesto y alineadas con los valores de la empresa.
+
+La referencia de candidatos de manera sistemática y sin criterio de calidad (por ejemplo, envío masivo de CVs de desconocidos) podrá resultar en la suspensión del acceso al Programa de Referidos por el plazo de 6 meses.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**
+- Correo: rrhh@solucionesjuarez.com.ar
+- Sistema: https://rrhhconnect.solucionesjuarez.internal > Sección "Referidos"
+- Slack: #programa-referidos
+- Teléfono interno: 4500
+
+*El Programa de Referidos es un beneficio sujeto a las condiciones aquí establecidas. Su continuidad depende de la decisión de la Dirección General.*

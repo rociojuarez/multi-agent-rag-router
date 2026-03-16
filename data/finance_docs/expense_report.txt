@@ -1,0 +1,159 @@
+# Soluciones Juárez S.A. — Política de Rendición de Gastos y Reembolsos
+
+**Código de Política:** FIN-POL-001
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 15 de febrero de 2024
+**Responsable:** Dirección de Finanzas y Administración
+**Alcance:** Todo el personal en relación de dependencia autorizado a incurrir en gastos en nombre de la empresa
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece los procedimientos, límites, plazos y requisitos documentales para la rendición de gastos y el procesamiento de reembolsos en Soluciones Juárez S.A. Todo gasto realizado en nombre de la empresa debe ajustarse estrictamente a esta política. Los gastos que no cumplan con las condiciones aquí establecidas no serán reembolsados, sin excepción.
+
+La Dirección de Finanzas se reserva el derecho de rechazar cualquier rendición que no cumpla con los requisitos documentales, que exceda los límites autorizados sin aprobación previa, o que no tenga relación directa con la actividad laboral del empleado.
+
+## 2. Categorías de Gastos Reembolsables
+
+### 2.1 Gastos de Transporte Local
+Incluyen traslados dentro de la misma ciudad vinculados a la actividad laboral (visitas a clientes, reuniones externas, trámites en organismos oficiales). Se reembolsan:
+
+- Taxi o remís: hasta un máximo de $8.000 ARS por viaje. Debe utilizarse preferentemente la cuenta corporativa de Cabify vinculada a FinanzasHub. Los viajes mediante la cuenta corporativa no requieren rendición individual; se liquidan mensualmente por facturación directa.
+- Transporte público (SUBE): reembolso del gasto real contra presentación del resumen mensual de movimientos descargado desde la web de SUBE.
+- Uso de vehículo personal: $150 ARS por kilómetro recorrido, con un máximo de 200 km mensuales. Requiere registro de origen, destino y propósito de cada viaje en el formulario GASTO-002 de FinanzasHub.
+- Estacionamiento: reembolso del gasto real contra presentación de comprobante. Máximo $3.000 ARS diarios.
+
+No se reembolsan: traslados entre el domicilio particular y la oficina (commuting habitual), multas de tránsito, costos de combustible para uso personal, ni viajes en servicios premium (Cabify Black, Uber Comfort) salvo autorización previa del jefe directo.
+
+### 2.2 Gastos de Comidas de Negocios
+Incluyen almuerzos o cenas con clientes, proveedores, candidatos en proceso de selección, o reuniones interdepartamentales fuera de la oficina que tengan un propósito de negocio documentado.
+
+Límites por persona por comida:
+- Almuerzo de negocios: hasta $12.000 ARS por persona
+- Cena de negocios: hasta $18.000 ARS por persona
+- Coffee meeting: hasta $5.000 ARS por persona
+
+Requisitos obligatorios para rendición de comidas de negocios:
+1. Factura o ticket fiscal con datos del establecimiento (no se aceptan tickets no fiscales ni comprobantes genéricos).
+2. Detalle de asistentes (nombres completos y empresa/área de cada uno).
+3. Propósito de la reunión (descripción breve del tema de negocio tratado).
+4. La aprobación previa del jefe directo es obligatoria para cenas con más de 4 asistentes o cuando el gasto total estimado supere los $50.000 ARS.
+
+No se reembolsan: comidas personales durante la jornada laboral habitual (el empleado cuenta con el servicio de comedor subsidiado), consumo de bebidas alcohólicas que exceda 1 botella de vino o 2 cervezas por persona, propinas superiores al 10% del total, ni comidas durante trabajo remoto sin justificación de reunión de negocios.
+
+### 2.3 Gastos de Materiales y Suministros
+Incluyen la compra de materiales necesarios para la actividad laboral que no estén disponibles a través de los canales de compras regulares de la empresa.
+
+- Artículos de librería y oficina: hasta $10.000 ARS mensuales sin aprobación previa. Superar ese monto requiere aprobación del jefe directo.
+- Materiales técnicos o de proyecto: requieren aprobación previa del jefe directo y, si superan los $30.000 ARS, aprobación adicional del Director del área.
+- Software o suscripciones: deben canalizarse a través de Soporte IT (ver IT-POL-005). Finanzas no reembolsará compras de software realizadas sin autorización de IT.
+
+### 2.4 Gastos de Representación
+Aplican exclusivamente a niveles Gerente (M-2) y superiores. Incluyen gastos vinculados a la representación institucional de la empresa (obsequios a clientes, inscripciones a eventos del sector, membresías profesionales).
+
+- Límite mensual: $80.000 ARS para Gerentes / $150.000 ARS para Directores
+- Requieren rendición mensual detallada con justificación por cada ítem
+- Los obsequios a funcionarios públicos están prohibidos sin excepción (ver política de compliance LEG-POL-008)
+
+### 2.5 Gastos No Reembolsables
+Los siguientes gastos no serán reembolsados bajo ninguna circunstancia:
+
+- Multas, infracciones o penalidades de cualquier tipo
+- Gastos personales (artículos de tocador, ropa, entretenimiento personal)
+- Compras en free shops o duty free
+- Suscripciones personales (Netflix, Spotify, gimnasio, etc.)
+- Propinas en efectivo sin comprobante
+- Gastos incurridos por acompañantes no vinculados a la actividad laboral
+- Donaciones o contribuciones benéficas (deben canalizarse a través del programa corporativo LEG-POL-015)
+- Cualquier gasto incurrido sin autorización previa cuando esta sea requerida por esta política
+
+## 3. Procedimiento de Rendición
+
+### 3.1 Carga en FinanzasHub
+Toda rendición de gastos debe realizarse a través del sistema FinanzasHub, accesible en https://finanzashub.solucionesjuarez.internal. El procedimiento es el siguiente:
+
+1. Ingresar a FinanzasHub > "Nueva Rendición de Gastos".
+2. Seleccionar la categoría del gasto (transporte, comida de negocios, materiales, representación).
+3. Completar: fecha del gasto, monto, moneda, proveedor, descripción detallada del propósito.
+4. Adjuntar el comprobante digitalizado (foto legible o PDF de la factura/ticket fiscal). El sistema rechaza automáticamente imágenes borrosas o ilegibles.
+5. Asignar el centro de costo correspondiente (cada área tiene un código de centro de costo; consultar con el jefe directo si hay dudas).
+6. Enviar a aprobación.
+
+### 3.2 Aprobación
+- Gastos de hasta $30.000 ARS: aprobación del jefe directo.
+- Gastos de $30.001 a $100.000 ARS: aprobación del jefe directo + Director del área.
+- Gastos superiores a $100.000 ARS: aprobación del jefe directo + Director del área + Director de Finanzas.
+
+Los aprobadores tienen un plazo de 5 días hábiles para aprobar o rechazar la rendición. Si no se pronuncian dentro de ese plazo, el empleado debe escalar a la Dirección de Finanzas.
+
+### 3.3 Plazos de Rendición
+- Los gastos deben rendirse dentro de los 15 días hábiles posteriores a la fecha del gasto.
+- Las rendiciones presentadas después de los 15 días hábiles serán aceptadas con un apercibimiento administrativo registrado en FinanzasHub.
+- Las rendiciones presentadas después de 30 días hábiles no serán procesadas, salvo justificación excepcional aprobada por el Director de Finanzas.
+- Al cierre de cada trimestre fiscal (31 de marzo, 30 de junio, 30 de septiembre, 31 de diciembre), todos los gastos del trimestre deben estar rendidos antes del 5to día hábil del mes siguiente. Las rendiciones extemporáneas al cierre trimestral alteran los estados contables y serán reportadas al jefe directo del empleado.
+
+### 3.4 Reembolso
+Los reembolsos aprobados se acreditan en la cuenta sueldo del empleado en el siguiente ciclo de pago (liquidación quincenal del 1 al 15 o del 16 al 30/31). El plazo máximo de reembolso desde la aprobación es de 15 días hábiles.
+
+Los reembolsos se detallan como ítem separado en el recibo de haberes bajo el concepto "Reembolso de Gastos — No Remunerativo".
+
+## 4. Comprobantes Requeridos
+
+Para que un gasto sea reembolsable, debe estar respaldado por un comprobante válido según las normas de la AFIP:
+
+- **Factura tipo B o C** emitida a nombre de Soluciones Juárez S.A. (CUIT: 30-71659832-4) para gastos superiores a $10.000 ARS.
+- **Ticket fiscal** para gastos menores a $10.000 ARS (debe ser legible e incluir fecha, monto y datos del comercio).
+- **Comprobante de transferencia bancaria** o resumen de tarjeta para pagos electrónicos.
+- **Resumen de SUBE** para gastos de transporte público.
+- **Captura de pantalla del viaje** para traslados en Cabify fuera de la cuenta corporativa.
+
+No se aceptan: tickets no fiscales, comprobantes manuscritos, recibos genéricos sin datos del proveedor, ni comprobantes con enmiendas o tachaduras.
+
+En caso de pérdida del comprobante original, el empleado debe completar una Declaración Jurada de Gasto (formulario DJ-GASTO-001 en FinanzasHub), indicando los detalles del gasto. Esta declaración requiere la firma del jefe directo y solo se acepta para gastos inferiores a $15.000 ARS. Se admite un máximo de 2 declaraciones juradas por empleado por trimestre.
+
+## 5. Tarjeta Corporativa
+
+### 5.1 Asignación
+Soluciones Juárez S.A. emite tarjetas corporativas Visa Business a través del Banco Galicia para los siguientes niveles:
+
+- Gerentes (M-2): límite mensual $300.000 ARS
+- Directores (M-3): límite mensual $600.000 ARS
+- Dirección General: límite definido por el Directorio
+
+La tarjeta corporativa es personal e intransferible. Queda prohibido prestarla o compartir los datos de la tarjeta con terceros, incluidos otros empleados.
+
+### 5.2 Uso de la Tarjeta Corporativa
+La tarjeta corporativa debe utilizarse exclusivamente para gastos autorizados por esta política. Todo consumo realizado con la tarjeta corporativa debe rendirse en FinanzasHub dentro de los 5 días hábiles posteriores al cierre del resumen mensual (fecha de cierre: día 15 de cada mes).
+
+Los consumos no rendidos dentro del plazo serán descontados del salario del titular de la tarjeta en la siguiente liquidación de haberes, sin excepción.
+
+### 5.3 Uso Personal Indebido
+El uso de la tarjeta corporativa para gastos personales está terminantemente prohibido. Un único uso personal indebido, independientemente del monto, será considerado falta grave y podrá resultar en:
+- Cancelación inmediata de la tarjeta corporativa
+- Descuento del monto en la liquidación de haberes
+- Sanción disciplinaria conforme al régimen vigente (RRHH-POL-025)
+
+## 6. Auditoría y Control
+
+La Dirección de Finanzas realiza auditorías mensuales sobre las rendiciones de gastos. Las auditorías verifican:
+
+- Cumplimiento de los límites por categoría
+- Validez y autenticidad de los comprobantes
+- Correlación entre el gasto rendido y la actividad laboral declarada
+- Patrones inusuales de gasto (frecuencia excesiva, montos recurrentes cercanos al límite sin aprobación)
+
+Los empleados cuyas rendiciones presenten irregularidades serán notificados y deberán justificar los gastos observados dentro de los 5 días hábiles. Las irregularidades no justificadas serán informadas a RRHH y al jefe directo, y podrán derivar en sanciones disciplinarias y en el reintegro de los montos indebidamente percibidos.
+
+La falsificación de comprobantes o la presentación deliberada de gastos ficticios constituye fraude y es causal de despido con justa causa, sin perjuicio de las acciones penales correspondientes.
+
+---
+
+**Contacto — Dirección de Finanzas:**
+- Correo: finanzas@solucionesjuarez.com.ar
+- Sistema: https://finanzashub.solucionesjuarez.internal
+- Slack: #consultas-finanzas
+- Teléfono interno: 4300
+
+*Todo gasto en nombre de la empresa debe estar autorizado, documentado y rendido en tiempo y forma. No existen excepciones.*

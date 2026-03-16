@@ -1,0 +1,120 @@
+# Soluciones Juárez S.A. — Política de Liquidación de Haberes y Calendario de Pagos
+
+**Código de Política:** FIN-POL-008
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 10 de enero de 2024
+**Responsable:** Dirección de Finanzas — Sector Liquidación de Sueldos
+**Alcance:** Todo el personal en relación de dependencia
+**Clasificación:** Uso interno — Informativo
+
+---
+
+## 1. Objeto
+
+La presente política informa al personal sobre el proceso de liquidación de haberes, las fechas de pago, los conceptos que componen la remuneración, el procedimiento para consultas sobre recibos de sueldo, y las obligaciones fiscales asociadas. El conocimiento de esta política permite al empleado verificar la correctitud de sus haberes y ejercer sus derechos con información completa.
+
+## 2. Calendario de Pagos
+
+### 2.1 Haberes Mensuales
+La remuneración mensual se abona en un único pago el último día hábil de cada mes, mediante transferencia bancaria a la cuenta sueldo declarada por el empleado al momento de su ingreso. Si el último día hábil del mes cae en feriado, el pago se adelanta al día hábil inmediato anterior.
+
+El depósito se acredita entre las 00:00 y las 10:00 horas del día de pago. Si al mediodía del día de pago el depósito no se ha acreditado, el empleado debe comunicarse con el Sector Liquidación de Sueldos (liquidaciones@solucionesjuarez.com.ar).
+
+### 2.2 Sueldo Anual Complementario (SAC / Aguinaldo)
+Conforme a la legislación vigente, el SAC se abona en dos cuotas:
+- Primera cuota: antes del 30 de junio (plazo legal: hasta el último día hábil de junio).
+- Segunda cuota: antes del 18 de diciembre (plazo legal: hasta el último día hábil de diciembre).
+
+Soluciones Juárez S.A. abona el SAC junto con los haberes del mes de junio y diciembre, respectivamente, salvo que la Dirección General disponga un adelanto del SAC de diciembre.
+
+El SAC equivale al 50% de la mayor remuneración mensual devengada en el semestre correspondiente, conforme al artículo 121 y concordantes de la Ley de Contrato de Trabajo.
+
+### 2.3 Reembolsos de Gastos
+Los reembolsos aprobados en FinanzasHub se procesan en dos ciclos mensuales:
+- Ciclo 1: gastos aprobados entre el 1 y el 15 del mes se abonan junto con los haberes del mes.
+- Ciclo 2: gastos aprobados entre el 16 y el último día del mes se abonan junto con los haberes del mes siguiente.
+
+Los reembolsos figuran en el recibo de haberes como concepto no remunerativo.
+
+### 2.4 Adelantos de Sueldo
+Soluciones Juárez S.A. no otorga adelantos de sueldo de manera regular. En situaciones excepcionales y debidamente justificadas (emergencia médica, catástrofe), el empleado puede solicitar un adelanto de hasta el 40% del sueldo neto mensual mediante nota dirigida a la Dirección de Finanzas con copia al jefe directo. La aprobación es a exclusivo criterio del Director de Finanzas y no genera precedente ni obligación de otorgamiento futuro.
+
+## 3. Composición del Recibo de Haberes
+
+El recibo de haberes se encuentra disponible en formato digital en RRHHConnect > "Mis Recibos" a partir del día de pago. El empleado debe verificar su contenido y reportar cualquier discrepancia dentro de los 10 días hábiles posteriores. Pasado este plazo, se presume conformidad salvo error manifiesto.
+
+### 3.1 Conceptos Remunerativos (sujetos a aportes y contribuciones)
+- Sueldo básico mensual conforme a la categoría del puesto
+- Adicional por antigüedad: 1% del sueldo básico por cada año de antigüedad en la empresa
+- Adicional por título universitario: 5% del sueldo básico (requiere presentación del título legalizado)
+- Horas extra al 50% (días hábiles, hasta las 21:00) o al 100% (días hábiles después de las 21:00, feriados y fines de semana), conforme a los artículos 201 y 207 de la LCT
+- Bonificación por desempeño (cuando aplique, según evaluación de desempeño y decisión de la Dirección General)
+- SAC (proporcional mensual o cuota semestral según corresponda)
+
+### 3.2 Conceptos No Remunerativos
+- Reembolso de gastos (FIN-POL-001)
+- Compensación por trabajo remoto: $15.000 ARS mensuales (ver RRHH-POL-012)
+- Viáticos por viaje corporativo (FIN-POL-003)
+- Bono por antigüedad (ver RRHH-POL-010)
+
+### 3.3 Deducciones Obligatorias
+- Jubilación (Ley 24.241): 11% sobre la remuneración bruta
+- Obra social (Ley 23.660): 3% sobre la remuneración bruta
+- PAMI (Ley 19.032): 3% sobre la remuneración bruta
+- Impuesto a las Ganancias (4ta categoría): según escala progresiva vigente, con las deducciones personales declaradas por el empleado en el formulario SIRADIG (F.572 Web de AFIP)
+- Cuota sindical: según convenio colectivo aplicable (si corresponde)
+
+### 3.4 Deducciones Voluntarias
+- Diferencia de plan de prepaga (Swiss Medical, si optó por incorporar grupo familiar)
+- Cuota de gimnasio (50% a cargo del empleado, ver RRHH-POL-010)
+- Cuota de comedor (30% a cargo del empleado)
+- Cuotas de préstamos sindicales o bancarios con código de descuento autorizado
+
+## 4. Impuesto a las Ganancias — Obligaciones del Empleado
+
+### 4.1 Declaración Jurada SIRADIG (F.572 Web)
+Todo empleado alcanzado por el Impuesto a las Ganancias de 4ta categoría tiene la obligación de completar y actualizar su declaración jurada de deducciones personales a través del servicio SIRADIG de la AFIP (accesible con clave fiscal). Las deducciones comunes incluyen:
+
+- Cargas de familia (cónyuge, hijos)
+- Intereses de créditos hipotecarios para vivienda única
+- Gastos de sepelio
+- Aportes a obras sociales y prepagas
+- Servicio doméstico
+- Alquiler de vivienda habitual (con contrato registrado en AFIP)
+
+El empleado debe informar sus deducciones antes del 31 de marzo de cada año para que sean consideradas en la liquidación anual. Las modificaciones durante el año (nacimiento de hijo, cambio de estado civil, nuevo alquiler) deben cargarse dentro de los 30 días del hecho para su aplicación en las liquidaciones subsiguientes.
+
+### 4.2 Liquidación Anual de Ganancias
+En abril de cada año, el Sector Liquidación de Sueldos realiza la liquidación anual del Impuesto a las Ganancias correspondiente al año anterior. Si de dicha liquidación resultare un saldo a favor del empleado (por ejemplo, por deducciones no computadas durante el año), se reintegrará en los haberes de abril. Si resultare un saldo a cargo del empleado, se descontará en la misma liquidación o en cuotas, conforme a la normativa vigente.
+
+### 4.3 Informativa de Ganancias
+El Sector Liquidación de Sueldos pone a disposición del empleado en RRHHConnect, antes del 30 de abril de cada año, la liquidación anual detallada (equivalente al formulario F.1357 de AFIP) que sirve como constancia para la presentación de la declaración jurada personal del empleado, cuando corresponda.
+
+## 5. Cambio de Datos Bancarios
+
+El cambio de cuenta sueldo debe solicitarse mediante nota firmada dirigida al Sector Liquidación de Sueldos, adjuntando constancia de CBU emitida por la entidad bancaria. El cambio se hace efectivo a partir de la liquidación del mes siguiente a la presentación. No se aceptan cambios de cuenta dentro de los 5 días hábiles previos a la fecha de pago.
+
+La cuenta sueldo debe ser exclusivamente una cuenta bancaria en pesos argentinos a nombre del empleado. No se admiten cuentas de terceros, cuentas en moneda extranjera, ni billeteras virtuales para el depósito de haberes.
+
+## 6. Consultas y Reclamos
+
+Para consultas o reclamos sobre la liquidación de haberes:
+- **Correo:** liquidaciones@solucionesjuarez.com.ar (respuesta en 3 días hábiles)
+- **RRHHConnect:** > "Consultas de Liquidación" (tracking de ticket)
+- **Horario de atención presencial del Sector Liquidación:** martes y jueves de 10:00 a 13:00, piso 4, oficina 401
+
+Los reclamos sobre importes deben presentarse dentro de los 10 días hábiles posteriores al pago, con detalle del concepto cuestionado. El Sector Liquidación investigará y, de corresponder una diferencia, la ajustará en la siguiente liquidación.
+
+---
+
+**Contacto — Sector Liquidación de Sueldos:**
+- Correo: liquidaciones@solucionesjuarez.com.ar
+- Sistema: https://rrhhconnect.solucionesjuarez.internal > "Mis Recibos"
+- Teléfono interno: 4310
+
+**Contacto — Dirección de Finanzas (general):**
+- Correo: finanzas@solucionesjuarez.com.ar
+- Sistema: https://finanzashub.solucionesjuarez.internal
+- Teléfono interno: 4300
+
+*El empleado es responsable de verificar sus recibos de haberes y de mantener actualizadas sus deducciones fiscales en SIRADIG.*

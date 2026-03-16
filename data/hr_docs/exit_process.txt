@@ -1,0 +1,130 @@
+# Soluciones Juárez S.A. — Proceso de Egreso, Renuncia y Desvinculación
+
+**Código de Política:** RRHH-POL-020
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 15 de enero de 2024
+**Responsable:** Dirección de Recursos Humanos
+**Alcance:** Todo el personal en relación de dependencia
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece los procedimientos obligatorios que deben seguirse ante la extinción de la relación laboral en Soluciones Juárez S.A., cualquiera sea la causa (renuncia voluntaria, despido con o sin causa, finalización de contrato a plazo, jubilación, fallecimiento). El cumplimiento de estos procedimientos es condición para la liquidación final y la emisión de certificaciones laborales.
+
+## 2. Renuncia Voluntaria
+
+### 2.1 Comunicación
+El empleado que decida renunciar deberá comunicar su decisión por escrito, mediante:
+
+- Telegrama colacionado dirigido a Soluciones Juárez S.A., domicilio legal: Av. Córdoba 1250, Piso 8, CABA (C1055AAR).
+- Alternativamente, carta de renuncia firmada ante escribano público o ante la autoridad administrativa del trabajo.
+
+La renuncia verbal, por correo electrónico o por mensaje de Slack no tiene validez legal y no será procesada por la Dirección de Recursos Humanos.
+
+### 2.2 Preaviso
+Conforme a la Ley de Contrato de Trabajo, el empleado debe otorgar preaviso de:
+
+- 15 días si se encuentra en período de prueba
+- 1 mes para el resto de los casos
+
+Soluciones Juárez S.A. solicita, como cortesía profesional, un preaviso de 30 días corridos para todos los niveles. Para niveles Lead (IC-4) y superiores, se solicita un preaviso de 45 días corridos para facilitar la transición.
+
+El incumplimiento del preaviso legal faculta a la empresa a descontar de la liquidación final el importe correspondiente a los días de preaviso no otorgados.
+
+### 2.3 Contraoferta
+Soluciones Juárez S.A. no tiene política de contraoferta sistemática. La Dirección General podrá, a su exclusivo criterio, evaluar una contraoferta en casos de talento crítico. Ningún otro nivel jerárquico está autorizado a formular contraofertas verbales o escritas.
+
+## 3. Despido Sin Causa
+
+La decisión de despedir a un empleado sin invocación de causa es facultad exclusiva de la Dirección General, en consulta con la Dirección de Recursos Humanos y la Dirección Legal. El proceso es el siguiente:
+
+1. La Dirección de RRHH prepara la liquidación final incluyendo: indemnización por antigüedad (artículo 245 LCT), indemnización sustitutiva de preaviso, integración del mes de despido, SAC proporcional, vacaciones proporcionales no gozadas, y cualquier otro rubro adeudado.
+2. Se notifica al empleado en reunión presencial con participación de RRHH y el jefe directo. Se entrega copia del telegrama de despido.
+3. Se ejecuta el proceso de offboarding (ver Sección 6) de manera inmediata.
+4. La liquidación final se abona dentro de los 4 días hábiles posteriores a la fecha de egreso, mediante transferencia bancaria a la cuenta de haberes.
+
+## 4. Despido Con Causa
+
+Cuando exista justa causa de despido conforme a los artículos 242 y 243 de la LCT, la Dirección de Recursos Humanos, en coordinación con la Dirección Legal, deberá:
+
+1. Documentar fehacientemente los hechos que configuran la causa de despido.
+2. Recopilar la evidencia necesaria (registros del sistema, testimonios, comunicaciones, legajo disciplinario).
+3. Redactar el telegrama de despido con descripción precisa de la causa invocada, conforme a los requisitos del artículo 243 de la LCT (la causa debe ser comunicada de manera clara, suficiente e invariable).
+4. Notificar al empleado y ejecutar el offboarding inmediato.
+
+En caso de despido con causa, no corresponde el pago de indemnización por antigüedad ni indemnización sustitutiva de preaviso. Sí se abonarán: SAC proporcional, vacaciones proporcionales no gozadas, y días trabajados del mes de egreso.
+
+La decisión de despido con causa es irreversible una vez cursado el telegrama. Todo jefe directo que considere que un empleado ha incurrido en causal de despido debe informar a RRHH inmediatamente, sin tomar acción directa ni comunicar al empleado su posible desvinculación.
+
+## 5. Período de Prueba — Extinción
+
+Durante el período de prueba (primeros 90 días), cualquiera de las partes puede extinguir la relación sin expresión de causa, con preaviso de 15 días. No corresponde indemnización por antigüedad. Sí se abonan: días trabajados, SAC proporcional y vacaciones proporcionales.
+
+## 6. Proceso de Offboarding
+
+El proceso de offboarding es obligatorio y debe completarse íntegramente, independientemente de la causa del egreso. Las etapas son:
+
+### 6.1 Día de Notificación de Egreso
+
+| Acción | Responsable | Plazo |
+|--------|-------------|-------|
+| Deshabilitar acceso a correo electrónico y Slack | Soporte IT | Dentro de las 2 horas de notificado el egreso |
+| Deshabilitar acceso a RRHHConnect, Jira, repositorios y demás sistemas | Soporte IT | Dentro de las 4 horas |
+| Revocar acceso VPN y credenciales cloud (AWS, GCP) | Seguridad Informática | Dentro de las 2 horas |
+| Desactivar credencial de acceso físico a oficinas | Administración | Dentro de las 2 horas |
+| Revocar acceso a cuentas de clientes y sistemas de terceros | Jefe directo + IT | Dentro de las 4 horas |
+
+### 6.2 Devolución de Equipamiento
+El empleado debe devolver, antes de su último día de trabajo o el mismo día de notificación del despido:
+
+- Notebook y cargador
+- Monitor externo (si fue asignado)
+- Teclado, mouse y accesorios periféricos
+- Credencial de acceso físico
+- Tarjeta corporativa (si aplica)
+- Cualquier otro bien de la empresa en su poder
+
+La devolución se registra mediante el formulario DEV-001, firmado por el empleado y el responsable de Administración. La no devolución de equipamiento faculta a la empresa a descontar el valor de los bienes de la liquidación final y/o a iniciar las acciones legales correspondientes.
+
+### 6.3 Transferencia de Conocimiento
+Para renuncias con preaviso, el jefe directo deberá coordinar una transferencia de conocimiento durante el período de preaviso que incluya:
+
+- Documentación de tareas en curso y accesos relevantes
+- Traspaso de proyectos activos al reemplazo designado o a un par del equipo
+- Actualización de documentación interna (wikis, runbooks, etc.)
+
+El jefe directo es responsable de verificar que la transferencia se haya completado antes del último día del empleado.
+
+### 6.4 Entrevista de Egreso
+La Dirección de Recursos Humanos realizará una entrevista de egreso con todo empleado que se desvincule de la empresa, independientemente de la causa. La entrevista es confidencial y tiene por objetivo recopilar feedback sobre la experiencia laboral, el clima del equipo y oportunidades de mejora.
+
+La participación en la entrevista de egreso es voluntaria, pero fuertemente recomendada. Los resultados se compilan de forma anónima y se presentan trimestralmente a la Dirección General.
+
+## 7. Certificación de Servicios y Documentación Final
+
+Dentro de los 30 días corridos posteriores al egreso, RRHH entregará al ex empleado:
+
+1. Certificado de trabajo (artículo 80 LCT) con indicación de fecha de ingreso, fecha de egreso, remuneración y categoría.
+2. Certificación de servicios y remuneraciones (formulario ANSES PS.6.2).
+3. Constancia de aportes y contribuciones.
+
+El empleado podrá solicitar estos documentos por correo electrónico a rrhh@solucionesjuarez.com.ar. En caso de no retirarlos dentro de los 30 días, quedarán a disposición en las oficinas de RRHH.
+
+## 8. Obligaciones Post-Egreso
+
+El ex empleado mantiene las siguientes obligaciones tras la extinción del vínculo laboral:
+
+- **Confidencialidad:** Las obligaciones del Acuerdo de Confidencialidad (NDA) firmado al ingreso se mantienen vigentes por un período de 2 años posteriores al egreso.
+- **No competencia:** Para niveles IC-4 y superiores que hayan firmado cláusula de no competencia, aplican las restricciones allí pactadas (plazo habitual: 12 meses, con compensación asociada conforme a la legislación vigente).
+- **Propiedad intelectual:** Todo desarrollo, código, diseño o material creado durante la relación laboral es propiedad exclusiva de Soluciones Juárez S.A., conforme al acuerdo de cesión de derechos firmado al ingreso.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**
+- Correo: rrhh@solucionesjuarez.com.ar
+- Sistema: https://rrhhconnect.solucionesjuarez.internal
+- Teléfono interno: 4500
+
+*El cumplimiento del proceso de offboarding es obligatorio. La omisión de cualquier etapa por parte del jefe directo o del empleado será registrada como incumplimiento.*

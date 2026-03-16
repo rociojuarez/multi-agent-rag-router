@@ -1,0 +1,127 @@
+# Soluciones Juárez S.A. — Régimen Disciplinario
+
+**Código de Política:** RRHH-POL-025
+**Fecha de Vigencia:** 1 de enero de 2024
+**Última Revisión:** 15 de enero de 2024
+**Responsable:** Dirección de Recursos Humanos y Dirección Legal
+**Alcance:** Todo el personal en relación de dependencia
+**Clasificación:** Uso interno — Obligatorio
+
+---
+
+## 1. Objeto
+
+La presente política establece el régimen disciplinario aplicable en Soluciones Juárez S.A., definiendo la tipificación de faltas, las sanciones correspondientes y el procedimiento de aplicación, en el marco de lo dispuesto por la Ley de Contrato de Trabajo N° 20.744 (artículos 67, 68, 218 a 224 y concordantes).
+
+La facultad disciplinaria es ejercida por la empresa con sujeción a los principios de proporcionalidad, contemporaneidad, no duplicación de sanciones y respeto de la dignidad del trabajador.
+
+## 2. Principios Rectores
+
+- **Proporcionalidad:** La sanción debe ser proporcional a la gravedad de la falta.
+- **Contemporaneidad:** La sanción debe aplicarse en un plazo razonable desde el conocimiento de la falta. Soluciones Juárez S.A. establece un plazo máximo de 10 días hábiles desde la toma de conocimiento del hecho para la comunicación de la sanción.
+- **No duplicación (non bis in idem):** Una misma falta no puede ser sancionada más de una vez.
+- **Gradualidad:** Las sanciones siguen un orden progresivo, salvo que la gravedad de la falta justifique una sanción mayor directa.
+- **Comunicación escrita:** Toda sanción, excepto el apercibimiento verbal, debe comunicarse por escrito al empleado, indicando con precisión los hechos que la motivan, la fecha de los mismos y la sanción aplicada.
+
+## 3. Tipificación de Faltas
+
+### 3.1 Faltas Leves
+- Llegadas tarde ocasionales (hasta 3 por mes)
+- Incumplimiento de plazos menores de presentación de documentación interna
+- Uso inadecuado pero aislado de recursos de la empresa (ej.: uso puntual del correo corporativo para fines personales)
+- No completitud de capacitaciones obligatorias dentro del plazo, sin reincidencia
+- Omisiones menores en el registro de asistencia
+
+### 3.2 Faltas Moderadas
+- Llegadas tarde reiteradas (más de 5 por mes o patrón sostenido durante 3 meses)
+- Ausencias injustificadas de 1 día
+- Incumplimiento de procedimientos operativos documentados
+- Trato descortés o poco profesional con compañeros, clientes o proveedores
+- Uso de redes sociales personales durante la jornada laboral desde equipos de la empresa
+- No cumplimiento de compromisos asumidos en evaluaciones de desempeño
+
+### 3.3 Faltas Graves
+- Ausencias injustificadas de 2 o más días consecutivos
+- Insubordinación (negativa a cumplir instrucciones legítimas del superior jerárquico)
+- Violación de la política de confidencialidad o del acuerdo NDA
+- Registrar el ingreso o egreso de otro empleado en el sistema biométrico
+- Acceso no autorizado a información confidencial o sistemas restringidos
+- Omisión de declarar conflicto de intereses
+- Conductas que pongan en riesgo la seguridad de la información o los activos de la empresa
+- Acumulación de 3 o más sanciones por faltas moderadas en un período de 12 meses
+
+### 3.4 Faltas Gravísimas (causales de despido)
+- Fraude, robo o apropiación indebida de bienes o fondos de la empresa
+- Falsificación de documentación (certificados médicos, comprobantes de gastos, títulos)
+- Acoso laboral o sexual acreditado (conforme al protocolo RRHH-POL-002)
+- Violencia física contra cualquier persona en el ámbito de trabajo
+- Revelación de secretos comerciales o información estratégica a terceros
+- Competencia desleal o actividad laboral no autorizada en perjuicio de la empresa
+- Presentarse a trabajar bajo efectos de alcohol o sustancias psicoactivas
+- Daño intencional a equipos, instalaciones o propiedad de la empresa
+- Estado de abandono de trabajo (ausencia injustificada de 5 o más días consecutivos sin aviso)
+
+## 4. Escala de Sanciones
+
+| Sanción | Descripción | Registro |
+|---------|-------------|----------|
+| Apercibimiento verbal | Llamado de atención verbal del jefe directo por falta leve aislada. | Se registra en RRHHConnect con fecha y descripción breve. No se entrega copia al empleado. |
+| Apercibimiento escrito | Notificación escrita al empleado describiendo la falta y la expectativa de corrección. | Se entrega copia al empleado contra firma. Se archiva en legajo digital. |
+| Suspensión de 1 a 5 días | Suspensión sin goce de haberes por faltas moderadas reiteradas o falta grave aislada. | Comunicación por escrito con detalle de hechos y plazo. Registrada en RRHHConnect y legajo. |
+| Suspensión de 6 a 30 días | Suspensión sin goce de haberes por faltas graves. Máximo legal: 30 días en un año (art. 220 LCT). | Ídem anterior. Requiere intervención de Dirección Legal. |
+| Despido con justa causa | Extinción del vínculo laboral sin derecho a indemnización por antigüedad. | Telegrama de despido con descripción precisa e invariable de la causa (art. 243 LCT). |
+
+**Importante:** La acumulación de días de suspensión no puede exceder los 30 días en un año calendario. Si un empleado acumula 30 días de suspensión en 12 meses y reincide en conductas sancionables, la empresa podrá considerar la situación como injuria suficiente para el despido con justa causa.
+
+## 5. Procedimiento de Aplicación
+
+### 5.1 Detección e Informe
+El jefe directo o cualquier empleado que tome conocimiento de una falta debe informar a la Dirección de Recursos Humanos dentro de las 48 horas. El informe debe incluir: descripción de los hechos, fecha y hora, personas involucradas, evidencia disponible y testigos.
+
+### 5.2 Investigación
+RRHH, en consulta con la Dirección Legal cuando corresponda, evaluará los hechos y podrá:
+- Solicitar información adicional al informante
+- Entrevistar a las partes involucradas y testigos
+- Revisar registros del sistema (asistencia, logs de acceso, correos, Slack)
+- Solicitar descargo al empleado antes de aplicar la sanción
+
+### 5.3 Descargo del Empleado
+Para sanciones de suspensión o despido, el empleado será convocado a presentar su descargo de manera oral o escrita dentro de un plazo de 3 días hábiles. La negativa del empleado a presentar descargo no impide la aplicación de la sanción.
+
+### 5.4 Decisión y Comunicación
+- **Apercibimientos:** Decisión del jefe directo con conocimiento de RRHH.
+- **Suspensiones de 1 a 5 días:** Decisión de RRHH con acuerdo del jefe directo.
+- **Suspensiones de 6 a 30 días:** Decisión de RRHH con intervención de Dirección Legal.
+- **Despido con causa:** Decisión de Dirección General, instrumentada por Dirección Legal.
+
+La sanción se comunica por escrito dentro de los 10 días hábiles de conocido el hecho. El incumplimiento de este plazo por parte de la empresa no anula la sanción pero podrá ser considerado por la autoridad judicial en caso de controversia.
+
+## 6. Impugnación
+
+El empleado que considere que la sanción aplicada es injusta o desproporcionada puede:
+
+1. **Impugnación interna:** Presentar escrito de impugnación ante la Dirección de Recursos Humanos dentro de los 5 días hábiles de notificado, exponiendo sus argumentos. RRHH resolverá dentro de los 10 días hábiles.
+2. **Impugnación judicial:** Conforme al artículo 67 de la LCT, el empleado tiene derecho a cuestionar la procedencia, el tipo o la extensión de la sanción ante la autoridad judicial, dentro del plazo de 30 días corridos de notificado.
+
+La impugnación no suspende la ejecución de la sanción, salvo orden judicial en contrario.
+
+## 7. Registro y Vigencia de Sanciones
+
+Todas las sanciones se registran en el legajo digital del empleado en RRHHConnect. La vigencia de las sanciones a efectos de antecedentes disciplinarios es:
+
+- Apercibimiento verbal: 6 meses
+- Apercibimiento escrito: 12 meses
+- Suspensión: 24 meses
+
+Una vez cumplido el plazo de vigencia, la sanción deja de computarse como antecedente para la graduación de sanciones futuras, aunque permanece en el legajo como registro histórico.
+
+---
+
+**Contacto — Dirección de Recursos Humanos:**
+- Correo: rrhh@solucionesjuarez.com.ar
+- Sistema: https://rrhhconnect.solucionesjuarez.internal
+- Dirección Legal: legal@solucionesjuarez.com.ar
+- Teléfono interno RRHH: 4500
+- Teléfono interno Legal: 4600
+
+*El régimen disciplinario se aplica con criterio de justicia y proporcionalidad. Todo empleado tiene derecho a ser escuchado antes de la aplicación de sanciones de suspensión o despido.*
