@@ -1,27 +1,17 @@
 [
-  {
-    "query": "What is the company's vacation policy and how many days do I get per year?",
-    "expected_department": "hr",
-    "difficulty": "easy"
-  },
-  {
-    "query": "I need help setting up my laptop with the new development environment. What are the system requirements?",
-    "expected_department": "tech",
-    "difficulty": "medium"
-  },
-  {
-    "query": "Can you explain the process for submitting an expense report and what documentation is required for reimbursement?",
-    "expected_department": "finance",
-    "difficulty": "medium"
-  },
-  {
-    "query": "What compliance regulations must we follow when handling customer data in our contracts?",
-    "expected_department": "legal",
-    "difficulty": "hard"
-  },
-  {
-    "query": "How do I request time off and who do I notify?",
-    "expected_department": "hr",
-    "difficulty": "easy"
-  }
+  {"query": "¿Cuántos días de vacaciones me corresponden si tengo 8 años de antigüedad?", "expected_department": "hr", "difficulty": "easy"},
+  {"query": "¿Cómo solicito trabajo remoto?", "expected_department": "hr", "difficulty": "easy"},
+  {"query": "Me están haciendo mobbing, ¿a quién reporto?", "expected_department": "hr", "difficulty": "medium"},
+  {"query": "¿Cuáles son los criterios para ser promovido a Senior?", "expected_department": "hr", "difficulty": "medium"},
+  {"query": "No puedo conectarme a la VPN, me dice credenciales inválidas", "expected_department": "tech", "difficulty": "easy"},
+  {"query": "Necesito instalar un software que no está en el catálogo", "expected_department": "tech", "difficulty": "medium"},
+  {"query": "Me robaron la notebook corporativa", "expected_department": "tech", "difficulty": "easy"},
+  {"query": "¿Cuál es el límite para un almuerzo de negocios con un cliente?", "expected_department": "finance", "difficulty": "easy"},
+  {"query": "¿Cuándo se cobra el aguinaldo?", "expected_department": "finance", "difficulty": "easy"},
+  {"query": "Voy a viajar a Córdoba por trabajo, ¿qué necesito?", "expected_department": "finance", "difficulty": "medium"},
+  {"query": "¿Cómo se rinde la tarjeta corporativa?", "expected_department": "finance", "difficulty": "medium"},
+  {"query": "Quiero hacer un side project de software, ¿puedo?", "expected_department": "legal", "difficulty": "easy"},
+  {"query": "Un proveedor me pide firmar un NDA", "expected_department": "legal", "difficulty": "medium"},
+  {"query": "¿Qué datos de clientes puedo compartir con un partner?", "expected_department": "legal", "difficulty": "hard"},
+  {"query": "¿Cuántos días de vacaciones tengo y cómo rindo un gasto de almuerzo?", "expected_department": "multi", "difficulty": "hard"}
 ]
