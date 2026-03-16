@@ -98,7 +98,6 @@ Actualiza `.env` con las credenciales de Langfuse para habilitar el trazado y la
 
 ## TODO: Secciones adicionales
 
-- Endpoints de API (si aplica)
 - Métricas de evaluación
 - Guía de resolución de problemas
 - Guía de contribución
